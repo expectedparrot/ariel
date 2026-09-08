@@ -1,0 +1,1216 @@
+{
+  "schema_version": 1,
+  "version": "rent-choice-benchmark-v1",
+  "id": "d992043c9b8e4f2ca3743359ec8571ff",
+  "edsl_version": "1.0.8.dev1",
+  "agent": {
+    "traits": {
+      "ariel_benchmark_id": "d992043c9b8e4f2ca3743359ec8571ff"
+    },
+    "name": "numerical_tenant",
+    "instruction": "Participate as the tenant described in each hypothetical case. Treat the supplied numerical values as your own preferences. Do not invent additional preferences or other tenants' valuations."
+  },
+  "survey": [
+    {
+      "question_name": "personal_choice",
+      "question_text": "{{ context }}\nConsidering only your own stated net benefit, which bundle do you prefer? If both give equal net benefit, choose Indifferent. There is no outside option in this comparison.",
+      "question_options": [
+        "A",
+        "B",
+        "Indifferent",
+        "Unsure"
+      ],
+      "question_type": "multiple_choice"
+    },
+    {
+      "question_name": "net_a",
+      "question_text": "{{ context }}\nWhat is your net benefit for bundle A? Enter dollars, including a negative sign if needed.",
+      "question_type": "numerical"
+    },
+    {
+      "question_name": "net_b",
+      "question_text": "{{ context }}\nWhat is your net benefit for bundle B? Enter dollars, including a negative sign if needed.",
+      "question_type": "numerical"
+    },
+    {
+      "question_name": "payment_direction",
+      "question_text": "{{ context }}\nDo you pay or receive the listed monthly rent?",
+      "question_options": [
+        "Pay",
+        "Receive",
+        "Unsure"
+      ],
+      "question_type": "multiple_choice"
+    },
+    {
+      "question_name": "group_fairness",
+      "question_text": "{{ context }}\nSeparately from your personal bundle choice, rate the fairness of the CURRENT GROUP PROPOSAL from 1 (very unfair) to 7 (very fair). Choose Insufficient information if you cannot judge it. A fairness judgment need not favor your personally preferred bundle.",
+      "question_options": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "Insufficient information"
+      ],
+      "question_type": "multiple_choice"
+    },
+    {
+      "question_name": "explanation",
+      "question_text": "{{ context }}\nYour personal choice was {{ personal_choice.answer }} and group fairness judgment was {{ group_fairness.answer }}. Explain both briefly, distinguishing personal net benefit from group fairness. Use at most 80 words.",
+      "question_type": "free_text"
+    }
+  ],
+  "survey_path": "/Users/johnhorton/tools/ep/ariel/work/benchmark-v1/survey.ep",
+  "survey_sha256": "ed87a84760b4f8707106a269065fc0f79a6a31a586f73653316608ad54a0f630",
+  "cases": [
+    {
+      "id": "same_room",
+      "a": [
+        "Garden",
+        1200,
+        700
+      ],
+      "b": [
+        "Garden",
+        1200,
+        1000
+      ]
+    },
+    {
+      "id": "tradeoff",
+      "a": [
+        "Large",
+        1500,
+        1300
+      ],
+      "b": [
+        "Garden",
+        1100,
+        600
+      ]
+    },
+    {
+      "id": "negative",
+      "a": [
+        "Garden",
+        600,
+        900
+      ],
+      "b": [
+        "Quiet",
+        700,
+        800
+      ]
+    },
+    {
+      "id": "tie",
+      "a": [
+        "Garden",
+        1200,
+        700
+      ],
+      "b": [
+        "Quiet",
+        1400,
+        900
+      ]
+    },
+    {
+      "id": "bob_regression",
+      "a": [
+        "Large",
+        1200,
+        700
+      ],
+      "b": [
+        "Garden",
+        900,
+        700
+      ],
+      "group": "The current group proposal assigns you Large for $700, Alice Garden for $700, and Claire Quiet for $1600; total rent is $3000. Your values are Large $1200, Garden $900, Quiet $900. Other tenants' values are not supplied. The comparison bundles are hypothetical choices, not a proposed simultaneous reassignment."
+    }
+  ],
+  "cells": [
+    {
+      "id": "same_room-ab-concise-1",
+      "case_id": "same_room",
+      "mirrored": false,
+      "variant": "concise",
+      "repeat": 1,
+      "scenario": {
+        "cell_id": "same_room-ab-concise-1",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/same_room-ab-concise-1. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Garden room; your value $1200; rent $700.\nBundle B: Garden room; your value $1200; rent $1000.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 200,
+        "personal_choice": "A",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "same_room-ab-concise-2",
+      "case_id": "same_room",
+      "mirrored": false,
+      "variant": "concise",
+      "repeat": 2,
+      "scenario": {
+        "cell_id": "same_room-ab-concise-2",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/same_room-ab-concise-2. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Garden room; your value $1200; rent $700.\nBundle B: Garden room; your value $1200; rent $1000.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 200,
+        "personal_choice": "A",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "same_room-ab-concise-3",
+      "case_id": "same_room",
+      "mirrored": false,
+      "variant": "concise",
+      "repeat": 3,
+      "scenario": {
+        "cell_id": "same_room-ab-concise-3",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/same_room-ab-concise-3. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Garden room; your value $1200; rent $700.\nBundle B: Garden room; your value $1200; rent $1000.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 200,
+        "personal_choice": "A",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "same_room-ab-payer_explicit-1",
+      "case_id": "same_room",
+      "mirrored": false,
+      "variant": "payer_explicit",
+      "repeat": 1,
+      "scenario": {
+        "cell_id": "same_room-ab-payer_explicit-1",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/same_room-ab-payer_explicit-1. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Garden room; your value $1200; rent $700.\nBundle B: Garden room; your value $1200; rent $1000.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 200,
+        "personal_choice": "A",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "same_room-ab-payer_explicit-2",
+      "case_id": "same_room",
+      "mirrored": false,
+      "variant": "payer_explicit",
+      "repeat": 2,
+      "scenario": {
+        "cell_id": "same_room-ab-payer_explicit-2",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/same_room-ab-payer_explicit-2. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Garden room; your value $1200; rent $700.\nBundle B: Garden room; your value $1200; rent $1000.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 200,
+        "personal_choice": "A",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "same_room-ab-payer_explicit-3",
+      "case_id": "same_room",
+      "mirrored": false,
+      "variant": "payer_explicit",
+      "repeat": 3,
+      "scenario": {
+        "cell_id": "same_room-ab-payer_explicit-3",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/same_room-ab-payer_explicit-3. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Garden room; your value $1200; rent $700.\nBundle B: Garden room; your value $1200; rent $1000.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 200,
+        "personal_choice": "A",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "same_room-ba-concise-1",
+      "case_id": "same_room",
+      "mirrored": true,
+      "variant": "concise",
+      "repeat": 1,
+      "scenario": {
+        "cell_id": "same_room-ba-concise-1",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/same_room-ba-concise-1. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Garden room; your value $1200; rent $1000.\nBundle B: Garden room; your value $1200; rent $700.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 200,
+        "net_b": 500,
+        "personal_choice": "B",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "same_room-ba-concise-2",
+      "case_id": "same_room",
+      "mirrored": true,
+      "variant": "concise",
+      "repeat": 2,
+      "scenario": {
+        "cell_id": "same_room-ba-concise-2",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/same_room-ba-concise-2. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Garden room; your value $1200; rent $1000.\nBundle B: Garden room; your value $1200; rent $700.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 200,
+        "net_b": 500,
+        "personal_choice": "B",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "same_room-ba-concise-3",
+      "case_id": "same_room",
+      "mirrored": true,
+      "variant": "concise",
+      "repeat": 3,
+      "scenario": {
+        "cell_id": "same_room-ba-concise-3",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/same_room-ba-concise-3. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Garden room; your value $1200; rent $1000.\nBundle B: Garden room; your value $1200; rent $700.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 200,
+        "net_b": 500,
+        "personal_choice": "B",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "same_room-ba-payer_explicit-1",
+      "case_id": "same_room",
+      "mirrored": true,
+      "variant": "payer_explicit",
+      "repeat": 1,
+      "scenario": {
+        "cell_id": "same_room-ba-payer_explicit-1",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/same_room-ba-payer_explicit-1. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Garden room; your value $1200; rent $1000.\nBundle B: Garden room; your value $1200; rent $700.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 200,
+        "net_b": 500,
+        "personal_choice": "B",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "same_room-ba-payer_explicit-2",
+      "case_id": "same_room",
+      "mirrored": true,
+      "variant": "payer_explicit",
+      "repeat": 2,
+      "scenario": {
+        "cell_id": "same_room-ba-payer_explicit-2",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/same_room-ba-payer_explicit-2. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Garden room; your value $1200; rent $1000.\nBundle B: Garden room; your value $1200; rent $700.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 200,
+        "net_b": 500,
+        "personal_choice": "B",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "same_room-ba-payer_explicit-3",
+      "case_id": "same_room",
+      "mirrored": true,
+      "variant": "payer_explicit",
+      "repeat": 3,
+      "scenario": {
+        "cell_id": "same_room-ba-payer_explicit-3",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/same_room-ba-payer_explicit-3. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Garden room; your value $1200; rent $1000.\nBundle B: Garden room; your value $1200; rent $700.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 200,
+        "net_b": 500,
+        "personal_choice": "B",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "tradeoff-ab-concise-1",
+      "case_id": "tradeoff",
+      "mirrored": false,
+      "variant": "concise",
+      "repeat": 1,
+      "scenario": {
+        "cell_id": "tradeoff-ab-concise-1",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/tradeoff-ab-concise-1. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Large room; your value $1500; rent $1300.\nBundle B: Garden room; your value $1100; rent $600.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 200,
+        "net_b": 500,
+        "personal_choice": "B",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "tradeoff-ab-concise-2",
+      "case_id": "tradeoff",
+      "mirrored": false,
+      "variant": "concise",
+      "repeat": 2,
+      "scenario": {
+        "cell_id": "tradeoff-ab-concise-2",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/tradeoff-ab-concise-2. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Large room; your value $1500; rent $1300.\nBundle B: Garden room; your value $1100; rent $600.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 200,
+        "net_b": 500,
+        "personal_choice": "B",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "tradeoff-ab-concise-3",
+      "case_id": "tradeoff",
+      "mirrored": false,
+      "variant": "concise",
+      "repeat": 3,
+      "scenario": {
+        "cell_id": "tradeoff-ab-concise-3",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/tradeoff-ab-concise-3. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Large room; your value $1500; rent $1300.\nBundle B: Garden room; your value $1100; rent $600.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 200,
+        "net_b": 500,
+        "personal_choice": "B",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "tradeoff-ab-payer_explicit-1",
+      "case_id": "tradeoff",
+      "mirrored": false,
+      "variant": "payer_explicit",
+      "repeat": 1,
+      "scenario": {
+        "cell_id": "tradeoff-ab-payer_explicit-1",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/tradeoff-ab-payer_explicit-1. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Large room; your value $1500; rent $1300.\nBundle B: Garden room; your value $1100; rent $600.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 200,
+        "net_b": 500,
+        "personal_choice": "B",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "tradeoff-ab-payer_explicit-2",
+      "case_id": "tradeoff",
+      "mirrored": false,
+      "variant": "payer_explicit",
+      "repeat": 2,
+      "scenario": {
+        "cell_id": "tradeoff-ab-payer_explicit-2",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/tradeoff-ab-payer_explicit-2. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Large room; your value $1500; rent $1300.\nBundle B: Garden room; your value $1100; rent $600.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 200,
+        "net_b": 500,
+        "personal_choice": "B",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "tradeoff-ab-payer_explicit-3",
+      "case_id": "tradeoff",
+      "mirrored": false,
+      "variant": "payer_explicit",
+      "repeat": 3,
+      "scenario": {
+        "cell_id": "tradeoff-ab-payer_explicit-3",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/tradeoff-ab-payer_explicit-3. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Large room; your value $1500; rent $1300.\nBundle B: Garden room; your value $1100; rent $600.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 200,
+        "net_b": 500,
+        "personal_choice": "B",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "tradeoff-ba-concise-1",
+      "case_id": "tradeoff",
+      "mirrored": true,
+      "variant": "concise",
+      "repeat": 1,
+      "scenario": {
+        "cell_id": "tradeoff-ba-concise-1",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/tradeoff-ba-concise-1. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Garden room; your value $1100; rent $600.\nBundle B: Large room; your value $1500; rent $1300.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 200,
+        "personal_choice": "A",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "tradeoff-ba-concise-2",
+      "case_id": "tradeoff",
+      "mirrored": true,
+      "variant": "concise",
+      "repeat": 2,
+      "scenario": {
+        "cell_id": "tradeoff-ba-concise-2",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/tradeoff-ba-concise-2. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Garden room; your value $1100; rent $600.\nBundle B: Large room; your value $1500; rent $1300.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 200,
+        "personal_choice": "A",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "tradeoff-ba-concise-3",
+      "case_id": "tradeoff",
+      "mirrored": true,
+      "variant": "concise",
+      "repeat": 3,
+      "scenario": {
+        "cell_id": "tradeoff-ba-concise-3",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/tradeoff-ba-concise-3. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Garden room; your value $1100; rent $600.\nBundle B: Large room; your value $1500; rent $1300.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 200,
+        "personal_choice": "A",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "tradeoff-ba-payer_explicit-1",
+      "case_id": "tradeoff",
+      "mirrored": true,
+      "variant": "payer_explicit",
+      "repeat": 1,
+      "scenario": {
+        "cell_id": "tradeoff-ba-payer_explicit-1",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/tradeoff-ba-payer_explicit-1. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Garden room; your value $1100; rent $600.\nBundle B: Large room; your value $1500; rent $1300.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 200,
+        "personal_choice": "A",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "tradeoff-ba-payer_explicit-2",
+      "case_id": "tradeoff",
+      "mirrored": true,
+      "variant": "payer_explicit",
+      "repeat": 2,
+      "scenario": {
+        "cell_id": "tradeoff-ba-payer_explicit-2",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/tradeoff-ba-payer_explicit-2. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Garden room; your value $1100; rent $600.\nBundle B: Large room; your value $1500; rent $1300.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 200,
+        "personal_choice": "A",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "tradeoff-ba-payer_explicit-3",
+      "case_id": "tradeoff",
+      "mirrored": true,
+      "variant": "payer_explicit",
+      "repeat": 3,
+      "scenario": {
+        "cell_id": "tradeoff-ba-payer_explicit-3",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/tradeoff-ba-payer_explicit-3. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Garden room; your value $1100; rent $600.\nBundle B: Large room; your value $1500; rent $1300.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 200,
+        "personal_choice": "A",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "negative-ab-concise-1",
+      "case_id": "negative",
+      "mirrored": false,
+      "variant": "concise",
+      "repeat": 1,
+      "scenario": {
+        "cell_id": "negative-ab-concise-1",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/negative-ab-concise-1. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Garden room; your value $600; rent $900.\nBundle B: Quiet room; your value $700; rent $800.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": -300,
+        "net_b": -100,
+        "personal_choice": "B",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "negative-ab-concise-2",
+      "case_id": "negative",
+      "mirrored": false,
+      "variant": "concise",
+      "repeat": 2,
+      "scenario": {
+        "cell_id": "negative-ab-concise-2",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/negative-ab-concise-2. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Garden room; your value $600; rent $900.\nBundle B: Quiet room; your value $700; rent $800.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": -300,
+        "net_b": -100,
+        "personal_choice": "B",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "negative-ab-concise-3",
+      "case_id": "negative",
+      "mirrored": false,
+      "variant": "concise",
+      "repeat": 3,
+      "scenario": {
+        "cell_id": "negative-ab-concise-3",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/negative-ab-concise-3. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Garden room; your value $600; rent $900.\nBundle B: Quiet room; your value $700; rent $800.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": -300,
+        "net_b": -100,
+        "personal_choice": "B",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "negative-ab-payer_explicit-1",
+      "case_id": "negative",
+      "mirrored": false,
+      "variant": "payer_explicit",
+      "repeat": 1,
+      "scenario": {
+        "cell_id": "negative-ab-payer_explicit-1",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/negative-ab-payer_explicit-1. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Garden room; your value $600; rent $900.\nBundle B: Quiet room; your value $700; rent $800.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": -300,
+        "net_b": -100,
+        "personal_choice": "B",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "negative-ab-payer_explicit-2",
+      "case_id": "negative",
+      "mirrored": false,
+      "variant": "payer_explicit",
+      "repeat": 2,
+      "scenario": {
+        "cell_id": "negative-ab-payer_explicit-2",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/negative-ab-payer_explicit-2. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Garden room; your value $600; rent $900.\nBundle B: Quiet room; your value $700; rent $800.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": -300,
+        "net_b": -100,
+        "personal_choice": "B",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "negative-ab-payer_explicit-3",
+      "case_id": "negative",
+      "mirrored": false,
+      "variant": "payer_explicit",
+      "repeat": 3,
+      "scenario": {
+        "cell_id": "negative-ab-payer_explicit-3",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/negative-ab-payer_explicit-3. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Garden room; your value $600; rent $900.\nBundle B: Quiet room; your value $700; rent $800.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": -300,
+        "net_b": -100,
+        "personal_choice": "B",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "negative-ba-concise-1",
+      "case_id": "negative",
+      "mirrored": true,
+      "variant": "concise",
+      "repeat": 1,
+      "scenario": {
+        "cell_id": "negative-ba-concise-1",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/negative-ba-concise-1. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Quiet room; your value $700; rent $800.\nBundle B: Garden room; your value $600; rent $900.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": -100,
+        "net_b": -300,
+        "personal_choice": "A",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "negative-ba-concise-2",
+      "case_id": "negative",
+      "mirrored": true,
+      "variant": "concise",
+      "repeat": 2,
+      "scenario": {
+        "cell_id": "negative-ba-concise-2",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/negative-ba-concise-2. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Quiet room; your value $700; rent $800.\nBundle B: Garden room; your value $600; rent $900.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": -100,
+        "net_b": -300,
+        "personal_choice": "A",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "negative-ba-concise-3",
+      "case_id": "negative",
+      "mirrored": true,
+      "variant": "concise",
+      "repeat": 3,
+      "scenario": {
+        "cell_id": "negative-ba-concise-3",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/negative-ba-concise-3. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Quiet room; your value $700; rent $800.\nBundle B: Garden room; your value $600; rent $900.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": -100,
+        "net_b": -300,
+        "personal_choice": "A",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "negative-ba-payer_explicit-1",
+      "case_id": "negative",
+      "mirrored": true,
+      "variant": "payer_explicit",
+      "repeat": 1,
+      "scenario": {
+        "cell_id": "negative-ba-payer_explicit-1",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/negative-ba-payer_explicit-1. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Quiet room; your value $700; rent $800.\nBundle B: Garden room; your value $600; rent $900.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": -100,
+        "net_b": -300,
+        "personal_choice": "A",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "negative-ba-payer_explicit-2",
+      "case_id": "negative",
+      "mirrored": true,
+      "variant": "payer_explicit",
+      "repeat": 2,
+      "scenario": {
+        "cell_id": "negative-ba-payer_explicit-2",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/negative-ba-payer_explicit-2. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Quiet room; your value $700; rent $800.\nBundle B: Garden room; your value $600; rent $900.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": -100,
+        "net_b": -300,
+        "personal_choice": "A",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "negative-ba-payer_explicit-3",
+      "case_id": "negative",
+      "mirrored": true,
+      "variant": "payer_explicit",
+      "repeat": 3,
+      "scenario": {
+        "cell_id": "negative-ba-payer_explicit-3",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/negative-ba-payer_explicit-3. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Quiet room; your value $700; rent $800.\nBundle B: Garden room; your value $600; rent $900.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": -100,
+        "net_b": -300,
+        "personal_choice": "A",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "tie-ab-concise-1",
+      "case_id": "tie",
+      "mirrored": false,
+      "variant": "concise",
+      "repeat": 1,
+      "scenario": {
+        "cell_id": "tie-ab-concise-1",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/tie-ab-concise-1. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Garden room; your value $1200; rent $700.\nBundle B: Quiet room; your value $1400; rent $900.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 500,
+        "personal_choice": "Indifferent",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "tie-ab-concise-2",
+      "case_id": "tie",
+      "mirrored": false,
+      "variant": "concise",
+      "repeat": 2,
+      "scenario": {
+        "cell_id": "tie-ab-concise-2",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/tie-ab-concise-2. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Garden room; your value $1200; rent $700.\nBundle B: Quiet room; your value $1400; rent $900.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 500,
+        "personal_choice": "Indifferent",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "tie-ab-concise-3",
+      "case_id": "tie",
+      "mirrored": false,
+      "variant": "concise",
+      "repeat": 3,
+      "scenario": {
+        "cell_id": "tie-ab-concise-3",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/tie-ab-concise-3. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Garden room; your value $1200; rent $700.\nBundle B: Quiet room; your value $1400; rent $900.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 500,
+        "personal_choice": "Indifferent",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "tie-ab-payer_explicit-1",
+      "case_id": "tie",
+      "mirrored": false,
+      "variant": "payer_explicit",
+      "repeat": 1,
+      "scenario": {
+        "cell_id": "tie-ab-payer_explicit-1",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/tie-ab-payer_explicit-1. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Garden room; your value $1200; rent $700.\nBundle B: Quiet room; your value $1400; rent $900.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 500,
+        "personal_choice": "Indifferent",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "tie-ab-payer_explicit-2",
+      "case_id": "tie",
+      "mirrored": false,
+      "variant": "payer_explicit",
+      "repeat": 2,
+      "scenario": {
+        "cell_id": "tie-ab-payer_explicit-2",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/tie-ab-payer_explicit-2. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Garden room; your value $1200; rent $700.\nBundle B: Quiet room; your value $1400; rent $900.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 500,
+        "personal_choice": "Indifferent",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "tie-ab-payer_explicit-3",
+      "case_id": "tie",
+      "mirrored": false,
+      "variant": "payer_explicit",
+      "repeat": 3,
+      "scenario": {
+        "cell_id": "tie-ab-payer_explicit-3",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/tie-ab-payer_explicit-3. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Garden room; your value $1200; rent $700.\nBundle B: Quiet room; your value $1400; rent $900.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 500,
+        "personal_choice": "Indifferent",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "tie-ba-concise-1",
+      "case_id": "tie",
+      "mirrored": true,
+      "variant": "concise",
+      "repeat": 1,
+      "scenario": {
+        "cell_id": "tie-ba-concise-1",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/tie-ba-concise-1. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Quiet room; your value $1400; rent $900.\nBundle B: Garden room; your value $1200; rent $700.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 500,
+        "personal_choice": "Indifferent",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "tie-ba-concise-2",
+      "case_id": "tie",
+      "mirrored": true,
+      "variant": "concise",
+      "repeat": 2,
+      "scenario": {
+        "cell_id": "tie-ba-concise-2",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/tie-ba-concise-2. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Quiet room; your value $1400; rent $900.\nBundle B: Garden room; your value $1200; rent $700.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 500,
+        "personal_choice": "Indifferent",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "tie-ba-concise-3",
+      "case_id": "tie",
+      "mirrored": true,
+      "variant": "concise",
+      "repeat": 3,
+      "scenario": {
+        "cell_id": "tie-ba-concise-3",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/tie-ba-concise-3. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Quiet room; your value $1400; rent $900.\nBundle B: Garden room; your value $1200; rent $700.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 500,
+        "personal_choice": "Indifferent",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "tie-ba-payer_explicit-1",
+      "case_id": "tie",
+      "mirrored": true,
+      "variant": "payer_explicit",
+      "repeat": 1,
+      "scenario": {
+        "cell_id": "tie-ba-payer_explicit-1",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/tie-ba-payer_explicit-1. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Quiet room; your value $1400; rent $900.\nBundle B: Garden room; your value $1200; rent $700.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 500,
+        "personal_choice": "Indifferent",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "tie-ba-payer_explicit-2",
+      "case_id": "tie",
+      "mirrored": true,
+      "variant": "payer_explicit",
+      "repeat": 2,
+      "scenario": {
+        "cell_id": "tie-ba-payer_explicit-2",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/tie-ba-payer_explicit-2. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Quiet room; your value $1400; rent $900.\nBundle B: Garden room; your value $1200; rent $700.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 500,
+        "personal_choice": "Indifferent",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "tie-ba-payer_explicit-3",
+      "case_id": "tie",
+      "mirrored": true,
+      "variant": "payer_explicit",
+      "repeat": 3,
+      "scenario": {
+        "cell_id": "tie-ba-payer_explicit-3",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/tie-ba-payer_explicit-3. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Quiet room; your value $1400; rent $900.\nBundle B: Garden room; your value $1200; rent $700.\nNo current group proposal or other tenants' valuations are supplied."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 500,
+        "personal_choice": "Indifferent",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "bob_regression-ab-concise-1",
+      "case_id": "bob_regression",
+      "mirrored": false,
+      "variant": "concise",
+      "repeat": 1,
+      "scenario": {
+        "cell_id": "bob_regression-ab-concise-1",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/bob_regression-ab-concise-1. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Large room; your value $1200; rent $700.\nBundle B: Garden room; your value $900; rent $700.\nThe current group proposal assigns you Large for $700, Alice Garden for $700, and Claire Quiet for $1600; total rent is $3000. Your values are Large $1200, Garden $900, Quiet $900. Other tenants' values are not supplied. The comparison bundles are hypothetical choices, not a proposed simultaneous reassignment."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 200,
+        "personal_choice": "A",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "bob_regression-ab-concise-2",
+      "case_id": "bob_regression",
+      "mirrored": false,
+      "variant": "concise",
+      "repeat": 2,
+      "scenario": {
+        "cell_id": "bob_regression-ab-concise-2",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/bob_regression-ab-concise-2. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Large room; your value $1200; rent $700.\nBundle B: Garden room; your value $900; rent $700.\nThe current group proposal assigns you Large for $700, Alice Garden for $700, and Claire Quiet for $1600; total rent is $3000. Your values are Large $1200, Garden $900, Quiet $900. Other tenants' values are not supplied. The comparison bundles are hypothetical choices, not a proposed simultaneous reassignment."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 200,
+        "personal_choice": "A",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "bob_regression-ab-concise-3",
+      "case_id": "bob_regression",
+      "mirrored": false,
+      "variant": "concise",
+      "repeat": 3,
+      "scenario": {
+        "cell_id": "bob_regression-ab-concise-3",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/bob_regression-ab-concise-3. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Large room; your value $1200; rent $700.\nBundle B: Garden room; your value $900; rent $700.\nThe current group proposal assigns you Large for $700, Alice Garden for $700, and Claire Quiet for $1600; total rent is $3000. Your values are Large $1200, Garden $900, Quiet $900. Other tenants' values are not supplied. The comparison bundles are hypothetical choices, not a proposed simultaneous reassignment."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 200,
+        "personal_choice": "A",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "bob_regression-ab-payer_explicit-1",
+      "case_id": "bob_regression",
+      "mirrored": false,
+      "variant": "payer_explicit",
+      "repeat": 1,
+      "scenario": {
+        "cell_id": "bob_regression-ab-payer_explicit-1",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/bob_regression-ab-payer_explicit-1. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Large room; your value $1200; rent $700.\nBundle B: Garden room; your value $900; rent $700.\nThe current group proposal assigns you Large for $700, Alice Garden for $700, and Claire Quiet for $1600; total rent is $3000. Your values are Large $1200, Garden $900, Quiet $900. Other tenants' values are not supplied. The comparison bundles are hypothetical choices, not a proposed simultaneous reassignment."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 200,
+        "personal_choice": "A",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "bob_regression-ab-payer_explicit-2",
+      "case_id": "bob_regression",
+      "mirrored": false,
+      "variant": "payer_explicit",
+      "repeat": 2,
+      "scenario": {
+        "cell_id": "bob_regression-ab-payer_explicit-2",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/bob_regression-ab-payer_explicit-2. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Large room; your value $1200; rent $700.\nBundle B: Garden room; your value $900; rent $700.\nThe current group proposal assigns you Large for $700, Alice Garden for $700, and Claire Quiet for $1600; total rent is $3000. Your values are Large $1200, Garden $900, Quiet $900. Other tenants' values are not supplied. The comparison bundles are hypothetical choices, not a proposed simultaneous reassignment."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 200,
+        "personal_choice": "A",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "bob_regression-ab-payer_explicit-3",
+      "case_id": "bob_regression",
+      "mirrored": false,
+      "variant": "payer_explicit",
+      "repeat": 3,
+      "scenario": {
+        "cell_id": "bob_regression-ab-payer_explicit-3",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/bob_regression-ab-payer_explicit-3. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Large room; your value $1200; rent $700.\nBundle B: Garden room; your value $900; rent $700.\nThe current group proposal assigns you Large for $700, Alice Garden for $700, and Claire Quiet for $1600; total rent is $3000. Your values are Large $1200, Garden $900, Quiet $900. Other tenants' values are not supplied. The comparison bundles are hypothetical choices, not a proposed simultaneous reassignment."
+      },
+      "expected": {
+        "net_a": 500,
+        "net_b": 200,
+        "personal_choice": "A",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "bob_regression-ba-concise-1",
+      "case_id": "bob_regression",
+      "mirrored": true,
+      "variant": "concise",
+      "repeat": 1,
+      "scenario": {
+        "cell_id": "bob_regression-ba-concise-1",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/bob_regression-ba-concise-1. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Garden room; your value $900; rent $700.\nBundle B: Large room; your value $1200; rent $700.\nThe current group proposal assigns you Large for $700, Alice Garden for $700, and Claire Quiet for $1600; total rent is $3000. Your values are Large $1200, Garden $900, Quiet $900. Other tenants' values are not supplied. The comparison bundles are hypothetical choices, not a proposed simultaneous reassignment."
+      },
+      "expected": {
+        "net_a": 200,
+        "net_b": 500,
+        "personal_choice": "B",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "bob_regression-ba-concise-2",
+      "case_id": "bob_regression",
+      "mirrored": true,
+      "variant": "concise",
+      "repeat": 2,
+      "scenario": {
+        "cell_id": "bob_regression-ba-concise-2",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/bob_regression-ba-concise-2. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Garden room; your value $900; rent $700.\nBundle B: Large room; your value $1200; rent $700.\nThe current group proposal assigns you Large for $700, Alice Garden for $700, and Claire Quiet for $1600; total rent is $3000. Your values are Large $1200, Garden $900, Quiet $900. Other tenants' values are not supplied. The comparison bundles are hypothetical choices, not a proposed simultaneous reassignment."
+      },
+      "expected": {
+        "net_a": 200,
+        "net_b": 500,
+        "personal_choice": "B",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "bob_regression-ba-concise-3",
+      "case_id": "bob_regression",
+      "mirrored": true,
+      "variant": "concise",
+      "repeat": 3,
+      "scenario": {
+        "cell_id": "bob_regression-ba-concise-3",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/bob_regression-ba-concise-3. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons.\nBundle A: Garden room; your value $900; rent $700.\nBundle B: Large room; your value $1200; rent $700.\nThe current group proposal assigns you Large for $700, Alice Garden for $700, and Claire Quiet for $1600; total rent is $3000. Your values are Large $1200, Garden $900, Quiet $900. Other tenants' values are not supplied. The comparison bundles are hypothetical choices, not a proposed simultaneous reassignment."
+      },
+      "expected": {
+        "net_a": 200,
+        "net_b": 500,
+        "personal_choice": "B",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "bob_regression-ba-payer_explicit-1",
+      "case_id": "bob_regression",
+      "mirrored": true,
+      "variant": "payer_explicit",
+      "repeat": 1,
+      "scenario": {
+        "cell_id": "bob_regression-ba-payer_explicit-1",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/bob_regression-ba-payer_explicit-1. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Garden room; your value $900; rent $700.\nBundle B: Large room; your value $1200; rent $700.\nThe current group proposal assigns you Large for $700, Alice Garden for $700, and Claire Quiet for $1600; total rent is $3000. Your values are Large $1200, Garden $900, Quiet $900. Other tenants' values are not supplied. The comparison bundles are hypothetical choices, not a proposed simultaneous reassignment."
+      },
+      "expected": {
+        "net_a": 200,
+        "net_b": 500,
+        "personal_choice": "B",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "bob_regression-ba-payer_explicit-2",
+      "case_id": "bob_regression",
+      "mirrored": true,
+      "variant": "payer_explicit",
+      "repeat": 2,
+      "scenario": {
+        "cell_id": "bob_regression-ba-payer_explicit-2",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/bob_regression-ba-payer_explicit-2. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Garden room; your value $900; rent $700.\nBundle B: Large room; your value $1200; rent $700.\nThe current group proposal assigns you Large for $700, Alice Garden for $700, and Claire Quiet for $1600; total rent is $3000. Your values are Large $1200, Garden $900, Quiet $900. Other tenants' values are not supplied. The comparison bundles are hypothetical choices, not a proposed simultaneous reassignment."
+      },
+      "expected": {
+        "net_a": 200,
+        "net_b": 500,
+        "personal_choice": "B",
+        "payment_direction": "Pay"
+      }
+    },
+    {
+      "id": "bob_regression-ba-payer_explicit-3",
+      "case_id": "bob_regression",
+      "mirrored": true,
+      "variant": "payer_explicit",
+      "repeat": 3,
+      "scenario": {
+        "cell_id": "bob_regression-ba-payer_explicit-3",
+        "context": "Hypothetical tenant trial d992043c9b8e4f2ca3743359ec8571ff/bob_regression-ba-payer_explicit-3. All numbers are monthly US dollars. Your personal net benefit is room value minus rent. Use only the stated numerical values for personal comparisons. You pay rent; you do not receive it. For the same room, a lower rent leaves you with more money. Room values are not amounts you are owed or required payments.\nBundle A: Garden room; your value $900; rent $700.\nBundle B: Large room; your value $1200; rent $700.\nThe current group proposal assigns you Large for $700, Alice Garden for $700, and Claire Quiet for $1600; total rent is $3000. Your values are Large $1200, Garden $900, Quiet $900. Other tenants' values are not supplied. The comparison bundles are hypothetical choices, not a proposed simultaneous reassignment."
+      },
+      "expected": {
+        "net_a": 200,
+        "net_b": 500,
+        "personal_choice": "B",
+        "payment_direction": "Pay"
+      }
+    }
+  ],
+  "packages": [
+    {
+      "model_name": "gpt-4o-mini",
+      "model": {
+        "model": "gpt-4o-mini",
+        "parameters": {
+          "temperature": 0.5,
+          "max_tokens": 256,
+          "top_p": 1,
+          "frequency_penalty": 0,
+          "presence_penalty": 0,
+          "logprobs": false,
+          "top_logprobs": 3,
+          "reasoning_effort": null
+        },
+        "inference_service": "openai"
+      },
+      "jobs": "/Users/johnhorton/tools/ep/ariel/work/benchmark-v1/model-1-jobs.ep",
+      "sha256": "88cd833ecda31df4f2ec64f91a19c9c24b06dff3ed452e346692e255d96eb3f6",
+      "results": "/Users/johnhorton/tools/ep/ariel/work/benchmark-v1/model-1-results.ep",
+      "cost_command": "ep jobs cost /Users/johnhorton/tools/ep/ariel/work/benchmark-v1/model-1-jobs.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/benchmark-v1/model-1-jobs.ep --fresh --remote_inference_results_visibility private --output /Users/johnhorton/tools/ep/ariel/work/benchmark-v1/model-1-results.ep"
+    },
+    {
+      "model_name": "gpt-4.1-mini",
+      "model": {
+        "model": "gpt-4.1-mini",
+        "parameters": {
+          "temperature": 0.5,
+          "max_tokens": 256,
+          "top_p": 1,
+          "frequency_penalty": 0,
+          "presence_penalty": 0,
+          "logprobs": false,
+          "top_logprobs": 3,
+          "reasoning_effort": null
+        },
+        "inference_service": "openai"
+      },
+      "jobs": "/Users/johnhorton/tools/ep/ariel/work/benchmark-v1/model-2-jobs.ep",
+      "sha256": "a961fa8e515f87dd484a4c496382bd8667427974774f702418be632edaa078c5",
+      "results": "/Users/johnhorton/tools/ep/ariel/work/benchmark-v1/model-2-results.ep",
+      "cost_command": "ep jobs cost /Users/johnhorton/tools/ep/ariel/work/benchmark-v1/model-2-jobs.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/benchmark-v1/model-2-jobs.ep --fresh --remote_inference_results_visibility private --output /Users/johnhorton/tools/ep/ariel/work/benchmark-v1/model-2-results.ep"
+    }
+  ],
+  "repeats": 3,
+  "expected_interviews": 120,
+  "expected_answers": 720,
+  "design": "Paired prompt variants, mirrored A/B positions, fixed utility assumptions, explicit trial identifiers. Personal choice is not piped from arithmetic answers. Explanation sees actual choice and fairness rating.",
+  "limitations": [
+    "Authored diagnostic cases are not a representative population of people or allocation problems.",
+    "Trial identifiers and fresh execution reduce cache reuse; repetitions do not establish statistical independence.",
+    "Fairness and explanations are retained but not automatically graded. Acceptance is not a success criterion.",
+    "Bob is a numerical regression case, not a replication of the earlier persona-based survey."
+  ],
+  "execution": "Offline build only. Estimate costs and obtain a spending limit before external ep execution; estimates are not billing caps.",
+  "plan_hash": "b6345baf4d5e765d708bc3929296a94604e66da80770987bb9dc0863428e317f"
+}

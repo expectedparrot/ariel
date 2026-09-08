@@ -1,0 +1,13 @@
+{
+  "questions": {
+    "fairness": {
+      "optional": false
+    },
+    "acceptance": {
+      "optional": false
+    },
+    "explanation": {
+      "optional": false
+    }
+  }
+}

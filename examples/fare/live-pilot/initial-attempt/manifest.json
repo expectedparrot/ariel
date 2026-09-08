@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "id": "170ca6d78828489e9c48d90dea09aaf0",
+  "created_at": "2026-09-08T14:52:46.604222+00:00",
+  "study_hash": "da3dbbb72c91c87469c95d128dd5b2178c31361b8c89538cf570a0b770b6f965",
+  "field_id": "d2431a86bb0e44b9bba173c8cf82fcd8",
+  "stage": "preferences",
+  "model": "gpt-4o-mini",
+  "service": "openai",
+  "instrument_version": "fare-preferences-v1",
+  "participant_histories": {},
+  "history_sources": [],
+  "run_id": null,
+  "packages": [
+    {
+      "participant_id": "alice",
+      "kind": "simulated",
+      "paths": {
+        "survey": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated/field-preferences/alice/survey.ep",
+        "agent_list": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated/field-preferences/alice/agent_list.ep",
+        "jobs": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated/field-preferences/alice/jobs.ep"
+      },
+      "hashes": {
+        "survey": "5e1400a5532ad21d29b8a6b2dcbd12e6179dc0a694fcc4f240ac67ede717b83b",
+        "agent_list": "44c8637decd8c8fb1b2043f0e7de41142218efb6c4a900652409d101fa6db55a",
+        "jobs": "fedc5fe3b5ef12fd854326c421e1b67f7a4ecd66c58dbddf79bf91b62d5fa957"
+      },
+      "survey": [
+        {
+          "question_name": "input_confirmation",
+          "question_text": "Split a shared ride\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Alice.\nSupplied coalition fares in USD: {'': 0, 'alice': 5, 'bob': 9, 'claire': 12, 'alice|bob': 9, 'alice|claire': 12, 'bob|claire': 12, 'alice|bob|claire': 12}. Source: Authored line-route example: shared origin, destinations at 5, 9 and 12 cost units. A subset pays its farthest distance.. Each key names a group of passengers; the empty key is nobody.\nConfirm whether these stated inputs can be used for the example. Select needs_correction if they require correction; do not invent live travel estimates.",
+          "question_options": [
+            "confirmed",
+            "needs_correction"
+          ],
+          "question_type": "multiple_choice"
+        },
+        {
+          "question_name": "valuation_reason",
+          "question_text": "Split a shared ride\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Alice.\nSupplied coalition fares in USD: {'': 0, 'alice': 5, 'bob': 9, 'claire': 12, 'alice|bob': 9, 'alice|claire': 12, 'bob|claire': 12, 'alice|bob|claire': 12}. Source: Authored line-route example: shared origin, destinations at 5, 9 and 12 cost units. A subset pays its farthest distance.. Each key names a group of passengers; the empty key is nobody.\n\nYour answer was {{ input_confirmation.answer }}. Explain your own assessment briefly.",
+          "question_type": "free_text"
+        }
+      ],
+      "results_path": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated/field-preferences/alice/results.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/fare-simulated/field-preferences/alice/jobs.ep --output /Users/johnhorton/tools/ep/ariel/work/fare-simulated/field-preferences/alice/results.ep",
+      "human_handoff": null
+    },
+    {
+      "participant_id": "bob",
+      "kind": "simulated",
+      "paths": {
+        "survey": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated/field-preferences/bob/survey.ep",
+        "agent_list": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated/field-preferences/bob/agent_list.ep",
+        "jobs": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated/field-preferences/bob/jobs.ep"
+      },
+      "hashes": {
+        "survey": "65465d1ec664b384f61ca978c5207e312b16cff3c028404b00e0531fe28289c9",
+        "agent_list": "959b18862bb246f3a4fb2b30dddfe79b2d803e5c9ab44ae59860faab5dc3429d",
+        "jobs": "e77cb8af637748cb64cdcdc4e1d87f0a90e540550891fd0f36ae227214f87f15"
+      },
+      "survey": [
+        {
+          "question_name": "input_confirmation",
+          "question_text": "Split a shared ride\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Bob.\nSupplied coalition fares in USD: {'': 0, 'alice': 5, 'bob': 9, 'claire': 12, 'alice|bob': 9, 'alice|claire': 12, 'bob|claire': 12, 'alice|bob|claire': 12}. Source: Authored line-route example: shared origin, destinations at 5, 9 and 12 cost units. A subset pays its farthest distance.. Each key names a group of passengers; the empty key is nobody.\nConfirm whether these stated inputs can be used for the example. Select needs_correction if they require correction; do not invent live travel estimates.",
+          "question_options": [
+            "confirmed",
+            "needs_correction"
+          ],
+          "question_type": "multiple_choice"
+        },
+        {
+          "question_name": "valuation_reason",
+          "question_text": "Split a shared ride\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Bob.\nSupplied coalition fares in USD: {'': 0, 'alice': 5, 'bob': 9, 'claire': 12, 'alice|bob': 9, 'alice|claire': 12, 'bob|claire': 12, 'alice|bob|claire': 12}. Source: Authored line-route example: shared origin, destinations at 5, 9 and 12 cost units. A subset pays its farthest distance.. Each key names a group of passengers; the empty key is nobody.\n\nYour answer was {{ input_confirmation.answer }}. Explain your own assessment briefly.",
+          "question_type": "free_text"
+        }
+      ],
+      "results_path": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated/field-preferences/bob/results.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/fare-simulated/field-preferences/bob/jobs.ep --output /Users/johnhorton/tools/ep/ariel/work/fare-simulated/field-preferences/bob/results.ep",
+      "human_handoff": null
+    },
+    {
+      "participant_id": "claire",
+      "kind": "simulated",
+      "paths": {
+        "survey": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated/field-preferences/claire/survey.ep",
+        "agent_list": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated/field-preferences/claire/agent_list.ep",
+        "jobs": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated/field-preferences/claire/jobs.ep"
+      },
+      "hashes": {
+        "survey": "142fe173be45cce9466b6d3ee110167a95136efd5dab37944f4c896bde03b9a1",
+        "agent_list": "8364eab722be824e68464c107e62c53cd796b198981fc40e2fde9746f0b5eb8e",
+        "jobs": "7aab58c74ca69cc39fd11afab45c37183ea015dedd95edd72b5b09236e4d8374"
+      },
+      "survey": [
+        {
+          "question_name": "input_confirmation",
+          "question_text": "Split a shared ride\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Claire.\nSupplied coalition fares in USD: {'': 0, 'alice': 5, 'bob': 9, 'claire': 12, 'alice|bob': 9, 'alice|claire': 12, 'bob|claire': 12, 'alice|bob|claire': 12}. Source: Authored line-route example: shared origin, destinations at 5, 9 and 12 cost units. A subset pays its farthest distance.. Each key names a group of passengers; the empty key is nobody.\nConfirm whether these stated inputs can be used for the example. Select needs_correction if they require correction; do not invent live travel estimates.",
+          "question_options": [
+            "confirmed",
+            "needs_correction"
+          ],
+          "question_type": "multiple_choice"
+        },
+        {
+          "question_name": "valuation_reason",
+          "question_text": "Split a shared ride\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Claire.\nSupplied coalition fares in USD: {'': 0, 'alice': 5, 'bob': 9, 'claire': 12, 'alice|bob': 9, 'alice|claire': 12, 'bob|claire': 12, 'alice|bob|claire': 12}. Source: Authored line-route example: shared origin, destinations at 5, 9 and 12 cost units. A subset pays its farthest distance.. Each key names a group of passengers; the empty key is nobody.\n\nYour answer was {{ input_confirmation.answer }}. Explain your own assessment briefly.",
+          "question_type": "free_text"
+        }
+      ],
+      "results_path": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated/field-preferences/claire/results.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/fare-simulated/field-preferences/claire/jobs.ep --output /Users/johnhorton/tools/ep/ariel/work/fare-simulated/field-preferences/claire/results.ep",
+      "human_handoff": null
+    }
+  ],
+  "expected_participants": 3,
+  "expected_answers": 6,
+  "simulated_answers": 6,
+  "edsl_version": "1.0.8.dev1",
+  "output": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated/field-preferences",
+  "conversion": null,
+  "record_hash": "3855ad512f3fb815dfa3eda9b66c8c4290678e259240d11ba70ed37bb9c2c37a"
+}

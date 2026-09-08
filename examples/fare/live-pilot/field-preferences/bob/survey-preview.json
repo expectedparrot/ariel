@@ -1,0 +1,16 @@
+[
+  {
+    "question_name": "input_confirmation",
+    "question_text": "Split a shared ride\nA fictional worked example of fair division. The table lists total vehicle costs before calculating any individual payments.\nYou are Bob.\nSupplied TOTAL trip costs in USD: {'': 0, 'alice': 5, 'bob': 9, 'claire': 12, 'alice|bob': 9, 'alice|claire': 12, 'bob|claire': 12, 'alice|bob|claire': 12}. Source: Authored line-route example: shared origin, destinations at 5, 9 and 12 cost units. A subset pays its farthest distance.. Each key names the passengers taking a trip; the empty key is nobody. These are costs for the whole vehicle, NOT proposed payments by individual passengers. No individual payments have been computed yet. For example, alice|bob costing 9 means their entire shared trip costs 9, not that each pays 9. When destinations are on one line, dropping someone along the route need not increase the vehicle's total distance.\nCan these explicitly hypothetical total trip costs be used as inputs to calculate a division? This question checks the trip inputs, not whether you accept a payment proposal. You will assess that separately after calculation. Select needs_correction if an input requires correction; do not invent live travel estimates.",
+    "question_options": [
+      "confirmed",
+      "needs_correction"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "question_name": "valuation_reason",
+    "question_text": "Split a shared ride\nA fictional worked example of fair division. The table lists total vehicle costs before calculating any individual payments.\nYou are Bob.\nSupplied TOTAL trip costs in USD: {'': 0, 'alice': 5, 'bob': 9, 'claire': 12, 'alice|bob': 9, 'alice|claire': 12, 'bob|claire': 12, 'alice|bob|claire': 12}. Source: Authored line-route example: shared origin, destinations at 5, 9 and 12 cost units. A subset pays its farthest distance.. Each key names the passengers taking a trip; the empty key is nobody. These are costs for the whole vehicle, NOT proposed payments by individual passengers. No individual payments have been computed yet. For example, alice|bob costing 9 means their entire shared trip costs 9, not that each pays 9. When destinations are on one line, dropping someone along the route need not increase the vehicle's total distance.\n\nYour answer was {{ input_confirmation.answer }}. Explain your own assessment briefly.",
+    "question_type": "free_text"
+  }
+]

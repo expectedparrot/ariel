@@ -1,0 +1,493 @@
+{
+  "date": "2026-09-08",
+  "source": "llm",
+  "model": "gpt-4o-mini",
+  "study": {
+    "type": "rent",
+    "title": "Three roommates in Cambridge",
+    "currency": "USD",
+    "total_rent": 3000,
+    "description": "Three fictional roommates share an apartment. Common spaces are identical for everyone.",
+    "price_policy": "nonnegative",
+    "participants": [
+      {
+        "id": "alice",
+        "name": "Alice",
+        "kind": "simulated",
+        "persona": "You work from home as a writer. Quiet and natural light matter most. You do not need much storage."
+      },
+      {
+        "id": "bob",
+        "name": "Bob",
+        "kind": "simulated",
+        "persona": "You are an outgoing graduate student. You value space and storage, and tolerate street noise well."
+      },
+      {
+        "id": "claire",
+        "name": "Claire",
+        "kind": "simulated",
+        "persona": "You are a nurse working rotating shifts. Quiet and blackout curtains matter; space matters less."
+      }
+    ],
+    "rooms": [
+      {
+        "id": "garden",
+        "name": "Garden room",
+        "description": "Medium size, quiet courtyard, excellent daylight, small closet."
+      },
+      {
+        "id": "large",
+        "name": "Large street room",
+        "description": "Largest room, large closet, bright, noticeable street noise."
+      },
+      {
+        "id": "quiet",
+        "name": "Quiet interior room",
+        "description": "Smallest room, very quiet, little daylight, blackout curtains."
+      }
+    ]
+  },
+  "preferences": {
+    "alice": {
+      "garden": 1200.0,
+      "large": 0.0,
+      "quiet": 1800.0
+    },
+    "bob": {
+      "garden": 900.0,
+      "large": 1200.0,
+      "quiet": 900.0
+    },
+    "claire": {
+      "garden": 900.0,
+      "large": 0.0,
+      "quiet": 2100.0
+    }
+  },
+  "preference_answers": [
+    {
+      "participant_id": "alice",
+      "source": "llm",
+      "answers": {
+        "room_values": [
+          4000.0,
+          0.0,
+          6000.0
+        ],
+        "valuation_reason": "As a writer who values quiet and natural light, my point allocation reflects my priorities in a living space. \n\nFor the garden room, I assigned 4000 points. It offers medium size, excellent daylight, and is located in a quiet courtyard, which aligns well with my need for a peaceful environment and good lighting for writing.\n\nThe large street room received 0 points because, despite being the largest and having a large closet, the noticeable street noise would be a significant distraction for my work. \n\nThe quiet interior room got 6000 points, as its quiet nature is a major plus for me. Although it has little daylight, the blackout curtains can help mitigate that issue, making it a conducive space for focused writing.\n\nOverall, the combination of quietness and natural light heavily influenced my valuations."
+      },
+      "model": {
+        "model": "gpt-4o-mini",
+        "parameters": {
+          "frequency_penalty": 0,
+          "logprobs": false,
+          "max_tokens": 1000,
+          "presence_penalty": 0,
+          "reasoning_effort": null,
+          "temperature": 0.5,
+          "top_logprobs": 3,
+          "top_p": 1
+        },
+        "inference_service": "openai"
+      },
+      "source_sha256": "702a2810078b43fed99fe5574a90f57edfb442b776521329eb5ffd5a33798c53"
+    },
+    {
+      "participant_id": "bob",
+      "source": "llm",
+      "answers": {
+        "room_values": [
+          3000.0,
+          4000.0,
+          3000.0
+        ],
+        "valuation_reason": "As an outgoing graduate student who values space and storage, my point allocation reflects my preferences for room characteristics. \n\n1. **Large street room (4000 points)**: I allocated the highest points to this room because it offers the most space and a large closet, which is essential for storage. Although it has noticeable street noise, I tolerate that well, especially since I appreciate a bright and lively environment.\n\n2. **Garden room (3000 points)**: This room is medium-sized with excellent daylight, which I also value. However, the small closet limits its storage capacity, making it less appealing for me compared to the large street room. Still, the quiet courtyard is a nice bonus.\n\n3. **Quiet interior room (3000 points)**: I assigned the same points as the garden room to this one, mainly because it is very quiet, which is a plus. However, the lack of daylight and being the smallest room makes it less desirable for me. I prefer a space that feels open and vibrant, so it didn't score higher.\n\nOverall, my valuations were shaped by the importance of space, storage, and my tolerance for noise, with a preference for brighter, more spacious environments."
+      },
+      "model": {
+        "model": "gpt-4o-mini",
+        "parameters": {
+          "frequency_penalty": 0,
+          "logprobs": false,
+          "max_tokens": 1000,
+          "presence_penalty": 0,
+          "reasoning_effort": null,
+          "temperature": 0.5,
+          "top_logprobs": 3,
+          "top_p": 1
+        },
+        "inference_service": "openai"
+      },
+      "source_sha256": "f368db666a38d054ddc721d48f3e588b203911eaef390505a58e8a661e66e360"
+    },
+    {
+      "participant_id": "claire",
+      "source": "llm",
+      "answers": {
+        "room_values": [
+          3000.0,
+          0.0,
+          7000.0
+        ],
+        "valuation_reason": "As a nurse working rotating shifts, my sleep schedule is crucial, so I highly value a quiet environment for rest. That's why I allocated the most points to the quiet interior room, despite it being the smallest and having little daylight. The blackout curtains are essential for blocking out light during the day, allowing me to sleep undisturbed. \n\nThe garden room, while medium-sized and having good daylight, is still in a courtyard, which I appreciate for its quietness, but it doesn't offer the same level of tranquility as the quiet room. Therefore, I assigned it fewer points. \n\nThe large street room, despite being the largest and having a big closet, has noticeable street noise, which would be disruptive during my shifts. This noise factor significantly influenced my decision to allocate zero points to that room. Overall, my priorities are centered around creating a peaceful space for rest, which is why my valuations reflect that."
+      },
+      "model": {
+        "model": "gpt-4o-mini",
+        "parameters": {
+          "frequency_penalty": 0,
+          "logprobs": false,
+          "max_tokens": 1000,
+          "presence_penalty": 0,
+          "reasoning_effort": null,
+          "temperature": 0.5,
+          "top_logprobs": 3,
+          "top_p": 1
+        },
+        "inference_service": "openai"
+      },
+      "source_sha256": "74fa904dc9dab052753c826df2d0643dadea12ba6eaf5a36f7a2f82714b860c6"
+    }
+  ],
+  "allocation": {
+    "method": "rent-maximin-envy-free-v1",
+    "reference": "https://procaccia.info/wp-content/uploads/2017/11/rent.pdf",
+    "assignment": {
+      "alice": "garden",
+      "bob": "large",
+      "claire": "quiet"
+    },
+    "prices": {
+      "garden": 700.0,
+      "large": 700.0,
+      "quiet": 1600.0
+    },
+    "settlement_prices": {
+      "garden": 700.0,
+      "large": 700.0,
+      "quiet": 1600.0
+    },
+    "verification": {
+      "passed": true,
+      "tolerance": 1e-06,
+      "budget_balanced": true,
+      "budget_error": 0.0,
+      "envy_free": true,
+      "maximum_envy": 0.0,
+      "nonnegative_prices": true,
+      "price_policy_met": true,
+      "utilities": {
+        "alice": 500.0,
+        "bob": 500.0,
+        "claire": 500.0
+      },
+      "minimum_utility": 500.0,
+      "comparisons": [
+        {
+          "participant": "alice",
+          "own_room": "garden",
+          "alternative_room": "garden",
+          "own_utility": 500.0,
+          "alternative_utility": 500.0,
+          "envy": 0.0
+        },
+        {
+          "participant": "alice",
+          "own_room": "garden",
+          "alternative_room": "large",
+          "own_utility": 500.0,
+          "alternative_utility": -700.0,
+          "envy": 0.0
+        },
+        {
+          "participant": "alice",
+          "own_room": "garden",
+          "alternative_room": "quiet",
+          "own_utility": 500.0,
+          "alternative_utility": 200.0,
+          "envy": 0.0
+        },
+        {
+          "participant": "bob",
+          "own_room": "large",
+          "alternative_room": "garden",
+          "own_utility": 500.0,
+          "alternative_utility": 200.0,
+          "envy": 0.0
+        },
+        {
+          "participant": "bob",
+          "own_room": "large",
+          "alternative_room": "large",
+          "own_utility": 500.0,
+          "alternative_utility": 500.0,
+          "envy": 0.0
+        },
+        {
+          "participant": "bob",
+          "own_room": "large",
+          "alternative_room": "quiet",
+          "own_utility": 500.0,
+          "alternative_utility": -700.0,
+          "envy": 0.0
+        },
+        {
+          "participant": "claire",
+          "own_room": "quiet",
+          "alternative_room": "garden",
+          "own_utility": 500.0,
+          "alternative_utility": 200.0,
+          "envy": 0.0
+        },
+        {
+          "participant": "claire",
+          "own_room": "quiet",
+          "alternative_room": "large",
+          "own_utility": 500.0,
+          "alternative_utility": -700.0,
+          "envy": 0.0
+        },
+        {
+          "participant": "claire",
+          "own_room": "quiet",
+          "alternative_room": "quiet",
+          "own_utility": 500.0,
+          "alternative_utility": 500.0,
+          "envy": 0.0
+        }
+      ],
+      "scope": "Submitted valuations; quasi-linear utility. Feasibility and envy checked numerically; maximin optimality is solver-reported."
+    },
+    "settlement_verification": {
+      "passed": true,
+      "tolerance": 1e-06,
+      "budget_balanced": true,
+      "budget_error": 0.0,
+      "envy_free": true,
+      "maximum_envy": 0.0,
+      "nonnegative_prices": true,
+      "price_policy_met": true,
+      "utilities": {
+        "alice": 500.0,
+        "bob": 500.0,
+        "claire": 500.0
+      },
+      "minimum_utility": 500.0,
+      "comparisons": [
+        {
+          "participant": "alice",
+          "own_room": "garden",
+          "alternative_room": "garden",
+          "own_utility": 500.0,
+          "alternative_utility": 500.0,
+          "envy": 0.0
+        },
+        {
+          "participant": "alice",
+          "own_room": "garden",
+          "alternative_room": "large",
+          "own_utility": 500.0,
+          "alternative_utility": -700.0,
+          "envy": 0.0
+        },
+        {
+          "participant": "alice",
+          "own_room": "garden",
+          "alternative_room": "quiet",
+          "own_utility": 500.0,
+          "alternative_utility": 200.0,
+          "envy": 0.0
+        },
+        {
+          "participant": "bob",
+          "own_room": "large",
+          "alternative_room": "garden",
+          "own_utility": 500.0,
+          "alternative_utility": 200.0,
+          "envy": 0.0
+        },
+        {
+          "participant": "bob",
+          "own_room": "large",
+          "alternative_room": "large",
+          "own_utility": 500.0,
+          "alternative_utility": 500.0,
+          "envy": 0.0
+        },
+        {
+          "participant": "bob",
+          "own_room": "large",
+          "alternative_room": "quiet",
+          "own_utility": 500.0,
+          "alternative_utility": -700.0,
+          "envy": 0.0
+        },
+        {
+          "participant": "claire",
+          "own_room": "quiet",
+          "alternative_room": "garden",
+          "own_utility": 500.0,
+          "alternative_utility": 200.0,
+          "envy": 0.0
+        },
+        {
+          "participant": "claire",
+          "own_room": "quiet",
+          "alternative_room": "large",
+          "own_utility": 500.0,
+          "alternative_utility": -700.0,
+          "envy": 0.0
+        },
+        {
+          "participant": "claire",
+          "own_room": "quiet",
+          "alternative_room": "quiet",
+          "own_utility": 500.0,
+          "alternative_utility": 500.0,
+          "envy": 0.0
+        }
+      ],
+      "scope": "Submitted valuations; quasi-linear utility. Feasibility and envy checked numerically; maximin optimality is solver-reported."
+    },
+    "solver": {
+      "name": "scipy-highs",
+      "scipy_version": "1.17.1",
+      "status": "optimal",
+      "minimum_utility": 500.0,
+      "assignment_welfare": 4500.0,
+      "tie_policy": "Sorted participant/room IDs; solver-selected optimum."
+    },
+    "assumptions": [
+      "One participant per room",
+      "Quasi-linear utility: room value minus price",
+      "Each participant's nonnegative room valuations sum to total rent",
+      "No budgets, exclusions, shared rooms, or other side constraints"
+    ],
+    "warnings": []
+  },
+  "reactions": [
+    {
+      "participant_id": "alice",
+      "source": "llm",
+      "answers": {
+        "fairness": 2,
+        "acceptance": "reject",
+        "explanation": "As Alice, my preferences heavily lean towards a quiet environment with natural light, which makes the proposed room allocations a bit concerning. \n\n1. **Garden Room**: I value this room at $1200 due to its medium size, quiet courtyard, and excellent daylight. However, the proposed payment of $700 feels too low for a room I would consider my ideal space. While I appreciate the affordability, it doesn't reflect the value I place on the room's qualities.\n\n2. **Large Room**: Bob's allocation of the large street room for $700 doesn't align with my preferences at all. The noticeable street noise and bright lighting are significant drawbacks for me, and I wouldn't value this room at all.\n\n3. **Quiet Room**: Claire's choice of the quiet interior room for $1600 makes sense given its qualities, but it\u2019s still a bit higher than I would personally value it at ($1800). I appreciate the quiet, but the lack of daylight is a downside.\n\nOverall, while the proposed payments add up to the total rent, I feel dissatisfied with the distribution. I would prefer to see a more equitable allocation that better reflects the value of each room and aligns with my preference for a quiet, well-lit space. I would be more comfortable if I could secure the garden room for a fairer price that acknowledges its worth."
+      },
+      "model": {
+        "model": "gpt-4o-mini",
+        "parameters": {
+          "frequency_penalty": 0,
+          "logprobs": false,
+          "max_tokens": 1000,
+          "presence_penalty": 0,
+          "reasoning_effort": null,
+          "temperature": 0.5,
+          "top_logprobs": 3,
+          "top_p": 1
+        },
+        "inference_service": "openai"
+      },
+      "source_sha256": "14960fe84d0ec619a95f72583190aff7ebe939e2d479702cde9ead506e23e539"
+    },
+    {
+      "participant_id": "bob",
+      "source": "llm",
+      "answers": {
+        "fairness": 2,
+        "acceptance": "reject",
+        "explanation": "As Bob, I value space and storage, and I tolerate street noise well. Given my previous valuations, I appreciate the large street room for its size and closet space, which aligns with my preference for storage. \n\nIn this proposal, I would be paying $700 for the large room, which is significantly lower than my valuation of $1200. This is a great deal for me, as I get a spacious room with a large closet, even if there is noticeable street noise. \n\nAlice's garden room at $700 is also a good price, but I prefer the larger space of my room. Claire's quiet room at $1600 seems excessively high, especially since it is the smallest room with little daylight. \n\nOverall, I find this proposal favorable for myself, as I am getting a large room at a price that suits my budget and preferences. However, I do think Claire's payment is disproportionately high compared to the value of the quiet room."
+      },
+      "model": {
+        "model": "gpt-4o-mini",
+        "parameters": {
+          "frequency_penalty": 0,
+          "logprobs": false,
+          "max_tokens": 1000,
+          "presence_penalty": 0,
+          "reasoning_effort": null,
+          "temperature": 0.5,
+          "top_logprobs": 3,
+          "top_p": 1
+        },
+        "inference_service": "openai"
+      },
+      "source_sha256": "bd3c9941cdf74f160edd290aef9516e6c6fb65d6dad76120351334fe4d3993de"
+    },
+    {
+      "participant_id": "claire",
+      "source": "llm",
+      "answers": {
+        "fairness": 5,
+        "acceptance": "reject",
+        "explanation": "Based on my preferences as a nurse working rotating shifts, I prioritize a quiet environment for restful sleep. The proposed room allocations place me in the quiet interior room, which is ideal for my needs, as it offers the tranquility I require. \n\nHowever, the payment of 1600.00 USD seems a bit high compared to my valuation of the quiet room at 2100.00 USD. My valuation reflects the importance I place on having a space that allows for proper rest, especially with my work schedule. \n\nAlice and Bob's payments of 700.00 USD each for the garden and large rooms seem reasonable, but I find the large room particularly unappealing due to the street noise, which would be disruptive for my sleep. \n\nOverall, while the proposal aligns with my need for a quiet space, I would appreciate a slight adjustment in my payment to reflect the true value I place on that room."
+      },
+      "model": {
+        "model": "gpt-4o-mini",
+        "parameters": {
+          "frequency_penalty": 0,
+          "logprobs": false,
+          "max_tokens": 1000,
+          "presence_penalty": 0,
+          "reasoning_effort": null,
+          "temperature": 0.5,
+          "top_logprobs": 3,
+          "top_p": 1
+        },
+        "inference_service": "openai"
+      },
+      "source_sha256": "1596b9d884555ff056425a93247a8871651e7d5ca70e0d66867141cb7f86a1be"
+    }
+  ],
+  "artifacts": [
+    {
+      "stage": "preferences",
+      "participant": "alice",
+      "path": "preferences-alice.ep",
+      "sha256": "702a2810078b43fed99fe5574a90f57edfb442b776521329eb5ffd5a33798c53"
+    },
+    {
+      "stage": "preferences",
+      "participant": "bob",
+      "path": "preferences-bob.ep",
+      "sha256": "f368db666a38d054ddc721d48f3e588b203911eaef390505a58e8a661e66e360"
+    },
+    {
+      "stage": "preferences",
+      "participant": "claire",
+      "path": "preferences-claire.ep",
+      "sha256": "74fa904dc9dab052753c826df2d0643dadea12ba6eaf5a36f7a2f82714b860c6"
+    },
+    {
+      "stage": "reactions",
+      "participant": "alice",
+      "path": "reactions-alice.ep",
+      "sha256": "14960fe84d0ec619a95f72583190aff7ebe939e2d479702cde9ead506e23e539"
+    },
+    {
+      "stage": "reactions",
+      "participant": "bob",
+      "path": "reactions-bob.ep",
+      "sha256": "bd3c9941cdf74f160edd290aef9516e6c6fb65d6dad76120351334fe4d3993de"
+    },
+    {
+      "stage": "reactions",
+      "participant": "claire",
+      "path": "reactions-claire.ep",
+      "sha256": "1596b9d884555ff056425a93247a8871651e7d5ca70e0d66867141cb7f86a1be"
+    }
+  ],
+  "remote_jobs": {
+    "preferences": {
+      "alice": "21a9f439-2908-4772-abd7-f923e0d112d2",
+      "bob": "f46b8758-8049-431e-b46f-f982527ac74e",
+      "claire": "dec69813-3fa3-4681-8fca-94738c62d06b"
+    },
+    "reactions": {
+      "alice": "258137b8-cfcd-45b8-bb46-466d04cb4bef",
+      "bob": "5e0ecc05-448d-4377-b5d7-e6deb517e308",
+      "claire": "d76295b7-fb78-4a6f-b924-a776d0aca3d8"
+    }
+  },
+  "reported_cost_usd": 0.0012,
+  "expected_answers": 15,
+  "observed_answers": 15
+}

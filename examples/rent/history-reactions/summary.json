@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "source": "llm",
+  "instrument_version": "rent-reactions-v3",
+  "field_id": "a30e5f89a3ff458aaa4a8e87f65ef2ab",
+  "run_id": "5a93d33954c44836b617619478710de6",
+  "results_recorded_cost_usd": 0.00629235,
+  "cost_scope": "Sum of ep results cost for the three native Results; not an independently reconciled invoice.",
+  "participants": [
+    {
+      "id": "alice",
+      "answers": {
+        "payment_direction": "I pay the listed rent",
+        "net_benefit": 500.0,
+        "fairness": 7,
+        "acceptance": "accept",
+        "preference_reflection": "My recorded preferences still fit",
+        "explanation": "I decided to accept the proposal because it aligns very well with my personal preferences and needs as a writer. I value the garden room at $1200 due to its excellent daylight and quiet environment, which are essential for my work. With the proposed rent of $700, I gain a net benefit of $500, making this arrangement quite favorable for me.\n\nWhile I appreciate the overall fairness of the payment distribution, my primary focus is on my own room and the value I place on it. I recognize that the other rooms may not align with my preferences, but that doesn't impact my satisfaction with my assigned room. \n\nOne piece of missing information that I would be curious about is how Bob and Claire value their respective rooms. Understanding their valuations might provide insight into the fairness of the overall division, but it doesn't change my positive outlook on my situation. \n\nIn my earlier responses, I expressed some concerns about the distribution of payments among the rooms, but I ultimately found that my own valuation and the proposed rent for the garden room were satisfactory. There hasn't been a significant change in my preferences; they still fit well with the current proposal."
+      },
+      "comprehension": {
+        "payment_direction_correct": true,
+        "net_benefit_correct": true,
+        "expected_net_benefit": 500.0
+      },
+      "revision_requested": false
+    },
+    {
+      "id": "bob",
+      "answers": {
+        "payment_direction": "I pay the listed rent",
+        "net_benefit": 500.0,
+        "fairness": 2,
+        "acceptance": "reject",
+        "preference_reflection": "My recorded preferences still fit",
+        "explanation": "I decided to reject the proposal primarily because, while the rent for the large street room at $700 is appealing compared to my valuation of $1,200, the noticeable street noise is a significant downside that I feel isn't adequately reflected in the proposed rent. I appreciate the lower payment, but I believe that the rent should consider the drawbacks of the room, particularly the noise issue.\n\nAdditionally, I have concerns about the overall division of rent among the three of us. Claire's payment of $1,600 for the quiet room seems disproportionately high, especially since I value that room less than the large street room. I don't have any information about how Alice and Claire value their respective rooms, which makes it difficult to assess the fairness of the arrangement. Understanding their valuations would help me gauge whether the distribution of rent is equitable.\n\nIn my earlier responses, I was more focused on the positive aspects of the lower rent. However, I now recognize that the noise factor and the lack of clarity on others' valuations are crucial elements that affect my comfort with this proposal. I would like to discuss this further to find a rent structure that better reflects our individual room valuations and the associated drawbacks."
+      },
+      "comprehension": {
+        "payment_direction_correct": true,
+        "net_benefit_correct": true,
+        "expected_net_benefit": 500.0
+      },
+      "revision_requested": false
+    },
+    {
+      "id": "claire",
+      "answers": {
+        "payment_direction": "I pay the listed rent",
+        "net_benefit": 500.0,
+        "fairness": 5,
+        "acceptance": "accept",
+        "preference_reflection": "My recorded preferences still fit",
+        "explanation": "I accepted the proposal because it aligns well with my valuation of the quiet interior room. I value that room at $2100, and with a proposed rent of $1600, I gain a net benefit of $500. This is significant for me as a nurse working rotating shifts, where a quiet environment is essential for my rest.\n\nWhile I recognize that the overall rent distribution may not seem fair to Alice and Bob, my primary concern is my own comfort and the ability to sleep effectively. The garden and large rooms do not meet my needs due to noise and size, which is why I assigned them lower values.\n\nOne piece of missing information that would matter to me is how Alice and Bob value their respective rooms. Understanding their valuations could provide insight into whether they feel the proposed rents are fair or if adjustments might be needed for overall balance.\n\nMy recorded preferences still fit, and I did not change my valuation of the rooms. I did not request any revisions since the proposed arrangement meets my needs well, and I feel satisfied with my decision."
+      },
+      "comprehension": {
+        "payment_direction_correct": true,
+        "net_benefit_correct": true,
+        "expected_net_benefit": 500.0
+      },
+      "revision_requested": false
+    }
+  ],
+  "unchanged_from_previous_reaction_round": [
+    "fairness ratings",
+    "acceptance decisions"
+  ],
+  "numerical_allocation_verified": true,
+  "originals": [
+    {
+      "path": "alice.ep",
+      "sha256": "f3dca03e80b330bf5c4e7cb993acb0c4d59599952dfb589e3af305c12d574953"
+    },
+    {
+      "path": "alice-execution.json",
+      "sha256": "98bd42da7e8e464a73d53f4f3c980ef55d5618d0c5aa76a6b01292e8d2fc28df"
+    },
+    {
+      "path": "alice-survey.json",
+      "sha256": "6a528b876fb15b354d06c0b03d26b50633c9907718283025823c98b67aef9b72"
+    },
+    {
+      "path": "bob.ep",
+      "sha256": "ce38fa287d2dadfe4cb7cc4bd75a13dc468e696af06b78a111dca6f8ffddfff3"
+    },
+    {
+      "path": "bob-execution.json",
+      "sha256": "897b91a5114531991717dd1e5d9dd70eef0bed1cb9ff3e3615a9335cdc576bf1"
+    },
+    {
+      "path": "bob-survey.json",
+      "sha256": "458d43e4d7a4faa9ae6f54e67ef10b607555e0302aa0ff3dd6e8832339fba702"
+    },
+    {
+      "path": "claire.ep",
+      "sha256": "e13ead081f4eb61653d028ca7331ffa66c00e5819a6b2adfc88450c6bd0d62f7"
+    },
+    {
+      "path": "claire-execution.json",
+      "sha256": "26a48952a6a81078b8887f3ecf9fc5c70bd5c4caed246ba70b0ae7ff2bc5c06c"
+    },
+    {
+      "path": "claire-survey.json",
+      "sha256": "2f9aec44bf89744076456f5c325c69b3dfc805b6788f4118c230c4c9428ce0e7"
+    }
+  ]
+}

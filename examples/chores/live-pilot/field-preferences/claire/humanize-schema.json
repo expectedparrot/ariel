@@ -1,0 +1,22 @@
+{
+  "questions": {
+    "cost_0": {
+      "optional": false
+    },
+    "cost_1": {
+      "optional": false
+    },
+    "cost_2": {
+      "optional": false
+    },
+    "cost_3": {
+      "optional": false
+    },
+    "cost_4": {
+      "optional": false
+    },
+    "valuation_reason": {
+      "optional": false
+    }
+  }
+}

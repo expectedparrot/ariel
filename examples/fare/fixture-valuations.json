@@ -1,0 +1,11 @@
+{
+  "alice": {
+    "confirmed": true
+  },
+  "bob": {
+    "confirmed": true
+  },
+  "claire": {
+    "confirmed": true
+  }
+}

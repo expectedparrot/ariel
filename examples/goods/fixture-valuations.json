@@ -1,0 +1,23 @@
+{
+  "alice": {
+    "desk": 450,
+    "bike": 100,
+    "lamp": 200,
+    "rug": 100,
+    "chair": 150
+  },
+  "bob": {
+    "desk": 100,
+    "bike": 500,
+    "lamp": 50,
+    "rug": 200,
+    "chair": 150
+  },
+  "claire": {
+    "desk": 200,
+    "bike": 100,
+    "lamp": 150,
+    "rug": 300,
+    "chair": 250
+  }
+}

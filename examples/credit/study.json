@@ -1,0 +1,31 @@
+{
+  "type": "credit",
+  "title": "Share project credit",
+  "description": "Four fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report.",
+  "participants": [
+    {
+      "id": "alice",
+      "name": "Alice",
+      "kind": "simulated",
+      "persona": "You are Alice. Explain your own judgments honestly and do not invent others\u2019 preferences."
+    },
+    {
+      "id": "bob",
+      "name": "Bob",
+      "kind": "simulated",
+      "persona": "You are Bob. Explain your own judgments honestly and do not invent others\u2019 preferences."
+    },
+    {
+      "id": "claire",
+      "name": "Claire",
+      "kind": "simulated",
+      "persona": "You are Claire. Explain your own judgments honestly and do not invent others\u2019 preferences."
+    },
+    {
+      "id": "david",
+      "name": "David",
+      "kind": "simulated",
+      "persona": "You are David. Explain your own judgments honestly and do not invent others\u2019 preferences."
+    }
+  ]
+}

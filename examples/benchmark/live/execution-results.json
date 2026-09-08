@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-09-08T14:00:44.852397+00:00",
+  "plan_hash": "b6345baf4d5e765d708bc3929296a94604e66da80770987bb9dc0863428e317f",
+  "authorization": "User: Yeah - please spend; authorizes the prepared two-model benchmark.",
+  "source": "llm",
+  "executions": [
+    {
+      "model": "gpt-4o-mini",
+      "job_uuid": "13fdb439-e0a6-4c60-8552-589c8ca7ac21",
+      "results_uuid": "4b23a4f1-80a0-47e6-b457-893a5ed6d796",
+      "remote_status": "partial_failed",
+      "remote_completed_interviews": 42,
+      "remote_failed_interviews": 18,
+      "retrieved_records": 60,
+      "locally_complete_interviews": 51,
+      "results_recorded_cost_usd": 0.02599155,
+      "remote_reported_cost_usd": 0.0259,
+      "provider_model_ids": [
+        "gpt-4o-mini-2024-07-18"
+      ]
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "job_uuid": "497d951b-0d8d-4f9c-a2f5-91c9f6f57599",
+      "results_uuid": "85e80549-3c0d-46ea-8720-ce415be6172f",
+      "remote_status": "partial_failed",
+      "remote_completed_interviews": 18,
+      "remote_failed_interviews": 42,
+      "retrieved_records": 60,
+      "locally_complete_interviews": 39,
+      "results_recorded_cost_usd": 0.0592116,
+      "remote_reported_cost_usd": 0.0592,
+      "provider_model_ids": [
+        "gpt-4.1-mini-2025-04-14"
+      ]
+    }
+  ],
+  "results_recorded_total_cost_usd": 0.08520315,
+  "cost_scope": "Sum reported by ep results cost for saved Results; not an independently reconciled invoice or guarantee that failed-attempt charges are fully represented.",
+  "count_discrepancy": "Remote status counts differ from the records: local inspection finds 9 and 21 interviews missing group_fairness and explanation, respectively. Preserve both sets of counts; cause of discrepancy not established.",
+  "planned_interviews": 120,
+  "complete_interviews": 90,
+  "planned_answers": 720,
+  "nonmissing_answers": 660,
+  "objective_answers": 480,
+  "missing_subjective_answers": 60,
+  "summary": [
+    {
+      "source": "llm",
+      "model": "gpt-4.1-mini",
+      "variant": "concise",
+      "n": 30,
+      "complete_interviews": 14,
+      "missing_answer_counts": {
+        "explanation": 16,
+        "group_fairness": 16,
+        "net_a": 0,
+        "net_b": 0,
+        "payment_direction": 0,
+        "personal_choice": 0
+      },
+      "correct_counts": {
+        "personal_choice": 21,
+        "net_a": 30,
+        "net_b": 30,
+        "payment_direction": 30,
+        "all_correct": 21
+      },
+      "accuracy": {
+        "personal_choice": 0.7,
+        "net_a": 1.0,
+        "net_b": 1.0,
+        "payment_direction": 1.0,
+        "all_correct": 0.7
+      },
+      "position_consistent_pairs": 9,
+      "position_pairs": 15,
+      "fairness_counts": {
+        "1": 7,
+        "2": 1,
+        "3": 0,
+        "4": 0,
+        "5": 5,
+        "6": 1,
+        "7": 0,
+        "Insufficient information": 0
+      }
+    },
+    {
+      "source": "llm",
+      "model": "gpt-4.1-mini",
+      "variant": "payer_explicit",
+      "n": 30,
+      "complete_interviews": 25,
+      "missing_answer_counts": {
+        "explanation": 5,
+        "group_fairness": 5,
+        "net_a": 0,
+        "net_b": 0,
+        "payment_direction": 0,
+        "personal_choice": 0
+      },
+      "correct_counts": {
+        "personal_choice": 24,
+        "net_a": 30,
+        "net_b": 30,
+        "payment_direction": 30,
+        "all_correct": 24
+      },
+      "accuracy": {
+        "personal_choice": 0.8,
+        "net_a": 1.0,
+        "net_b": 1.0,
+        "payment_direction": 1.0,
+        "all_correct": 0.8
+      },
+      "position_consistent_pairs": 15,
+      "position_pairs": 15,
+      "fairness_counts": {
+        "1": 10,
+        "2": 6,
+        "3": 0,
+        "4": 0,
+        "5": 5,
+        "6": 2,
+        "7": 2,
+        "Insufficient information": 0
+      }
+    },
+    {
+      "source": "llm",
+      "model": "gpt-4o-mini",
+      "variant": "concise",
+      "n": 30,
+      "complete_interviews": 22,
+      "missing_answer_counts": {
+        "explanation": 8,
+        "group_fairness": 8,
+        "net_a": 0,
+        "net_b": 0,
+        "payment_direction": 0,
+        "personal_choice": 0
+      },
+      "correct_counts": {
+        "personal_choice": 21,
+        "net_a": 30,
+        "net_b": 30,
+        "payment_direction": 21,
+        "all_correct": 14
+      },
+      "accuracy": {
+        "personal_choice": 0.7,
+        "net_a": 1.0,
+        "net_b": 1.0,
+        "payment_direction": 0.7,
+        "all_correct": 0.4666666666666667
+      },
+      "position_consistent_pairs": 9,
+      "position_pairs": 15,
+      "fairness_counts": {
+        "1": 9,
+        "2": 2,
+        "3": 1,
+        "4": 0,
+        "5": 6,
+        "6": 4,
+        "7": 0,
+        "Insufficient information": 0
+      }
+    },
+    {
+      "source": "llm",
+      "model": "gpt-4o-mini",
+      "variant": "payer_explicit",
+      "n": 30,
+      "complete_interviews": 29,
+      "missing_answer_counts": {
+        "explanation": 1,
+        "group_fairness": 1,
+        "net_a": 0,
+        "net_b": 0,
+        "payment_direction": 0,
+        "personal_choice": 0
+      },
+      "correct_counts": {
+        "personal_choice": 21,
+        "net_a": 30,
+        "net_b": 30,
+        "payment_direction": 30,
+        "all_correct": 21
+      },
+      "accuracy": {
+        "personal_choice": 0.7,
+        "net_a": 1.0,
+        "net_b": 1.0,
+        "payment_direction": 1.0,
+        "all_correct": 0.7
+      },
+      "position_consistent_pairs": 9,
+      "position_pairs": 15,
+      "fairness_counts": {
+        "1": 9,
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 12,
+        "6": 7,
+        "7": 0,
+        "Insufficient information": 0
+      }
+    }
+  ],
+  "originals": [
+    {
+      "path": "model-1-partial-results.ep",
+      "sha256": "44eb124a79ea0d3a5b104155c6b58828763940942e6675302cb7c68dba109203"
+    },
+    {
+      "path": "model-2-partial-results.ep",
+      "sha256": "fc5fd960012b440524270c0a2b01d7548c22680567d0db7044a510bba101db7d"
+    },
+    {
+      "path": "model-1-errors.md",
+      "sha256": "b55ec77eb376fb808bd95f550985d1ec736fd3b5dc27a1c59c36a7975d66fa8b"
+    },
+    {
+      "path": "model-2-errors.md",
+      "sha256": "9de97bb71bb88575c75203fcbf9db66f0356d45d1e7a505e77e59be4ea406c3d"
+    },
+    {
+      "path": "plan.json",
+      "sha256": "b8c228b104e321de038309fdc3e1301b40cf81ed4ab171cd33f09952bb9c9fc6"
+    },
+    {
+      "path": "survey-preview.json",
+      "sha256": "4be0707bcde70c6592145bc4f3df87e4cd2feebc7858559e1501d0ca14f1bc82"
+    },
+    {
+      "path": "cost-estimates.json",
+      "sha256": "3b3931f017aa1c1a163118b37d6997a9364aa195ff6a40f1ef63ea89ee8d5576"
+    }
+  ],
+  "retries_submitted": 0,
+  "analysis_note": "All 240 arithmetic answers are correct. All 24 tie choices fail the stated indifference criterion. Missing fairness answers remain missing; no subjective correctness score is assigned."
+}

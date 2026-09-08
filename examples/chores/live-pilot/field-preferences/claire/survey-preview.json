@@ -1,0 +1,52 @@
+[
+  {
+    "question_name": "cost_0",
+    "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Claire.\ndishes: One weekly dishes task.\nlaundry: One weekly laundry task.\nbathroom: One weekly bathroom task.\nvacuum: One weekly vacuum task.\nshopping: One weekly shopping task.\nFor you, is dishes easy (cost 1) or difficult (cost 3)? Costs add across chores; lower is better.",
+    "question_options": [
+      "easy",
+      "difficult"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "question_name": "cost_1",
+    "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Claire.\ndishes: One weekly dishes task.\nlaundry: One weekly laundry task.\nbathroom: One weekly bathroom task.\nvacuum: One weekly vacuum task.\nshopping: One weekly shopping task.\nFor you, is laundry easy (cost 1) or difficult (cost 3)? Costs add across chores; lower is better.",
+    "question_options": [
+      "easy",
+      "difficult"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "question_name": "cost_2",
+    "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Claire.\ndishes: One weekly dishes task.\nlaundry: One weekly laundry task.\nbathroom: One weekly bathroom task.\nvacuum: One weekly vacuum task.\nshopping: One weekly shopping task.\nFor you, is bathroom easy (cost 1) or difficult (cost 3)? Costs add across chores; lower is better.",
+    "question_options": [
+      "easy",
+      "difficult"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "question_name": "cost_3",
+    "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Claire.\ndishes: One weekly dishes task.\nlaundry: One weekly laundry task.\nbathroom: One weekly bathroom task.\nvacuum: One weekly vacuum task.\nshopping: One weekly shopping task.\nFor you, is vacuum easy (cost 1) or difficult (cost 3)? Costs add across chores; lower is better.",
+    "question_options": [
+      "easy",
+      "difficult"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "question_name": "cost_4",
+    "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Claire.\ndishes: One weekly dishes task.\nlaundry: One weekly laundry task.\nbathroom: One weekly bathroom task.\nvacuum: One weekly vacuum task.\nshopping: One weekly shopping task.\nFor you, is shopping easy (cost 1) or difficult (cost 3)? Costs add across chores; lower is better.",
+    "question_options": [
+      "easy",
+      "difficult"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "question_name": "valuation_reason",
+    "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Claire.\ndishes: One weekly dishes task.\nlaundry: One weekly laundry task.\nbathroom: One weekly bathroom task.\nvacuum: One weekly vacuum task.\nshopping: One weekly shopping task.\nExplain which chores you find easy or difficult, using your own preferences.",
+    "question_type": "free_text"
+  }
+]

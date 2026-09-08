@@ -1,0 +1,52 @@
+{
+  "type": "goods",
+  "title": "Divide household goods",
+  "description": "A fictional worked example. Fixture answers are authored, not human or model evidence.",
+  "participants": [
+    {
+      "id": "alice",
+      "name": "Alice",
+      "kind": "simulated",
+      "persona": "You work from home and value a good desk and reading light."
+    },
+    {
+      "id": "bob",
+      "name": "Bob",
+      "kind": "simulated",
+      "persona": "You commute by bicycle and value outdoor mobility."
+    },
+    {
+      "id": "claire",
+      "name": "Claire",
+      "kind": "simulated",
+      "persona": "You enjoy furnishing a comfortable living room."
+    }
+  ],
+  "items": [
+    {
+      "id": "desk",
+      "name": "Desk",
+      "description": "Work desk"
+    },
+    {
+      "id": "bike",
+      "name": "Bike",
+      "description": "City bicycle"
+    },
+    {
+      "id": "lamp",
+      "name": "Lamp",
+      "description": "Reading lamp"
+    },
+    {
+      "id": "rug",
+      "name": "Rug",
+      "description": "Living room rug"
+    },
+    {
+      "id": "chair",
+      "name": "Chair",
+      "description": "Armchair"
+    }
+  ]
+}

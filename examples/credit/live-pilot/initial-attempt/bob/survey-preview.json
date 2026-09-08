@@ -1,0 +1,18 @@
+[
+  {
+    "question_name": "assessments",
+    "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report. Peer weights in the fixture agree in the ratio 4:3:2:1.\nYou are Bob.\n\nAllocate exactly 1000 integer contribution points across the OTHER contributors. Every other contributor must receive at least one point. Do not assess yourself. Only relative weights matter.",
+    "question_options": [
+      "alice",
+      "claire",
+      "david"
+    ],
+    "budget_sum": 1000,
+    "question_type": "budget"
+  },
+  {
+    "question_name": "valuation_reason",
+    "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report. Peer weights in the fixture agree in the ratio 4:3:2:1.\nYou are Bob.\n\nYour answer was {{ assessments.answer }}. Explain your own assessment briefly.",
+    "question_type": "free_text"
+  }
+]

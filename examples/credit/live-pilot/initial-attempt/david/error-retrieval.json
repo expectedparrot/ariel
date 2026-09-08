@@ -1,0 +1,9 @@
+{
+  "status": "ok",
+  "data": {
+    "job_uuid": "95039a42-1d94-4608-afac-f7a21a72a1d3",
+    "markdown": "# Exceptions Report\n\n## Summary\n\nTotal interviews with exceptions: 1\n\n\n## Exception Summary\n\n| Exception Type | Service | Model | Question Name | Count |\n|----------------|---------|-------|---------------|-------|\n| validation_error | openai | gpt-4o-mini | assessments | 1 |\n\n\n*Note: Each unique exception is counted only once. You may encounter repeated exceptions where retries were attempted.*\n\n\n## Exception Details\n\n\n\n\n\n\n### Question: assessments\n\n**Exception:** validation_error\n\n**Error Summary:**\n- **Exception:** validation_error('Sum of numbers must equal 1000 (got 900.0)')\n- **Model:** None\n- **Question:** assessments (Unknown type)\n- **Time:** 2026-09-08T15:11:23.191803+00:00\n\n**Details:**\n- **Interview ID:** 0\n- **Question Name:** assessments\n- **Question Type:** Unknown\n- **Inference Service:** None\n- **Model Name:** None\n\n**Prompts:**\n- **User Prompt:**\n```text\nN/A\n```\n\n- **System Prompt:**\n```text\nN/A\n```\n\n**Agent Data:**\n- **Agent:**\n```text\n{}\n```\n\n**Scenario Data:**\n- **Scenario:**\n```text\n{}\n```\n\n**Model Data:**\n- **Model name:** None\n- **Inference service:** None\n- **Model:**\n```text\n{}\n```\n\n**Response Data:**\n- **Raw Model Response:**\n```text\nN/A\n```\n\n- **Generated Token String (at N/A):**\n```text\nN/A\n```\n\n\n\n**Code to Reproduce Error:**\n```python\nN/A\n```\n\n**Traceback:**\n```text\nNone\n```\n\n---\n\n\n\n",
+    "saved_to": "work/credit-simulated/field-preferences/david/error.md"
+  },
+  "warnings": []
+}

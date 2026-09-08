@@ -1,0 +1,23 @@
+{
+  "alice": {
+    "dishes": 1,
+    "laundry": 3,
+    "bathroom": 3,
+    "vacuum": 1,
+    "shopping": 3
+  },
+  "bob": {
+    "dishes": 3,
+    "laundry": 1,
+    "bathroom": 3,
+    "vacuum": 3,
+    "shopping": 1
+  },
+  "claire": {
+    "dishes": 3,
+    "laundry": 3,
+    "bathroom": 1,
+    "vacuum": 1,
+    "shopping": 3
+  }
+}

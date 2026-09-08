@@ -1,0 +1,64 @@
+[
+  {
+    "question_name": "personal_choice",
+    "question_text": "{{ context }}\nConsidering only your own stated net benefit, which bundle do you prefer? If both give equal net benefit, choose Indifferent. There is no outside option in this comparison.",
+    "question_options": [
+      "A",
+      "B",
+      "Indifferent",
+      "Unsure"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "question_name": "net_a",
+    "question_text": "{{ context }}\nWhat is your net benefit for bundle A? Enter dollars, including a negative sign if needed.",
+    "question_type": "numerical"
+  },
+  {
+    "question_name": "net_b",
+    "question_text": "{{ context }}\nWhat is your net benefit for bundle B? Enter dollars, including a negative sign if needed.",
+    "question_type": "numerical"
+  },
+  {
+    "question_name": "payment_direction",
+    "question_text": "{{ context }}\nDo you pay or receive the listed monthly rent?",
+    "question_options": [
+      "Pay",
+      "Receive",
+      "Unsure"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "question_name": "group_fairness",
+    "question_text": "{{ context }}\nSeparately from your personal bundle choice, rate the fairness of the CURRENT GROUP PROPOSAL from 1 (very unfair) to 7 (very fair). Choose Insufficient information if you cannot judge it. A fairness judgment need not favor your personally preferred bundle.",
+    "question_options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "Insufficient information"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "question_name": "reflection",
+    "question_text": "{{ context }}\nYour current bundle choice is {{ personal_choice.answer }}. Does it fit the numerical preferences stated in this case? If it does not, have your preferences changed, or did you misunderstand something earlier? Report your own assessment; you are free to correct an earlier mistake. A claimed preference change does not edit the recorded values.",
+    "question_options": [
+      "Fits my stated preferences",
+      "I misunderstood earlier",
+      "My preferences changed",
+      "Unsure"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "question_name": "explanation",
+    "question_text": "{{ context }}\nYour personal choice was {{ personal_choice.answer }} and group fairness judgment was {{ group_fairness.answer }}. Explain both briefly, distinguishing personal net benefit from group fairness. Use at most 80 words. Your assessment was {{ reflection.answer }}. Explain any revision or misunderstanding; do not invent an earlier answer when none is shown.",
+    "question_type": "free_text"
+  }
+]

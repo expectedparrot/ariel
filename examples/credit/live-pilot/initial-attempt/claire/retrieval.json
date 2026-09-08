@@ -1,0 +1,16 @@
+{
+  "status": "ok",
+  "data": {
+    "job_uuid": null,
+    "results_uuid": "2152a16f-cd40-4f8d-8726-1069301246d2",
+    "status": null,
+    "result_count": 1,
+    "saved": {
+      "path": "work/credit-simulated/field-preferences/claire/failed-results.ep",
+      "format": "ep",
+      "object_type": "Results",
+      "commit": "f1b8acb0373d6d3fb1dbab069e21d3d4b7539a4f"
+    }
+  },
+  "warnings": []
+}

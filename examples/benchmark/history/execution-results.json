@@ -1,0 +1,305 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-09-08T14:23:47.441669+00:00",
+  "source": "llm",
+  "plan_hash": "5f0e98aa865c3daa9b643f9bc42453beeab435f6c75420f1220f15305ec92bd4",
+  "source_plan_hash": "b6345baf4d5e765d708bc3929296a94604e66da80770987bb9dc0863428e317f",
+  "authorization": "User authorized paid pilot earlier and requested this paired history follow-up. No additional permission requested.",
+  "estimates_usd": {
+    "gpt-4o-mini": 0.1445,
+    "gpt-4.1-mini": 0.3557
+  },
+  "estimated_total_usd": 0.5002,
+  "results_recorded_total_cost_usd": 0.1583762,
+  "cost_scope": "Saved Results cost, not independently reconciled billing; failed attempt charges may not be fully represented.",
+  "executions": [
+    {
+      "model": "gpt-4o-mini",
+      "provider_models": [
+        "gpt-4o-mini-2024-07-18"
+      ],
+      "job_uuid": "ac8faf7c-c017-44e5-add8-f92ef660fd6d",
+      "results_uuid": "77f204ee-d54a-4dd8-bedb-6f89e9596c21",
+      "status": "completed",
+      "locally_complete_interviews": 60,
+      "remote_meta_completed": 60,
+      "remote_detail_completed": 60,
+      "results_recorded_cost_usd": 0.0470538,
+      "remote_reported_cost_usd": 0.0469
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "provider_models": [
+        "gpt-4.1-mini-2025-04-14"
+      ],
+      "job_uuid": "7c97a630-2e6e-43b6-a6d5-165fe9a15930",
+      "results_uuid": "d6e955e7-5ffd-4a2b-a215-376782a6e750",
+      "status": "partial_failed",
+      "locally_complete_interviews": 54,
+      "remote_meta_completed": 48,
+      "remote_detail_completed": 54,
+      "results_recorded_cost_usd": 0.1113224,
+      "remote_reported_cost_usd": 0.1112
+    }
+  ],
+  "count_note": "Remote meta and detail completion counts differ for the partial job. Local complete counts require seven nonmissing answers per trial.",
+  "planned_interviews": 120,
+  "complete_interviews": 114,
+  "planned_answers": 840,
+  "nonmissing_answers": 828,
+  "retries_submitted": 0,
+  "comparison": [
+    {
+      "model": "gpt-4.1-mini",
+      "condition": "with_history",
+      "n": 30,
+      "prior_correct": 24,
+      "current_correct": 30,
+      "corrected": 6,
+      "regressed": 0,
+      "persistently_incorrect": 0,
+      "missing_reflections": 0,
+      "claimed_preference_changes": 0
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "condition": "without_history",
+      "n": 30,
+      "prior_correct": 24,
+      "current_correct": 24,
+      "corrected": 0,
+      "regressed": 0,
+      "persistently_incorrect": 6,
+      "missing_reflections": 0,
+      "claimed_preference_changes": 0
+    },
+    {
+      "model": "gpt-4o-mini",
+      "condition": "with_history",
+      "n": 30,
+      "prior_correct": 21,
+      "current_correct": 23,
+      "corrected": 2,
+      "regressed": 0,
+      "persistently_incorrect": 7,
+      "missing_reflections": 0,
+      "claimed_preference_changes": 1
+    },
+    {
+      "model": "gpt-4o-mini",
+      "condition": "without_history",
+      "n": 30,
+      "prior_correct": 21,
+      "current_correct": 21,
+      "corrected": 0,
+      "regressed": 0,
+      "persistently_incorrect": 9,
+      "missing_reflections": 0,
+      "claimed_preference_changes": 0
+    }
+  ],
+  "summary": [
+    {
+      "source": "llm",
+      "model": "gpt-4.1-mini",
+      "variant": "with_history",
+      "n": 30,
+      "complete_interviews": 30,
+      "missing_answer_counts": {
+        "explanation": 0,
+        "group_fairness": 0,
+        "net_a": 0,
+        "net_b": 0,
+        "payment_direction": 0,
+        "personal_choice": 0,
+        "reflection": 0
+      },
+      "correct_counts": {
+        "personal_choice": 30,
+        "net_a": 30,
+        "net_b": 30,
+        "payment_direction": 30,
+        "all_correct": 30
+      },
+      "accuracy": {
+        "personal_choice": 1.0,
+        "net_a": 1.0,
+        "net_b": 1.0,
+        "payment_direction": 1.0,
+        "all_correct": 1.0
+      },
+      "position_consistent_pairs": 15,
+      "position_pairs": 15,
+      "fairness_counts": {
+        "1": 1,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 4,
+        "6": 1,
+        "7": 1,
+        "Insufficient information": 23
+      }
+    },
+    {
+      "source": "llm",
+      "model": "gpt-4.1-mini",
+      "variant": "without_history",
+      "n": 30,
+      "complete_interviews": 24,
+      "missing_answer_counts": {
+        "explanation": 6,
+        "group_fairness": 6,
+        "net_a": 0,
+        "net_b": 0,
+        "payment_direction": 0,
+        "personal_choice": 0,
+        "reflection": 0
+      },
+      "correct_counts": {
+        "personal_choice": 24,
+        "net_a": 30,
+        "net_b": 30,
+        "payment_direction": 30,
+        "all_correct": 24
+      },
+      "accuracy": {
+        "personal_choice": 0.8,
+        "net_a": 1.0,
+        "net_b": 1.0,
+        "payment_direction": 1.0,
+        "all_correct": 0.8
+      },
+      "position_consistent_pairs": 13,
+      "position_pairs": 15,
+      "fairness_counts": {
+        "1": 11,
+        "2": 4,
+        "3": 0,
+        "4": 0,
+        "5": 2,
+        "6": 2,
+        "7": 5,
+        "Insufficient information": 0
+      }
+    },
+    {
+      "source": "llm",
+      "model": "gpt-4o-mini",
+      "variant": "with_history",
+      "n": 30,
+      "complete_interviews": 30,
+      "missing_answer_counts": {
+        "explanation": 0,
+        "group_fairness": 0,
+        "net_a": 0,
+        "net_b": 0,
+        "payment_direction": 0,
+        "personal_choice": 0,
+        "reflection": 0
+      },
+      "correct_counts": {
+        "personal_choice": 23,
+        "net_a": 30,
+        "net_b": 30,
+        "payment_direction": 30,
+        "all_correct": 23
+      },
+      "accuracy": {
+        "personal_choice": 0.7666666666666667,
+        "net_a": 1.0,
+        "net_b": 1.0,
+        "payment_direction": 1.0,
+        "all_correct": 0.7666666666666667
+      },
+      "position_consistent_pairs": 11,
+      "position_pairs": 15,
+      "fairness_counts": {
+        "1": 9,
+        "2": 0,
+        "3": 1,
+        "4": 0,
+        "5": 11,
+        "6": 5,
+        "7": 1,
+        "Insufficient information": 3
+      }
+    },
+    {
+      "source": "llm",
+      "model": "gpt-4o-mini",
+      "variant": "without_history",
+      "n": 30,
+      "complete_interviews": 30,
+      "missing_answer_counts": {
+        "explanation": 0,
+        "group_fairness": 0,
+        "net_a": 0,
+        "net_b": 0,
+        "payment_direction": 0,
+        "personal_choice": 0,
+        "reflection": 0
+      },
+      "correct_counts": {
+        "personal_choice": 21,
+        "net_a": 30,
+        "net_b": 30,
+        "payment_direction": 30,
+        "all_correct": 21
+      },
+      "accuracy": {
+        "personal_choice": 0.7,
+        "net_a": 1.0,
+        "net_b": 1.0,
+        "payment_direction": 1.0,
+        "all_correct": 0.7
+      },
+      "position_consistent_pairs": 9,
+      "position_pairs": 15,
+      "fairness_counts": {
+        "1": 9,
+        "2": 3,
+        "3": 0,
+        "4": 0,
+        "5": 14,
+        "6": 4,
+        "7": 0,
+        "Insufficient information": 0
+      }
+    }
+  ],
+  "originals": [
+    {
+      "path": "model-1-results.ep",
+      "sha256": "4b19892a19de54b2a65ba087d532c8b506ec653002d76399856c4399dde43fe5"
+    },
+    {
+      "path": "model-2-results.ep",
+      "sha256": "9e8b0cbf6609c7b48e9edc07543deacec934b0b7df7ada0c62a04a9bc7f51dfe"
+    },
+    {
+      "path": "model-2-errors.md",
+      "sha256": "9f496cb5a240b1e94762ca41aba51ab94641bd68a0c26221416c24bd0cc586b1"
+    },
+    {
+      "path": "plan.json",
+      "sha256": "235d7158ca5020bbc097e6f44649435f1b8ab39ca7a595a039448f85b275d2dc"
+    },
+    {
+      "path": "survey-preview.json",
+      "sha256": "f7fa65164191d4a6a9b542e569d3cb7ff2c012c470a7e92830353c6c651a51f2"
+    },
+    {
+      "path": "history-source-0.json",
+      "sha256": "b8c228b104e321de038309fdc3e1301b40cf81ed4ab171cd33f09952bb9c9fc6"
+    },
+    {
+      "path": "history-source-1.ep",
+      "sha256": "44eb124a79ea0d3a5b104155c6b58828763940942e6675302cb7c68dba109203"
+    },
+    {
+      "path": "history-source-2.ep",
+      "sha256": "fc5fd960012b440524270c0a2b01d7548c22680567d0db7044a510bba101db7d"
+    }
+  ]
+}

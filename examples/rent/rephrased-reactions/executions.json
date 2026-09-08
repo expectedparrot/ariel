@@ -1,0 +1,248 @@
+[
+  {
+    "participant": "alice",
+    "status": "ok",
+    "data": {
+      "results": [],
+      "meta": {
+        "input_mode": "jobs",
+        "model_count": 1,
+        "agent_count": 1,
+        "scenario_count": 1,
+        "result_count": 0,
+        "n": 1,
+        "local": false,
+        "remote_job": {
+          "background": true,
+          "job_uuid": "3c2754fd-622a-4924-9807-5f33dfe66ce1",
+          "creation_data": {
+            "uuid": "3c2754fd-622a-4924-9807-5f33dfe66ce1",
+            "description": "",
+            "status": "queued",
+            "iterations": "",
+            "visibility": "",
+            "version": "1.0.8.dev1"
+          },
+          "new_format": true,
+          "progress_bar_url": "https://chick.expectedparrot.com/home/remote-job-progress/3c2754fd-622a-4924-9807-5f33dfe66ce1",
+          "remote_inference_url": "https://chick.expectedparrot.com/home/remote-inference",
+          "remote_cache_url": "https://chick.expectedparrot.com/home/remote-cache",
+          "commands": {
+            "status": "ep jobs status 3c2754fd-622a-4924-9807-5f33dfe66ce1",
+            "results": "ep jobs results 3c2754fd-622a-4924-9807-5f33dfe66ce1 --output results.ep",
+            "errors": "ep jobs errors 3c2754fd-622a-4924-9807-5f33dfe66ce1 --output error.md"
+          },
+          "wait": {
+            "completed": true,
+            "timed_out": false,
+            "polls": 2,
+            "elapsed_seconds": 10.237,
+            "last_status": "completed",
+            "status": {
+              "job_uuid": "3c2754fd-622a-4924-9807-5f33dfe66ce1",
+              "results_uuid": "9c810476-9671-4731-bc61-e38ffef981fa",
+              "results_url": "https://chick.expectedparrot.com/content/9c810476-9671-4731-bc61-e38ffef981fa",
+              "status": "completed",
+              "version": "1.0.8.dev1",
+              "job_json_string": null,
+              "latest_job_run_details": {
+                "interview_details": {
+                  "total_interviews": 1,
+                  "interviews_with_exceptions": 0,
+                  "completed_interviews": 1,
+                  "exception_summary": []
+                },
+                "failure_reason": null,
+                "failure_description": null,
+                "error_report_uuid": null,
+                "cost_credits": 0.05,
+                "cost_usd": 0.0005,
+                "expenses": [],
+                "results_available": null
+              }
+            },
+            "results_uuid": "9c810476-9671-4731-bc61-e38ffef981fa",
+            "result_count": 1,
+            "saved": {
+              "path": "work/simulated/reactions-field-v2/alice/results.ep",
+              "format": "ep",
+              "object_type": "Results",
+              "commit": "62eff836e59954311431e4f85e55553374c6970b"
+            }
+          }
+        },
+        "saved": {
+          "path": "work/simulated/reactions-field-v2/alice/results.ep",
+          "format": "ep",
+          "object_type": "Results",
+          "commit": "62eff836e59954311431e4f85e55553374c6970b"
+        }
+      }
+    },
+    "warnings": []
+  },
+  {
+    "participant": "bob",
+    "status": "ok",
+    "data": {
+      "results": [],
+      "meta": {
+        "input_mode": "jobs",
+        "model_count": 1,
+        "agent_count": 1,
+        "scenario_count": 1,
+        "result_count": 0,
+        "n": 1,
+        "local": false,
+        "remote_job": {
+          "background": true,
+          "job_uuid": "03ff1804-afb3-4d94-8e73-071ce388b7b7",
+          "creation_data": {
+            "uuid": "03ff1804-afb3-4d94-8e73-071ce388b7b7",
+            "description": "",
+            "status": "queued",
+            "iterations": "",
+            "visibility": "",
+            "version": "1.0.8.dev1"
+          },
+          "new_format": true,
+          "progress_bar_url": "https://chick.expectedparrot.com/home/remote-job-progress/03ff1804-afb3-4d94-8e73-071ce388b7b7",
+          "remote_inference_url": "https://chick.expectedparrot.com/home/remote-inference",
+          "remote_cache_url": "https://chick.expectedparrot.com/home/remote-cache",
+          "commands": {
+            "status": "ep jobs status 03ff1804-afb3-4d94-8e73-071ce388b7b7",
+            "results": "ep jobs results 03ff1804-afb3-4d94-8e73-071ce388b7b7 --output results.ep",
+            "errors": "ep jobs errors 03ff1804-afb3-4d94-8e73-071ce388b7b7 --output error.md"
+          },
+          "wait": {
+            "completed": true,
+            "timed_out": false,
+            "polls": 2,
+            "elapsed_seconds": 10.233,
+            "last_status": "completed",
+            "status": {
+              "job_uuid": "03ff1804-afb3-4d94-8e73-071ce388b7b7",
+              "results_uuid": "46fd110a-236d-490c-ae88-95d2d68a0d6b",
+              "results_url": "https://chick.expectedparrot.com/content/46fd110a-236d-490c-ae88-95d2d68a0d6b",
+              "status": "completed",
+              "version": "1.0.8.dev1",
+              "job_json_string": null,
+              "latest_job_run_details": {
+                "interview_details": {
+                  "total_interviews": 1,
+                  "interviews_with_exceptions": 0,
+                  "completed_interviews": 1,
+                  "exception_summary": []
+                },
+                "failure_reason": null,
+                "failure_description": null,
+                "error_report_uuid": null,
+                "cost_credits": 0.05,
+                "cost_usd": 0.0005,
+                "expenses": [],
+                "results_available": null
+              }
+            },
+            "results_uuid": "46fd110a-236d-490c-ae88-95d2d68a0d6b",
+            "result_count": 1,
+            "saved": {
+              "path": "work/simulated/reactions-field-v2/bob/results.ep",
+              "format": "ep",
+              "object_type": "Results",
+              "commit": "f441d63875e7897ee2fa2aef1deed365d29cdf14"
+            }
+          }
+        },
+        "saved": {
+          "path": "work/simulated/reactions-field-v2/bob/results.ep",
+          "format": "ep",
+          "object_type": "Results",
+          "commit": "f441d63875e7897ee2fa2aef1deed365d29cdf14"
+        }
+      }
+    },
+    "warnings": []
+  },
+  {
+    "participant": "claire",
+    "status": "ok",
+    "data": {
+      "results": [],
+      "meta": {
+        "input_mode": "jobs",
+        "model_count": 1,
+        "agent_count": 1,
+        "scenario_count": 1,
+        "result_count": 0,
+        "n": 1,
+        "local": false,
+        "remote_job": {
+          "background": true,
+          "job_uuid": "481d52f1-fd5e-4ae1-8483-1ae7c99a585e",
+          "creation_data": {
+            "uuid": "481d52f1-fd5e-4ae1-8483-1ae7c99a585e",
+            "description": "",
+            "status": "queued",
+            "iterations": "",
+            "visibility": "",
+            "version": "1.0.8.dev1"
+          },
+          "new_format": true,
+          "progress_bar_url": "https://chick.expectedparrot.com/home/remote-job-progress/481d52f1-fd5e-4ae1-8483-1ae7c99a585e",
+          "remote_inference_url": "https://chick.expectedparrot.com/home/remote-inference",
+          "remote_cache_url": "https://chick.expectedparrot.com/home/remote-cache",
+          "commands": {
+            "status": "ep jobs status 481d52f1-fd5e-4ae1-8483-1ae7c99a585e",
+            "results": "ep jobs results 481d52f1-fd5e-4ae1-8483-1ae7c99a585e --output results.ep",
+            "errors": "ep jobs errors 481d52f1-fd5e-4ae1-8483-1ae7c99a585e --output error.md"
+          },
+          "wait": {
+            "completed": true,
+            "timed_out": false,
+            "polls": 2,
+            "elapsed_seconds": 10.263,
+            "last_status": "completed",
+            "status": {
+              "job_uuid": "481d52f1-fd5e-4ae1-8483-1ae7c99a585e",
+              "results_uuid": "ce39763b-13d2-4792-bdcc-6d4c9d3cccd5",
+              "results_url": "https://chick.expectedparrot.com/content/ce39763b-13d2-4792-bdcc-6d4c9d3cccd5",
+              "status": "completed",
+              "version": "1.0.8.dev1",
+              "job_json_string": null,
+              "latest_job_run_details": {
+                "interview_details": {
+                  "total_interviews": 1,
+                  "interviews_with_exceptions": 0,
+                  "completed_interviews": 1,
+                  "exception_summary": []
+                },
+                "failure_reason": null,
+                "failure_description": null,
+                "error_report_uuid": null,
+                "cost_credits": 0.05,
+                "cost_usd": 0.0005,
+                "expenses": [],
+                "results_available": null
+              }
+            },
+            "results_uuid": "ce39763b-13d2-4792-bdcc-6d4c9d3cccd5",
+            "result_count": 1,
+            "saved": {
+              "path": "work/simulated/reactions-field-v2/claire/results.ep",
+              "format": "ep",
+              "object_type": "Results",
+              "commit": "a984aa08f4da499600096cf2da612cacb8521f2e"
+            }
+          }
+        },
+        "saved": {
+          "path": "work/simulated/reactions-field-v2/claire/results.ep",
+          "format": "ep",
+          "object_type": "Results",
+          "commit": "a984aa08f4da499600096cf2da612cacb8521f2e"
+        }
+      }
+    },
+    "warnings": []
+  }
+]

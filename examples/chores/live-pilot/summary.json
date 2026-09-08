@@ -1,0 +1,165 @@
+{
+  "application": "chores",
+  "model": "gpt-4o-mini",
+  "service": "openai",
+  "input_sources": {
+    "alice": "llm",
+    "bob": "llm",
+    "claire": "llm"
+  },
+  "values": {
+    "alice": {
+      "dishes": 1,
+      "laundry": 1,
+      "bathroom": 3,
+      "vacuum": 1,
+      "shopping": 1
+    },
+    "bob": {
+      "dishes": 1,
+      "laundry": 1,
+      "bathroom": 1,
+      "vacuum": 1,
+      "shopping": 1
+    },
+    "claire": {
+      "dishes": 3,
+      "laundry": 3,
+      "bathroom": 1,
+      "vacuum": 1,
+      "shopping": 3
+    }
+  },
+  "allocation": {
+    "method": "chores-bivalued-exhaustive-v1",
+    "bundles": {
+      "alice": [
+        "dishes",
+        "laundry"
+      ],
+      "bob": [
+        "bathroom",
+        "shopping"
+      ],
+      "claire": [
+        "vacuum"
+      ]
+    },
+    "solver": {
+      "optimality": "exhaustive feasibility and Pareto search",
+      "assignments_examined": 243
+    },
+    "assumptions": [
+      "Indivisible chores with additive positive costs.",
+      "Each cost is 1 or the same integer difficult_cost > 1; lower cost is better.",
+      "Bounded exact search, not an implementation of the cited paper\u2019s polynomial algorithm.",
+      "EF1 removes a chore from the envious participant\u2019s OWN bundle."
+    ],
+    "reference": "https://arxiv.org/abs/2110.11285",
+    "warnings": [],
+    "verification": {
+      "feasible": true,
+      "envy_free": false,
+      "ef1": true,
+      "comparisons": [
+        {
+          "participant": "alice",
+          "other": "alice",
+          "own": 2,
+          "other_bundle": 2,
+          "envy": 0,
+          "envy_after_one_removal": 0
+        },
+        {
+          "participant": "alice",
+          "other": "bob",
+          "own": 2,
+          "other_bundle": 4,
+          "envy": 0,
+          "envy_after_one_removal": 0
+        },
+        {
+          "participant": "alice",
+          "other": "claire",
+          "own": 2,
+          "other_bundle": 1,
+          "envy": 1,
+          "envy_after_one_removal": 0
+        },
+        {
+          "participant": "bob",
+          "other": "alice",
+          "own": 2,
+          "other_bundle": 2,
+          "envy": 0,
+          "envy_after_one_removal": 0
+        },
+        {
+          "participant": "bob",
+          "other": "bob",
+          "own": 2,
+          "other_bundle": 2,
+          "envy": 0,
+          "envy_after_one_removal": 0
+        },
+        {
+          "participant": "bob",
+          "other": "claire",
+          "own": 2,
+          "other_bundle": 1,
+          "envy": 1,
+          "envy_after_one_removal": 0
+        },
+        {
+          "participant": "claire",
+          "other": "alice",
+          "own": 1,
+          "other_bundle": 6,
+          "envy": 0,
+          "envy_after_one_removal": 0
+        },
+        {
+          "participant": "claire",
+          "other": "bob",
+          "own": 1,
+          "other_bundle": 4,
+          "envy": 0,
+          "envy_after_one_removal": 0
+        },
+        {
+          "participant": "claire",
+          "other": "claire",
+          "own": 1,
+          "other_bundle": 1,
+          "envy": 0,
+          "envy_after_one_removal": 0
+        }
+      ],
+      "pareto_optimal": true,
+      "passed": true,
+      "scope": "Exact integer checks of EF1 and exhaustive Pareto-dominance search within the stated bivalued domain; no MMS claim."
+    }
+  },
+  "reactions": [
+    {
+      "participant": "alice",
+      "fairness": 5,
+      "acceptance": "accept",
+      "explanation": "As Alice, I find the proposed chore distribution to be quite favorable for myself. I've been assigned the dishes and laundry, both of which I consider easy tasks that I enjoy. I appreciate the satisfaction that comes from tidying up the kitchen and organizing clothes. This combination keeps my burden low, as I feel comfortable and capable of managing these chores effectively.\n\nOn the other hand, I have concerns about the overall distribution for the group. Bob has been assigned the bathroom cleaning, which is a task I really dislike and consider difficult. I worry that this might affect his experience negatively, especially since bathroom cleaning can be quite labor-intensive and less rewarding compared to kitchen tasks. It's important for everyone to have a fair share of chores that align with their preferences to maintain a positive group dynamic.\n\nIn summary, my judgment to accept the proposed outcome stems from my personal comfort and ease with the assigned tasks, while I also recognize the potential challenges for others in the group, particularly Bob. Balancing everyone\u2019s preferences is key to ensuring a harmonious living situation."
+    },
+    {
+      "participant": "bob",
+      "fairness": 6,
+      "acceptance": "accept",
+      "explanation": "As Bob, I find the proposed chore distribution to be quite reasonable. My assigned tasks are the bathroom cleaning and shopping, which I view as manageable and even enjoyable. \n\n1. **My Outcome**: \n   - The bathroom cleaning task, while a bit tedious, is something I can handle once a week without much fuss. It doesn't feel like a burden to me.\n   - Shopping is a task I genuinely enjoy, as I like selecting items and ensuring we have everything we need for the week. This makes my overall burden quite low since I find both tasks easy.\n\n2. **Concerns About the Group**: \n   - The distribution seems fair, with Alice taking on the dishes and laundry, which I also find easy, and Claire handling vacuuming, which I perceive as straightforward. Each participant has been assigned tasks that align with their capabilities, which should help maintain a balanced workload and prevent anyone from feeling overwhelmed.\n   - I rated this distribution a 6 because while it works well for me, I also recognize that preferences and perceptions of ease can vary among the others. Overall, it seems like a solid arrangement that should keep things running smoothly for the group."
+    },
+    {
+      "participant": "claire",
+      "fairness": 3,
+      "acceptance": "reject",
+      "explanation": "I appreciate the proposed chore bundles, but I have some concerns about how they align with both my preferences and the overall distribution of chores among the group.\n\nFor my own outcome, being assigned only the vacuuming is quite satisfactory since I enjoy that task and find it easy. However, I believe that the distribution could be improved for everyone involved. \n\nLooking at the bundles, Alice and Bob are taking on multiple chores that I perceive as more challenging or less enjoyable, like dishes and shopping. This might lead to a higher burden for them, which is something I want to avoid in our group dynamic. I think it\u2019s important for everyone to have a fair share of chores that align with their preferences, as this can help maintain motivation and satisfaction.\n\nIn summary, while I\u2019m comfortable with my assigned task, I feel that the overall distribution of chores could be adjusted to better balance the workload and ensure that everyone is doing tasks they find manageable and enjoyable. A more equitable distribution could lead to a happier and more efficient chore-sharing experience for the entire group."
+    }
+  ],
+  "phase": "complete",
+  "expected_final_answers": 27
+}

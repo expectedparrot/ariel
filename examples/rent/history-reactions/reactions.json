@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "id": "0c37a63a29774e91abc7761ef7a982a8",
+  "created_at": "2026-09-08T14:34:56.086145+00:00",
+  "study_hash": "0e92e88ad0dcd3eafaab41a308534e8533e5677d82c8a666e73513b756c338f4",
+  "field_id": "a30e5f89a3ff458aaa4a8e87f65ef2ab",
+  "run_id": "5a93d33954c44836b617619478710de6",
+  "instrument_version": "rent-reactions-v3",
+  "history_sources": [
+    {
+      "kind": "preferences",
+      "id": "bc9ada1f35da4b2cb7565681c91531f8",
+      "record_hash": "56a6250e09e7b19bcf9fa0643df5e288b4b80e52bb81590bc6ab545405dff98f"
+    },
+    {
+      "kind": "reactions",
+      "id": "2efb5376756b454faa774f20c9c38e43",
+      "record_hash": "cf8935cb1b25a1796597cd5b80e2ac5802ff4b2ad099b868a243b9d89fab7232"
+    },
+    {
+      "kind": "reactions",
+      "id": "b36d421cea7948a08567cd8ffbc5f8f6",
+      "record_hash": "246f27eff48730f48e05edec660a784d79b182d22c68d195048f342fa91a50ea"
+    }
+  ],
+  "rows": [
+    {
+      "participant_id": "alice",
+      "source": "llm",
+      "answers": {
+        "payment_direction": "I pay the listed rent",
+        "net_benefit": 500.0,
+        "fairness": 7,
+        "acceptance": "accept",
+        "preference_reflection": "My recorded preferences still fit",
+        "explanation": "I decided to accept the proposal because it aligns very well with my personal preferences and needs as a writer. I value the garden room at $1200 due to its excellent daylight and quiet environment, which are essential for my work. With the proposed rent of $700, I gain a net benefit of $500, making this arrangement quite favorable for me.\n\nWhile I appreciate the overall fairness of the payment distribution, my primary focus is on my own room and the value I place on it. I recognize that the other rooms may not align with my preferences, but that doesn't impact my satisfaction with my assigned room. \n\nOne piece of missing information that I would be curious about is how Bob and Claire value their respective rooms. Understanding their valuations might provide insight into the fairness of the overall division, but it doesn't change my positive outlook on my situation. \n\nIn my earlier responses, I expressed some concerns about the distribution of payments among the rooms, but I ultimately found that my own valuation and the proposed rent for the garden room were satisfactory. There hasn't been a significant change in my preferences; they still fit well with the current proposal."
+      },
+      "comments": {
+        "payment_direction_comment": "I chose this option because under the proposal, I would be responsible for paying 700.00 USD for the garden room, which aligns with my role as a tenant.",
+        "net_benefit_comment": "I calculated my net benefit by taking my valuation of the garden room, which is 1200 USD, and subtracting the proposed rent of 700 USD. This gives me a net benefit of 500 USD, which reflects the value I place on living in that room compared to the cost.",
+        "fairness_comment": "This proposal seems very fair to me because I value the garden room at $1200 and I'm only paying $700. This gives me a net benefit of $500, which feels like a good deal for the quality of the room.",
+        "acceptance_comment": "I find the proposal very favorable for me, as I value the garden room at $1200 and would only be paying $700. This gives me a net benefit of $500, which is a good deal considering my need for a quiet space with natural light for my writing.",
+        "preference_reflection_comment": "I believe the values I assigned to each room accurately reflect my priorities and needs as a writer. The garden room aligns perfectly with my desire for quiet and natural light, and the proposed rent allows me to enjoy that space while also gaining a net benefit.",
+        "explanation_comment": null
+      },
+      "model": {
+        "model": "gpt-4o-mini",
+        "parameters": {
+          "frequency_penalty": 0,
+          "logprobs": false,
+          "max_tokens": 1000,
+          "presence_penalty": 0,
+          "reasoning_effort": null,
+          "temperature": 0.5,
+          "top_logprobs": 3,
+          "top_p": 1
+        },
+        "inference_service": "openai"
+      },
+      "source_sha256": "f3dca03e80b330bf5c4e7cb993acb0c4d59599952dfb589e3af305c12d574953",
+      "human_survey_uuid": null,
+      "comprehension": {
+        "payment_direction_correct": true,
+        "net_benefit_correct": true,
+        "expected_net_benefit": 500.0
+      },
+      "revision_requested": false
+    },
+    {
+      "participant_id": "bob",
+      "source": "llm",
+      "answers": {
+        "payment_direction": "I pay the listed rent",
+        "net_benefit": 500.0,
+        "fairness": 2,
+        "acceptance": "reject",
+        "preference_reflection": "My recorded preferences still fit",
+        "explanation": "I decided to reject the proposal primarily because, while the rent for the large street room at $700 is appealing compared to my valuation of $1,200, the noticeable street noise is a significant downside that I feel isn't adequately reflected in the proposed rent. I appreciate the lower payment, but I believe that the rent should consider the drawbacks of the room, particularly the noise issue.\n\nAdditionally, I have concerns about the overall division of rent among the three of us. Claire's payment of $1,600 for the quiet room seems disproportionately high, especially since I value that room less than the large street room. I don't have any information about how Alice and Claire value their respective rooms, which makes it difficult to assess the fairness of the arrangement. Understanding their valuations would help me gauge whether the distribution of rent is equitable.\n\nIn my earlier responses, I was more focused on the positive aspects of the lower rent. However, I now recognize that the noise factor and the lack of clarity on others' valuations are crucial elements that affect my comfort with this proposal. I would like to discuss this further to find a rent structure that better reflects our individual room valuations and the associated drawbacks."
+      },
+      "comments": {
+        "payment_direction_comment": "I chose this option because the proposal states that I would be paying 700.00 USD for the large room, which is the rent I would be responsible for, not receiving any money.",
+        "net_benefit_comment": "I calculated my net benefit for the large room by taking my valuation of $1200 and subtracting the proposed rent of $700. This leaves me with a positive net benefit, which is great!",
+        "fairness_comment": "I chose this option because while I appreciate the low rent for the large room, the overall distribution seems quite off, especially with Claire paying significantly more for the quiet room, which I value less. It feels a bit unfair in terms of how the rent is allocated among us.",
+        "acceptance_comment": "I believe the proposed rent for my large room is too low considering the noticeable street noise, and I want to ensure that the rent distribution among all roommates is fair. Claire's payment for the quiet room seems excessively high compared to its value, and I'd like to discuss this further to find a better arrangement that reflects everyone's valuations.",
+        "preference_reflection_comment": "I believe my valuations accurately reflect my preferences for space, storage, and tolerance for noise. While I find the proposed rent for the large room appealing, I still feel that the overall distribution of rent among the roommates does not seem fair, especially with Claire's significantly higher payment for a room I value less.",
+        "explanation_comment": null
+      },
+      "model": {
+        "model": "gpt-4o-mini",
+        "parameters": {
+          "frequency_penalty": 0,
+          "logprobs": false,
+          "max_tokens": 1000,
+          "presence_penalty": 0,
+          "reasoning_effort": null,
+          "temperature": 0.5,
+          "top_logprobs": 3,
+          "top_p": 1
+        },
+        "inference_service": "openai"
+      },
+      "source_sha256": "ce38fa287d2dadfe4cb7cc4bd75a13dc468e696af06b78a111dca6f8ffddfff3",
+      "human_survey_uuid": null,
+      "comprehension": {
+        "payment_direction_correct": true,
+        "net_benefit_correct": true,
+        "expected_net_benefit": 500.0
+      },
+      "revision_requested": false
+    },
+    {
+      "participant_id": "claire",
+      "source": "llm",
+      "answers": {
+        "payment_direction": "I pay the listed rent",
+        "net_benefit": 500.0,
+        "fairness": 5,
+        "acceptance": "accept",
+        "preference_reflection": "My recorded preferences still fit",
+        "explanation": "I accepted the proposal because it aligns well with my valuation of the quiet interior room. I value that room at $2100, and with a proposed rent of $1600, I gain a net benefit of $500. This is significant for me as a nurse working rotating shifts, where a quiet environment is essential for my rest.\n\nWhile I recognize that the overall rent distribution may not seem fair to Alice and Bob, my primary concern is my own comfort and the ability to sleep effectively. The garden and large rooms do not meet my needs due to noise and size, which is why I assigned them lower values.\n\nOne piece of missing information that would matter to me is how Alice and Bob value their respective rooms. Understanding their valuations could provide insight into whether they feel the proposed rents are fair or if adjustments might be needed for overall balance.\n\nMy recorded preferences still fit, and I did not change my valuation of the rooms. I did not request any revisions since the proposed arrangement meets my needs well, and I feel satisfied with my decision."
+      },
+      "comments": {
+        "payment_direction_comment": "I chose this option because I am the one who pays the proposed monthly rent of 1600.00 USD for the quiet room.",
+        "net_benefit_comment": "My net benefit for the quiet room is calculated by subtracting my proposed rent of 1600.00 USD from my valuation of 2100.00 USD, resulting in a net benefit of 500.00 USD. This reflects the value I place on having a quiet space for my rest as a nurse working rotating shifts.",
+        "fairness_comment": "This proposal seems fair enough to me. I value my quiet room highly and the rent aligns reasonably with my valuation, giving me a net benefit that reflects my preference for peace and quiet, especially with my rotating shifts as a nurse.",
+        "acceptance_comment": "I accept the proposal because it aligns well with my room valuation and allows me to benefit from living in the quiet interior room, which is essential for my rest as a nurse working rotating shifts. The proposed rent of $1600 is reasonable given my valuation of $2100 for the quiet room, giving me a net benefit of $500.",
+        "preference_reflection_comment": "I believe my valuations accurately reflect my needs as a nurse working rotating shifts. The quiet room is essential for my rest, and the proposed rent aligns well with my valuation, providing me with a net benefit.",
+        "explanation_comment": null
+      },
+      "model": {
+        "model": "gpt-4o-mini",
+        "parameters": {
+          "frequency_penalty": 0,
+          "logprobs": false,
+          "max_tokens": 1000,
+          "presence_penalty": 0,
+          "reasoning_effort": null,
+          "temperature": 0.5,
+          "top_logprobs": 3,
+          "top_p": 1
+        },
+        "inference_service": "openai"
+      },
+      "source_sha256": "e13ead081f4eb61653d028ca7331ffa66c00e5819a6b2adfc88450c6bd0d62f7",
+      "human_survey_uuid": null,
+      "comprehension": {
+        "payment_direction_correct": true,
+        "net_benefit_correct": true,
+        "expected_net_benefit": 500.0
+      },
+      "revision_requested": false
+    }
+  ],
+  "values": null,
+  "originals": [
+    {
+      "path": "/Users/johnhorton/tools/ep/ariel/work/simulated/.ariel/evidence/c4289f03404d4f0aade1e789acb7f6a6/0-results.ep",
+      "sha256": "f3dca03e80b330bf5c4e7cb993acb0c4d59599952dfb589e3af305c12d574953"
+    },
+    {
+      "path": "/Users/johnhorton/tools/ep/ariel/work/simulated/.ariel/evidence/c4289f03404d4f0aade1e789acb7f6a6/1-results.ep",
+      "sha256": "ce38fa287d2dadfe4cb7cc4bd75a13dc468e696af06b78a111dca6f8ffddfff3"
+    },
+    {
+      "path": "/Users/johnhorton/tools/ep/ariel/work/simulated/.ariel/evidence/c4289f03404d4f0aade1e789acb7f6a6/2-results.ep",
+      "sha256": "e13ead081f4eb61653d028ca7331ffa66c00e5819a6b2adfc88450c6bd0d62f7"
+    }
+  ],
+  "sources": {
+    "alice": "llm",
+    "bob": "llm",
+    "claire": "llm"
+  },
+  "record_hash": "9bcfc314c11dc585e145c4604cd1e439feb1f80bdd9d6733f5c4111d9bab61ec"
+}

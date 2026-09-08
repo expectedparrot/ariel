@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "id": "3f9c02534072428190acc837dcf8340c",
+  "created_at": "2026-09-08T16:35:31.637697+00:00",
+  "study_hash": "efa379946c98392f4d41ca89d2badda89f60c602268ac27791612efa5c820a3d",
+  "field_id": "893319fda8e84a61827bce99893c2f76",
+  "stage": "preferences",
+  "model": "gpt-4o-mini",
+  "service": "openai",
+  "instrument_version": "credit-preferences-v2",
+  "participant_histories": {},
+  "history_sources": [],
+  "run_id": null,
+  "packages": [
+    {
+      "participant_id": "alice",
+      "kind": "simulated",
+      "paths": {
+        "survey": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated-v2/field-preferences/alice/survey.ep",
+        "agent_list": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated-v2/field-preferences/alice/agent_list.ep",
+        "jobs": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated-v2/field-preferences/alice/jobs.ep"
+      },
+      "hashes": {
+        "survey": "b3951a26fb4029ec7ac4d414adf66ca2f34f867379b3d2e22b9688ae21819192",
+        "agent_list": "b68969509354995064ac07d33ded226a0b62cb9f0f7cc05c5e3de6879df53ea4",
+        "jobs": "b2298db3eaf827e923106f621e18376d45177c0c47b0ddf074d9f4ea6b405b8a"
+      },
+      "survey": [
+        {
+          "question_name": "peer_0",
+          "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report.\nYou are Alice.\nGive each OTHER contributor a positive integer weight from 1 to 1000 on the same scale. Only ratios matter: 20 means twice the contribution of 10. The weights do not need to sum to any fixed total. Do not assess yourself.\nWhat weight do you give bob?",
+          "min_value": 1,
+          "max_value": 1000,
+          "question_type": "numerical"
+        },
+        {
+          "question_name": "peer_1",
+          "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report.\nYou are Alice.\nGive each OTHER contributor a positive integer weight from 1 to 1000 on the same scale. Only ratios matter: 20 means twice the contribution of 10. The weights do not need to sum to any fixed total. Do not assess yourself.\nWhat weight do you give claire?",
+          "min_value": 1,
+          "max_value": 1000,
+          "question_type": "numerical"
+        },
+        {
+          "question_name": "peer_2",
+          "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report.\nYou are Alice.\nGive each OTHER contributor a positive integer weight from 1 to 1000 on the same scale. Only ratios matter: 20 means twice the contribution of 10. The weights do not need to sum to any fixed total. Do not assess yourself.\nWhat weight do you give david?",
+          "min_value": 1,
+          "max_value": 1000,
+          "question_type": "numerical"
+        },
+        {
+          "question_name": "valuation_reason",
+          "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report.\nYou are Alice.\nGive each OTHER contributor a positive integer weight from 1 to 1000 on the same scale. Only ratios matter: 20 means twice the contribution of 10. The weights do not need to sum to any fixed total. Do not assess yourself.\nYour recorded weights are bob: {{ peer_0.answer }}; claire: {{ peer_1.answer }}; david: {{ peer_2.answer }}. Explain your relative assessments briefly.",
+          "question_type": "free_text"
+        }
+      ],
+      "results_path": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated-v2/field-preferences/alice/results.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/credit-simulated-v2/field-preferences/alice/jobs.ep --output /Users/johnhorton/tools/ep/ariel/work/credit-simulated-v2/field-preferences/alice/results.ep",
+      "human_handoff": null
+    },
+    {
+      "participant_id": "bob",
+      "kind": "simulated",
+      "paths": {
+        "survey": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated-v2/field-preferences/bob/survey.ep",
+        "agent_list": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated-v2/field-preferences/bob/agent_list.ep",
+        "jobs": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated-v2/field-preferences/bob/jobs.ep"
+      },
+      "hashes": {
+        "survey": "d88dde41dbbb62d1910dd77f7afa6fb06c670f0c1ecd99c3ae035f1ea1a4a0a9",
+        "agent_list": "d4957531f69b22f33ca7173e64aabbb7006b4b3801227d828d4e0a85e76e540d",
+        "jobs": "fbc2cf5023648ad5002b3dd7576cb225d919072bfa2baf2cf2aac0bcf6371413"
+      },
+      "survey": [
+        {
+          "question_name": "peer_0",
+          "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report.\nYou are Bob.\nGive each OTHER contributor a positive integer weight from 1 to 1000 on the same scale. Only ratios matter: 20 means twice the contribution of 10. The weights do not need to sum to any fixed total. Do not assess yourself.\nWhat weight do you give alice?",
+          "min_value": 1,
+          "max_value": 1000,
+          "question_type": "numerical"
+        },
+        {
+          "question_name": "peer_1",
+          "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report.\nYou are Bob.\nGive each OTHER contributor a positive integer weight from 1 to 1000 on the same scale. Only ratios matter: 20 means twice the contribution of 10. The weights do not need to sum to any fixed total. Do not assess yourself.\nWhat weight do you give claire?",
+          "min_value": 1,
+          "max_value": 1000,
+          "question_type": "numerical"
+        },
+        {
+          "question_name": "peer_2",
+          "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report.\nYou are Bob.\nGive each OTHER contributor a positive integer weight from 1 to 1000 on the same scale. Only ratios matter: 20 means twice the contribution of 10. The weights do not need to sum to any fixed total. Do not assess yourself.\nWhat weight do you give david?",
+          "min_value": 1,
+          "max_value": 1000,
+          "question_type": "numerical"
+        },
+        {
+          "question_name": "valuation_reason",
+          "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report.\nYou are Bob.\nGive each OTHER contributor a positive integer weight from 1 to 1000 on the same scale. Only ratios matter: 20 means twice the contribution of 10. The weights do not need to sum to any fixed total. Do not assess yourself.\nYour recorded weights are alice: {{ peer_0.answer }}; claire: {{ peer_1.answer }}; david: {{ peer_2.answer }}. Explain your relative assessments briefly.",
+          "question_type": "free_text"
+        }
+      ],
+      "results_path": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated-v2/field-preferences/bob/results.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/credit-simulated-v2/field-preferences/bob/jobs.ep --output /Users/johnhorton/tools/ep/ariel/work/credit-simulated-v2/field-preferences/bob/results.ep",
+      "human_handoff": null
+    },
+    {
+      "participant_id": "claire",
+      "kind": "simulated",
+      "paths": {
+        "survey": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated-v2/field-preferences/claire/survey.ep",
+        "agent_list": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated-v2/field-preferences/claire/agent_list.ep",
+        "jobs": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated-v2/field-preferences/claire/jobs.ep"
+      },
+      "hashes": {
+        "survey": "90da6d082938d78f615cc37447252e369dacf75fa877d6efc12e537b0ce8acf0",
+        "agent_list": "0e195b8f0036c624115d3001bc65ae839b01ed73034959f1ac85d506d0d6942a",
+        "jobs": "a5b4e5f0940a376778161d063b8052343b7f2f9946cdffe9d93fc91d7d696c28"
+      },
+      "survey": [
+        {
+          "question_name": "peer_0",
+          "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report.\nYou are Claire.\nGive each OTHER contributor a positive integer weight from 1 to 1000 on the same scale. Only ratios matter: 20 means twice the contribution of 10. The weights do not need to sum to any fixed total. Do not assess yourself.\nWhat weight do you give alice?",
+          "min_value": 1,
+          "max_value": 1000,
+          "question_type": "numerical"
+        },
+        {
+          "question_name": "peer_1",
+          "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report.\nYou are Claire.\nGive each OTHER contributor a positive integer weight from 1 to 1000 on the same scale. Only ratios matter: 20 means twice the contribution of 10. The weights do not need to sum to any fixed total. Do not assess yourself.\nWhat weight do you give bob?",
+          "min_value": 1,
+          "max_value": 1000,
+          "question_type": "numerical"
+        },
+        {
+          "question_name": "peer_2",
+          "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report.\nYou are Claire.\nGive each OTHER contributor a positive integer weight from 1 to 1000 on the same scale. Only ratios matter: 20 means twice the contribution of 10. The weights do not need to sum to any fixed total. Do not assess yourself.\nWhat weight do you give david?",
+          "min_value": 1,
+          "max_value": 1000,
+          "question_type": "numerical"
+        },
+        {
+          "question_name": "valuation_reason",
+          "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report.\nYou are Claire.\nGive each OTHER contributor a positive integer weight from 1 to 1000 on the same scale. Only ratios matter: 20 means twice the contribution of 10. The weights do not need to sum to any fixed total. Do not assess yourself.\nYour recorded weights are alice: {{ peer_0.answer }}; bob: {{ peer_1.answer }}; david: {{ peer_2.answer }}. Explain your relative assessments briefly.",
+          "question_type": "free_text"
+        }
+      ],
+      "results_path": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated-v2/field-preferences/claire/results.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/credit-simulated-v2/field-preferences/claire/jobs.ep --output /Users/johnhorton/tools/ep/ariel/work/credit-simulated-v2/field-preferences/claire/results.ep",
+      "human_handoff": null
+    },
+    {
+      "participant_id": "david",
+      "kind": "simulated",
+      "paths": {
+        "survey": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated-v2/field-preferences/david/survey.ep",
+        "agent_list": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated-v2/field-preferences/david/agent_list.ep",
+        "jobs": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated-v2/field-preferences/david/jobs.ep"
+      },
+      "hashes": {
+        "survey": "3e9359965b50cae340b2cf2aedbac980dbaf697a3b5ac7b07a32acb996a27083",
+        "agent_list": "0381b6c5d474fd74a44f6c6f054d2221912cc3b13aa39dcdc83478b42cb7ee57",
+        "jobs": "61cc80efaacf44888c3f79fc22e552034c01885cea9cb1d0d9fc9331a6656e6a"
+      },
+      "survey": [
+        {
+          "question_name": "peer_0",
+          "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report.\nYou are David.\nGive each OTHER contributor a positive integer weight from 1 to 1000 on the same scale. Only ratios matter: 20 means twice the contribution of 10. The weights do not need to sum to any fixed total. Do not assess yourself.\nWhat weight do you give alice?",
+          "min_value": 1,
+          "max_value": 1000,
+          "question_type": "numerical"
+        },
+        {
+          "question_name": "peer_1",
+          "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report.\nYou are David.\nGive each OTHER contributor a positive integer weight from 1 to 1000 on the same scale. Only ratios matter: 20 means twice the contribution of 10. The weights do not need to sum to any fixed total. Do not assess yourself.\nWhat weight do you give bob?",
+          "min_value": 1,
+          "max_value": 1000,
+          "question_type": "numerical"
+        },
+        {
+          "question_name": "peer_2",
+          "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report.\nYou are David.\nGive each OTHER contributor a positive integer weight from 1 to 1000 on the same scale. Only ratios matter: 20 means twice the contribution of 10. The weights do not need to sum to any fixed total. Do not assess yourself.\nWhat weight do you give claire?",
+          "min_value": 1,
+          "max_value": 1000,
+          "question_type": "numerical"
+        },
+        {
+          "question_name": "valuation_reason",
+          "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report.\nYou are David.\nGive each OTHER contributor a positive integer weight from 1 to 1000 on the same scale. Only ratios matter: 20 means twice the contribution of 10. The weights do not need to sum to any fixed total. Do not assess yourself.\nYour recorded weights are alice: {{ peer_0.answer }}; bob: {{ peer_1.answer }}; claire: {{ peer_2.answer }}. Explain your relative assessments briefly.",
+          "question_type": "free_text"
+        }
+      ],
+      "results_path": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated-v2/field-preferences/david/results.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/credit-simulated-v2/field-preferences/david/jobs.ep --output /Users/johnhorton/tools/ep/ariel/work/credit-simulated-v2/field-preferences/david/results.ep",
+      "human_handoff": null
+    }
+  ],
+  "expected_participants": 4,
+  "expected_answers": 16,
+  "simulated_answers": 16,
+  "edsl_version": "1.0.8.dev1",
+  "output": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated-v2/field-preferences",
+  "conversion": null,
+  "record_hash": "217380f629573c943e3e667be2234ff282fe32ec7f6ebd33add6684a0472aa02"
+}

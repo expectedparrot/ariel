@@ -1,0 +1,265 @@
+{
+  "study": {
+    "type": "fare",
+    "title": "Split a shared ride",
+    "description": "A fictional worked example of fair division. The table lists total vehicle costs before calculating any individual payments.",
+    "participants": [
+      {
+        "id": "alice",
+        "name": "Alice",
+        "kind": "simulated",
+        "persona": "You are Alice. Explain your own judgments honestly and do not invent others\u2019 preferences."
+      },
+      {
+        "id": "bob",
+        "name": "Bob",
+        "kind": "simulated",
+        "persona": "You are Bob. Explain your own judgments honestly and do not invent others\u2019 preferences."
+      },
+      {
+        "id": "claire",
+        "name": "Claire",
+        "kind": "simulated",
+        "persona": "You are Claire. Explain your own judgments honestly and do not invent others\u2019 preferences."
+      }
+    ],
+    "currency": "USD",
+    "cost_source": "Authored line-route example: shared origin, destinations at 5, 9 and 12 cost units. A subset pays its farthest distance.",
+    "coalition_costs": {
+      "": 0,
+      "alice": 5,
+      "bob": 9,
+      "claire": 12,
+      "alice|bob": 9,
+      "alice|claire": 12,
+      "bob|claire": 12,
+      "alice|bob|claire": 12
+    }
+  },
+  "snapshot": {
+    "schema_version": 1,
+    "id": "cd5944b841d8427d91bc8d54b048788e",
+    "created_at": "2026-09-08T17:55:10.771254+00:00",
+    "study_hash": "2b582d1c0bde166011f7e9a1fb19b8a82e41a302e2fefaa32ff19e1c008f7eed",
+    "preferences_id": "0094d4c6e94e43f58ad2d5af0e583f2a",
+    "values": {
+      "alice": {
+        "confirmed": true
+      },
+      "bob": {
+        "confirmed": true
+      },
+      "claire": {
+        "confirmed": true
+      }
+    },
+    "sources": {
+      "alice": "llm",
+      "bob": "llm",
+      "claire": "llm"
+    },
+    "record_hash": "150d8596e109158507ee3d3fdcb393d9a08498c3ea931723c114871f2e8d6a11"
+  },
+  "run": {
+    "schema_version": 1,
+    "id": "16276b166f87419893afe83cd3a4c87f",
+    "created_at": "2026-09-08T17:55:10.772386+00:00",
+    "study_hash": "2b582d1c0bde166011f7e9a1fb19b8a82e41a302e2fefaa32ff19e1c008f7eed",
+    "snapshot_id": "cd5944b841d8427d91bc8d54b048788e",
+    "allocation": {
+      "method": "fare-shapley-exact-v1",
+      "payments": {
+        "alice": 1.6666666666666667,
+        "bob": 3.6666666666666665,
+        "claire": 6.666666666666667
+      },
+      "exact_payments": {
+        "alice": "5/3",
+        "bob": "11/3",
+        "claire": "20/3"
+      },
+      "settlement_payments": {
+        "alice": 1.67,
+        "bob": 3.67,
+        "claire": 6.66
+      },
+      "total_fare": 12.0,
+      "solver": {
+        "optimality": "exact rational subset formula",
+        "coalitions": 8
+      },
+      "assumptions": [
+        "Complete nonnegative monotone coalition fares supplied externally; no routing or live fare API is called.",
+        "A coalition cost is what that subset would pay alone for the same trip model.",
+        "Shapley payments average each passenger\u2019s marginal cost across all joining orders.",
+        "Individual rationality and coalition stability are checked for these inputs, not guaranteed for arbitrary tables."
+      ],
+      "reference": "https://agt2017.net.technion.ac.il/files/2017/07/AGTIJCAI2017_paper_8_ChenLPWZ.pdf",
+      "warnings": [],
+      "verification": {
+        "budget_balanced": true,
+        "nonnegative": true,
+        "individual_rationality": true,
+        "core": true,
+        "settlement": {
+          "budget_balanced": true,
+          "nonnegative": true,
+          "individual_rationality": true,
+          "core": true
+        },
+        "shapley_matches": true,
+        "rounded_as_specified": true,
+        "display_matches": true,
+        "passed": true,
+        "scope": "Exact rational verification by every joining permutation, accounting, individual rationality and all coalitions; cent rounding checked separately."
+      }
+    },
+    "record_hash": "ce19b5bd9c9e62ffb982bfba47b0092edb1d8e871c0ac86094e1871461e8103f"
+  },
+  "verification": {
+    "budget_balanced": true,
+    "nonnegative": true,
+    "individual_rationality": true,
+    "core": true,
+    "settlement": {
+      "budget_balanced": true,
+      "nonnegative": true,
+      "individual_rationality": true,
+      "core": true
+    },
+    "shapley_matches": true,
+    "rounded_as_specified": true,
+    "display_matches": true,
+    "passed": true,
+    "scope": "Exact rational verification by every joining permutation, accounting, individual rationality and all coalitions; cent rounding checked separately."
+  },
+  "reactions": {
+    "schema_version": 1,
+    "id": "b03ebdbd2ee048de809558ff9404f3e0",
+    "created_at": "2026-09-08T18:20:58.182524+00:00",
+    "study_hash": "2b582d1c0bde166011f7e9a1fb19b8a82e41a302e2fefaa32ff19e1c008f7eed",
+    "field_id": "259ac0aead374ad2a620e2398c5bd86a",
+    "run_id": "16276b166f87419893afe83cd3a4c87f",
+    "instrument_version": "fare-reactions-v1",
+    "history_sources": [
+      {
+        "kind": "preferences",
+        "id": "0094d4c6e94e43f58ad2d5af0e583f2a",
+        "record_hash": "0f54c3ab173b433f067a901e41f671b84a9189731f69ed76e5b3bf579da59b21"
+      }
+    ],
+    "rows": [
+      {
+        "participant_id": "alice",
+        "source": "llm",
+        "answers": {
+          "fairness": 5,
+          "acceptance": "accept",
+          "explanation": "As Alice, my judgment regarding the proposed outcome of the shared ride payment division is based on a fair assessment of the total costs incurred and the distances traveled by each participant. \n\n1. **My Payment**: I am set to pay $1.67, which I believe is reasonable given the total fare of $12. This amount reflects my share of the costs based on the distance I traveled relative to the other passengers. Since my individual cost was the lowest, it makes sense that my payment is also the least.\n\n2. **Concerns About the Group**: While I feel comfortable with my own payment, I also recognize the need for fairness among Bob and Claire. Bob's payment of $3.67 and Claire's payment of $6.66 seem to be aligned with the costs they incurred based on the distances they traveled. Ensuring that everyone pays a fair share is crucial for maintaining good relationships and trust within the group.\n\nOverall, I accept the proposed outcome because it reflects a logical division of the total fare based on each person's contribution to the ride. My decision to accept and rate it a 5 is based on the clarity of the cost breakdown and the fairness of the individual payments."
+        },
+        "comments": {
+          "fairness_comment": "The proposed outcome seems fair as it takes into account the total costs and distributes them based on the individual contributions to the shared ride. Each participant's payment reflects their share of the total fare, making it reasonable.",
+          "acceptance_comment": "I believe the proposed settlement payments fairly reflect the costs incurred by each participant based on the distances traveled. The division seems logical and equitable, considering the total fare and individual contributions.",
+          "explanation_comment": null
+        },
+        "model": {
+          "model": "gpt-4o-mini",
+          "parameters": {
+            "frequency_penalty": 0,
+            "logprobs": false,
+            "max_tokens": 1000,
+            "presence_penalty": 0,
+            "reasoning_effort": null,
+            "temperature": 0.5,
+            "top_logprobs": 3,
+            "top_p": 1
+          },
+          "inference_service": "openai"
+        },
+        "source_sha256": "7b1308daaec5e18e156299703c71f2a33d57efce45bf5af8ba7fe19da22a5deb",
+        "human_survey_uuid": null
+      },
+      {
+        "participant_id": "bob",
+        "source": "llm",
+        "answers": {
+          "fairness": 5,
+          "acceptance": "accept",
+          "explanation": "As Bob, I accept the proposed outcome of the settlement payments, which are $1.67 for Alice, $3.67 for myself, and $6.66 for Claire, totaling $12.00. \n\nMy judgment is based on the following considerations:\n\n1. **Fair Division Principle**: The proposed payments seem to reflect a fair division of the total costs based on the distances traveled by each participant. Each person's contribution is aligned with their respective share of the total ride expenses, which I believe is essential for fairness in a shared ride scenario.\n\n2. **My Own Payment**: I am comfortable with my payment of $3.67. It feels reasonable considering the overall cost of the ride and my share of the expenses. I appreciate that the calculation takes into account the distances involved, ensuring that I am not overpaying relative to my contribution to the ride.\n\n3. **Group Considerations**: While I cannot speak for Alice or Claire, I believe that the proposed outcome addresses the need for fairness among all participants. It seems to balance the costs based on their respective travel needs, which should lead to a satisfactory resolution for everyone involved.\n\nOverall, I rate this outcome a 5 because it aligns with my understanding of fair division principles and addresses my own financial responsibility in a way that feels justifiable."
+        },
+        "comments": {
+          "fairness_comment": "The proposed outcome seems fair as it takes into account the total fare and divides it among the participants based on their respective shares. Each person's payment appears reasonable in relation to the total cost of the ride.",
+          "acceptance_comment": "I believe the proposed settlement payments reflect a fair division of the total fare based on the distances traveled by each participant. The amounts seem reasonable given the overall costs and the contributions of each person.",
+          "explanation_comment": null
+        },
+        "model": {
+          "model": "gpt-4o-mini",
+          "parameters": {
+            "frequency_penalty": 0,
+            "logprobs": false,
+            "max_tokens": 1000,
+            "presence_penalty": 0,
+            "reasoning_effort": null,
+            "temperature": 0.5,
+            "top_logprobs": 3,
+            "top_p": 1
+          },
+          "inference_service": "openai"
+        },
+        "source_sha256": "2d13ac03039371c0b0d3be5fb4fa54534f57b7b99d67497449d91e40d8cce16b",
+        "human_survey_uuid": null
+      },
+      {
+        "participant_id": "claire",
+        "source": "llm",
+        "answers": {
+          "fairness": 6,
+          "acceptance": "accept",
+          "explanation": "In this scenario, I accepted the proposed settlement payments and rated it a 6. My judgment is based on a few key considerations.\n\nFirst, looking at my own outcome, I have a settlement payment of $6.66, which reflects the fact that I have the longest distance to travel among the three of us. Given that the total fare for the ride is $12.00, it seems reasonable that my payment would be higher than that of Alice and Bob. This aligns with the principle of fair division based on the distance traveled, which I believe is a fair way to assess individual contributions to the total cost.\n\nNow, regarding the group's dynamics, I noticed that Alice and Bob's payments are significantly lower at $1.67 and $3.67, respectively. This distribution appears fair in the context of the distances involved. Alice's shorter distance justifies her lower payment, while Bob's slightly longer distance than Alice's accounts for his higher share.\n\nOverall, I think the settlement payments effectively reflect the distances traveled by each participant, ensuring that the total costs are evenly divided based on individual contributions. My acceptance and rating of 6 indicate that while I believe the outcome is fair, there might be room for slight adjustments or discussions about how we reached these figures, particularly if any of the other participants feel differently about their contributions or the fairness of the division. However, I feel confident that the proposed settlement is a reasonable approach to dividing the costs of the shared ride."
+        },
+        "comments": {
+          "fairness_comment": "I chose this option because the proposed settlement payments seem reasonable and reflect a fair division based on the distances traveled by each passenger. While I do have the highest payment, it aligns with my longer distance, and the amounts for Alice and Bob also appear proportional to their contributions.",
+          "acceptance_comment": "I believe the proposed settlement payments fairly reflect the distances traveled by each passenger. Since I have the longest distance, my payment is higher, while Alice and Bob's payments are proportionate to their shorter distances. The total fare matches the total costs, so I find the division reasonable.",
+          "explanation_comment": null
+        },
+        "model": {
+          "model": "gpt-4o-mini",
+          "parameters": {
+            "frequency_penalty": 0,
+            "logprobs": false,
+            "max_tokens": 1000,
+            "presence_penalty": 0,
+            "reasoning_effort": null,
+            "temperature": 0.5,
+            "top_logprobs": 3,
+            "top_p": 1
+          },
+          "inference_service": "openai"
+        },
+        "source_sha256": "cd323a8917154563aaaf8ffe46a427426bd3ff7a987b0ccd9cfe2d6d3396a15f",
+        "human_survey_uuid": null
+      }
+    ],
+    "values": null,
+    "originals": [
+      {
+        "path": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated-v2/.ariel/evidence/d7b409fd477c4cd997f6cf0ad43fa867/0-results.ep",
+        "sha256": "7b1308daaec5e18e156299703c71f2a33d57efce45bf5af8ba7fe19da22a5deb"
+      },
+      {
+        "path": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated-v2/.ariel/evidence/d7b409fd477c4cd997f6cf0ad43fa867/1-results.ep",
+        "sha256": "2d13ac03039371c0b0d3be5fb4fa54534f57b7b99d67497449d91e40d8cce16b"
+      },
+      {
+        "path": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated-v2/.ariel/evidence/d7b409fd477c4cd997f6cf0ad43fa867/2-results.ep",
+        "sha256": "cd323a8917154563aaaf8ffe46a427426bd3ff7a987b0ccd9cfe2d6d3396a15f"
+      }
+    ],
+    "sources": {
+      "alice": "llm",
+      "bob": "llm",
+      "claire": "llm"
+    },
+    "record_hash": "3788c1f726c9a4247d4bbd80ad40476cd73b905d409cd4afd218e624bfb29c3a"
+  }
+}

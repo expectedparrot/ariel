@@ -1,0 +1,422 @@
+{
+  "study": {
+    "type": "goods",
+    "title": "Divide household goods",
+    "description": "A fictional worked example. Fixture answers are authored, not human or model evidence.",
+    "participants": [
+      {
+        "id": "alice",
+        "name": "Alice",
+        "kind": "simulated",
+        "persona": "You work from home and value a good desk and reading light."
+      },
+      {
+        "id": "bob",
+        "name": "Bob",
+        "kind": "simulated",
+        "persona": "You commute by bicycle and value outdoor mobility."
+      },
+      {
+        "id": "claire",
+        "name": "Claire",
+        "kind": "simulated",
+        "persona": "You enjoy furnishing a comfortable living room."
+      }
+    ],
+    "items": [
+      {
+        "id": "desk",
+        "name": "Desk",
+        "description": "Work desk"
+      },
+      {
+        "id": "bike",
+        "name": "Bike",
+        "description": "City bicycle"
+      },
+      {
+        "id": "lamp",
+        "name": "Lamp",
+        "description": "Reading lamp"
+      },
+      {
+        "id": "rug",
+        "name": "Rug",
+        "description": "Living room rug"
+      },
+      {
+        "id": "chair",
+        "name": "Chair",
+        "description": "Armchair"
+      }
+    ]
+  },
+  "snapshot": {
+    "schema_version": 1,
+    "id": "2281882a84a740c8aaaea39d970da5ea",
+    "created_at": "2026-09-08T15:11:12.130706+00:00",
+    "study_hash": "43e64d6c7838ed3ccbe06d41b6bd3ff277d2cdeda13ae08023eceb4987c9a401",
+    "preferences_id": "267530d05ce74aa9aef543d7abf4b670",
+    "values": {
+      "alice": {
+        "desk": 500,
+        "bike": 0,
+        "lamp": 300,
+        "rug": 0,
+        "chair": 200
+      },
+      "bob": {
+        "desk": 0,
+        "bike": 600,
+        "lamp": 0,
+        "rug": 200,
+        "chair": 200
+      },
+      "claire": {
+        "desk": 0,
+        "bike": 200,
+        "lamp": 100,
+        "rug": 400,
+        "chair": 300
+      }
+    },
+    "sources": {
+      "alice": "llm",
+      "bob": "llm",
+      "claire": "llm"
+    },
+    "record_hash": "a59eba2c240c65bcaa75c70c55849103dafa6cef6af3de5aaebe4ba4704b5711"
+  },
+  "run": {
+    "schema_version": 1,
+    "id": "ea6c0a6deeca4bb1bb247ecf87acc6bf",
+    "created_at": "2026-09-08T15:11:12.133446+00:00",
+    "study_hash": "43e64d6c7838ed3ccbe06d41b6bd3ff277d2cdeda13ae08023eceb4987c9a401",
+    "snapshot_id": "2281882a84a740c8aaaea39d970da5ea",
+    "allocation": {
+      "method": "goods-mnw-exhaustive-v1",
+      "bundles": {
+        "alice": [
+          "desk",
+          "lamp"
+        ],
+        "bob": [
+          "bike"
+        ],
+        "claire": [
+          "chair",
+          "rug"
+        ]
+      },
+      "solver": {
+        "optimality": "exact exhaustive search",
+        "assignments_examined": 243,
+        "objective": [
+          3,
+          336000000
+        ]
+      },
+      "assumptions": [
+        "Indivisible goods, additive nonnegative integer values, equal entitlements.",
+        "First maximize the number of positive-utility recipients, then their utility product.",
+        "No payments or fractional goods; exact search is bounded to 100000 assignments."
+      ],
+      "reference": "https://www.cs.toronto.edu/~nisarg/papers/mnw.pdf",
+      "warnings": [],
+      "verification": {
+        "feasible": true,
+        "envy_free": true,
+        "ef1": true,
+        "comparisons": [
+          {
+            "participant": "alice",
+            "other": "alice",
+            "own": 800,
+            "other_bundle": 800,
+            "envy": 0,
+            "envy_after_one_removal": 0
+          },
+          {
+            "participant": "alice",
+            "other": "bob",
+            "own": 800,
+            "other_bundle": 0,
+            "envy": 0,
+            "envy_after_one_removal": 0
+          },
+          {
+            "participant": "alice",
+            "other": "claire",
+            "own": 800,
+            "other_bundle": 200,
+            "envy": 0,
+            "envy_after_one_removal": 0
+          },
+          {
+            "participant": "bob",
+            "other": "alice",
+            "own": 600,
+            "other_bundle": 0,
+            "envy": 0,
+            "envy_after_one_removal": 0
+          },
+          {
+            "participant": "bob",
+            "other": "bob",
+            "own": 600,
+            "other_bundle": 600,
+            "envy": 0,
+            "envy_after_one_removal": 0
+          },
+          {
+            "participant": "bob",
+            "other": "claire",
+            "own": 600,
+            "other_bundle": 400,
+            "envy": 0,
+            "envy_after_one_removal": 0
+          },
+          {
+            "participant": "claire",
+            "other": "alice",
+            "own": 700,
+            "other_bundle": 100,
+            "envy": 0,
+            "envy_after_one_removal": 0
+          },
+          {
+            "participant": "claire",
+            "other": "bob",
+            "own": 700,
+            "other_bundle": 200,
+            "envy": 0,
+            "envy_after_one_removal": 0
+          },
+          {
+            "participant": "claire",
+            "other": "claire",
+            "own": 700,
+            "other_bundle": 700,
+            "envy": 0,
+            "envy_after_one_removal": 0
+          }
+        ],
+        "pareto_optimal": true,
+        "passed": true,
+        "scope": "Exact integer EF1 checks and exhaustive Pareto-dominance search. MNW optimality is established by the solver enumeration, not independently reoptimized here."
+      }
+    },
+    "record_hash": "7c7df5f7bb8961c44d0a4619a3a41b803694d66844ce5852b1dee12a81591059"
+  },
+  "verification": {
+    "feasible": true,
+    "envy_free": true,
+    "ef1": true,
+    "comparisons": [
+      {
+        "participant": "alice",
+        "other": "alice",
+        "own": 800,
+        "other_bundle": 800,
+        "envy": 0,
+        "envy_after_one_removal": 0
+      },
+      {
+        "participant": "alice",
+        "other": "bob",
+        "own": 800,
+        "other_bundle": 0,
+        "envy": 0,
+        "envy_after_one_removal": 0
+      },
+      {
+        "participant": "alice",
+        "other": "claire",
+        "own": 800,
+        "other_bundle": 200,
+        "envy": 0,
+        "envy_after_one_removal": 0
+      },
+      {
+        "participant": "bob",
+        "other": "alice",
+        "own": 600,
+        "other_bundle": 0,
+        "envy": 0,
+        "envy_after_one_removal": 0
+      },
+      {
+        "participant": "bob",
+        "other": "bob",
+        "own": 600,
+        "other_bundle": 600,
+        "envy": 0,
+        "envy_after_one_removal": 0
+      },
+      {
+        "participant": "bob",
+        "other": "claire",
+        "own": 600,
+        "other_bundle": 400,
+        "envy": 0,
+        "envy_after_one_removal": 0
+      },
+      {
+        "participant": "claire",
+        "other": "alice",
+        "own": 700,
+        "other_bundle": 100,
+        "envy": 0,
+        "envy_after_one_removal": 0
+      },
+      {
+        "participant": "claire",
+        "other": "bob",
+        "own": 700,
+        "other_bundle": 200,
+        "envy": 0,
+        "envy_after_one_removal": 0
+      },
+      {
+        "participant": "claire",
+        "other": "claire",
+        "own": 700,
+        "other_bundle": 700,
+        "envy": 0,
+        "envy_after_one_removal": 0
+      }
+    ],
+    "pareto_optimal": true,
+    "passed": true,
+    "scope": "Exact integer EF1 checks and exhaustive Pareto-dominance search. MNW optimality is established by the solver enumeration, not independently reoptimized here."
+  },
+  "reactions": {
+    "schema_version": 1,
+    "id": "bd5766b7269d49558134dbc5d6d04560",
+    "created_at": "2026-09-08T16:34:01.375795+00:00",
+    "study_hash": "43e64d6c7838ed3ccbe06d41b6bd3ff277d2cdeda13ae08023eceb4987c9a401",
+    "field_id": "7903eba2db96475097aec28c8b6f35ce",
+    "run_id": "ea6c0a6deeca4bb1bb247ecf87acc6bf",
+    "instrument_version": "goods-reactions-v1",
+    "history_sources": [
+      {
+        "kind": "preferences",
+        "id": "267530d05ce74aa9aef543d7abf4b670",
+        "record_hash": "9d6f206ec518da4b20e3d6b6fb412c0114ad16ca60c1fc24f5f559a42a75d137"
+      }
+    ],
+    "rows": [
+      {
+        "participant_id": "alice",
+        "source": "llm",
+        "answers": {
+          "fairness": 5,
+          "acceptance": "accept",
+          "explanation": "I accepted the proposed outcome of the bundle division because it aligns well with my priorities and needs as someone who works from home. My bundle includes the desk and the lamp, which are both essential for my productivity and comfort. The desk, valued at $500, is crucial for my work setup, while the lamp, valued at $300, provides the necessary lighting for both work and leisure reading. \n\nFrom my perspective, this division reflects a fair allocation of items based on their utility to me. I appreciate that my most valued items are included in my bundle, ensuring that I can maintain a conducive work environment.\n\nHowever, regarding the group\u2019s outcome, I do have some concerns. While I understand that other participants may have different preferences, I wonder if Bob's allocation of the bike, which I valued at $0, may not reflect its actual utility to him. Similarly, Claire's bundle includes the chair and rug, but I question whether those items hold the same significance for her as my desk and lamp do for me. \n\nOverall, my judgment to accept the outcome is based on my personal needs and the importance of the items I received, while also recognizing that the other participants might have differing views on the value of their allocated items."
+        },
+        "comments": {
+          "fairness_comment": "I chose this option because while I value my desk and lamp highly, I recognize that others may have different needs. The proposed bundle does not leave me with any items that I find essential, but it does reflect a fair distribution based on the overall values assigned.",
+          "acceptance_comment": "I accept the proposal because it aligns well with my priorities. I value both the desk and the lamp highly, as they are essential for my work-from-home setup and reading. The proposed division allows me to retain the items that enhance my productivity and comfort.",
+          "explanation_comment": null
+        },
+        "model": {
+          "model": "gpt-4o-mini",
+          "parameters": {
+            "frequency_penalty": 0,
+            "logprobs": false,
+            "max_tokens": 1000,
+            "presence_penalty": 0,
+            "reasoning_effort": null,
+            "temperature": 0.5,
+            "top_logprobs": 3,
+            "top_p": 1
+          },
+          "inference_service": "openai"
+        },
+        "source_sha256": "d5811db4f91f220c6882a6453f06145c45b4edde4de5cede42a4ec36fbf699b8",
+        "human_survey_uuid": null
+      },
+      {
+        "participant_id": "bob",
+        "source": "llm",
+        "answers": {
+          "fairness": 1,
+          "acceptance": "reject",
+          "explanation": "I appreciate the proposed outcome, but I have some concerns regarding the division of household goods. My bundle consists solely of my bike, which I value highly at 600. This reflects its critical role in my daily commuting and outdoor mobility. However, I see that the other participants, Alice and Claire, are receiving items that I believe may not align with their needs or preferences, especially since my assessment of the desk and lamp was zero. \n\nFrom a personal perspective, I feel satisfied with my outcome as I prioritize my bicycle above all else, given its importance to my lifestyle. However, I\u2019m concerned that the division isn't equitable or reflective of the true value each participant places on their items. For instance, Alice receiving a desk and lamp, which I valued at 0, raises questions about whether these items will be useful to her. Similarly, Claire's bundle includes a chair and rug, both valued at 200, which may not align with her specific needs.\n\nIn summary, while my outcome reflects my personal values, I believe the overall distribution could be improved to better suit everyone\u2019s preferences and needs. Therefore, I must reject the proposed outcome and suggest a more balanced approach that considers each participant's lifestyle and preferences more thoroughly."
+        },
+        "comments": {
+          "fairness_comment": "The proposal seems very unfair to me because my bundle only includes my bike, which I valued at 600, while the other participants are getting multiple items that together could have a higher overall value. I feel that my essential item is undervalued in this distribution, especially since I rely on it for my daily commuting and outdoor mobility.",
+          "acceptance_comment": "I believe my bundle should include the bike since it's essential for my commuting and outdoor mobility. However, I would like to discuss the distribution of the other items further, as I feel they should be allocated differently based on their value to me.",
+          "explanation_comment": null
+        },
+        "model": {
+          "model": "gpt-4o-mini",
+          "parameters": {
+            "frequency_penalty": 0,
+            "logprobs": false,
+            "max_tokens": 1000,
+            "presence_penalty": 0,
+            "reasoning_effort": null,
+            "temperature": 0.5,
+            "top_logprobs": 3,
+            "top_p": 1
+          },
+          "inference_service": "openai"
+        },
+        "source_sha256": "30d5f209616b98bcb2de0db290dbc083a4457491e6049a4fea1bb0d3fc8cd51d",
+        "human_survey_uuid": null
+      },
+      {
+        "participant_id": "claire",
+        "source": "llm",
+        "answers": {
+          "fairness": 5,
+          "acceptance": "accept",
+          "explanation": "As Claire, my focus has always been on creating a comfortable living room, and my assessments reflect that mindset. Let's break down my judgment regarding the proposed outcome.\n\n**My Bundle:**\n- **Chair (300)**: This is a crucial piece for comfort and relaxation in the living room. It allows for a cozy seating arrangement, encouraging people to sit back and enjoy the space.\n- **Rug (400)**: The rug adds warmth and a sense of homeliness, making the living room inviting. It ties the room together aesthetically and adds comfort underfoot.\n\n**Total Value of My Bundle: 700**\n\n**Judgment Explanation:**\n1. **Personal Preference**: I feel satisfied with my bundle because both the chair and the rug are essential for creating the atmosphere I envision for a living room. They contribute significantly to comfort and style, which are my priorities.\n\n2. **Concerns About the Group**: While I understand that Alice and Bob have their preferences, I believe my bundle is well-justified based on the values assigned to each item. I recognize that their choices might differ, but my focus remains on what enhances the living room's comfort. \n\nIn summary, I accepted the proposed outcome and rated it a 5 because it aligns with my values and goals for a cozy living space. The distribution seems fair, and I appreciate that my preferences were taken into consideration while forming the bundles."
+        },
+        "comments": {
+          "fairness_comment": "I believe the proposed outcome is fairly balanced. While I value the chair and rug highly, the distribution of items among participants seems to reflect their respective values and contributions to the living room. However, I might have preferred a different arrangement that included more items that enhance comfort in my bundle.",
+          "acceptance_comment": "I believe the proposed bundle reflects a fair distribution of items based on their value and comfort contribution to a living room. My items, the chair and rug, are essential for creating a cozy atmosphere, which aligns with my preferences for furnishing a comfortable living room.",
+          "explanation_comment": null
+        },
+        "model": {
+          "model": "gpt-4o-mini",
+          "parameters": {
+            "frequency_penalty": 0,
+            "logprobs": false,
+            "max_tokens": 1000,
+            "presence_penalty": 0,
+            "reasoning_effort": null,
+            "temperature": 0.5,
+            "top_logprobs": 3,
+            "top_p": 1
+          },
+          "inference_service": "openai"
+        },
+        "source_sha256": "59f0036b1e59c59dfc3d4ab43f055f07cffb3dc3d2250990e860f2d1dc76c88a",
+        "human_survey_uuid": null
+      }
+    ],
+    "values": null,
+    "originals": [
+      {
+        "path": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/.ariel/evidence/48fd36711829474d93e8957569b254f4/0-results.ep",
+        "sha256": "d5811db4f91f220c6882a6453f06145c45b4edde4de5cede42a4ec36fbf699b8"
+      },
+      {
+        "path": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/.ariel/evidence/48fd36711829474d93e8957569b254f4/1-results.ep",
+        "sha256": "30d5f209616b98bcb2de0db290dbc083a4457491e6049a4fea1bb0d3fc8cd51d"
+      },
+      {
+        "path": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/.ariel/evidence/48fd36711829474d93e8957569b254f4/2-results.ep",
+        "sha256": "59f0036b1e59c59dfc3d4ab43f055f07cffb3dc3d2250990e860f2d1dc76c88a"
+      }
+    ],
+    "sources": {
+      "alice": "llm",
+      "bob": "llm",
+      "claire": "llm"
+    },
+    "record_hash": "e8a7cd236a9529c3cee21c18cd41287fc6e9675b12013ac8349d5eb2e1a347a1"
+  }
+}

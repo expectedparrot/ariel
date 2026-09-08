@@ -1,0 +1,17 @@
+{
+  "alice": {
+    "garden": 1400,
+    "large": 950,
+    "quiet": 650
+  },
+  "bob": {
+    "garden": 950,
+    "large": 1450,
+    "quiet": 600
+  },
+  "claire": {
+    "garden": 1000,
+    "large": 700,
+    "quiet": 1300
+  }
+}

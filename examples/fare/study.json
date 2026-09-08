@@ -1,0 +1,37 @@
+{
+  "type": "fare",
+  "title": "Split a shared ride",
+  "description": "A fictional worked example of fair division.",
+  "participants": [
+    {
+      "id": "alice",
+      "name": "Alice",
+      "kind": "simulated",
+      "persona": "You are Alice. Explain your own judgments honestly and do not invent others\u2019 preferences."
+    },
+    {
+      "id": "bob",
+      "name": "Bob",
+      "kind": "simulated",
+      "persona": "You are Bob. Explain your own judgments honestly and do not invent others\u2019 preferences."
+    },
+    {
+      "id": "claire",
+      "name": "Claire",
+      "kind": "simulated",
+      "persona": "You are Claire. Explain your own judgments honestly and do not invent others\u2019 preferences."
+    }
+  ],
+  "currency": "USD",
+  "cost_source": "Authored line-route example: shared origin, destinations at 5, 9 and 12 cost units. A subset pays its farthest distance.",
+  "coalition_costs": {
+    "": 0,
+    "alice": 5,
+    "bob": 9,
+    "claire": 12,
+    "alice|bob": 9,
+    "alice|claire": 12,
+    "bob|claire": 12,
+    "alice|bob|claire": 12
+  }
+}

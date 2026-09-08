@@ -1,0 +1,50 @@
+[
+  {
+    "question_name": "payment_direction",
+    "question_text": "Three roommates in Cambridge\nThree fictional roommates share an apartment. Common spaces are identical for everyone.\nTotal monthly rent: 3000 USD.\ngarden: Garden room. Medium size, quiet courtyard, excellent daylight, small closet.\nlarge: Large street room. Largest room, large closet, bright, noticeable street noise.\nquiet: Quiet interior room. Smallest room, very quiet, little daylight, blackout curtains.\n\nYou are Claire (claire).\nYou are a tenant. You PAY the listed monthly rent to live in your assigned room; you do not receive this money. For the same room, paying less leaves you with more money.\nYour previously submitted room valuations, in USD: {'garden': 900.0, 'large': 0.0, 'quiet': 2100.0}\nThese valuations express the value you place on living in each room. They are not amounts you are owed, and are not instructions to charge you exactly that much. In this model, your net benefit equals your value for your room MINUS the rent you pay.\nProposed rooms and monthly rent each tenant would PAY:\nAlice: garden, 700.00 USD\nBob: large, 700.00 USD\nClaire: quiet, 1600.00 USD\nEvaluate the proposal from your perspective. You know your own valuations; the other tenants' valuations are not shown. Do not assume they value rooms the same way you do.\nComprehension check: under this proposal, do you pay the listed rent or receive it?",
+    "question_options": [
+      "I pay the listed rent",
+      "I receive the listed rent",
+      "I am unsure"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "question_name": "net_benefit",
+    "question_text": "Three roommates in Cambridge\nThree fictional roommates share an apartment. Common spaces are identical for everyone.\nTotal monthly rent: 3000 USD.\ngarden: Garden room. Medium size, quiet courtyard, excellent daylight, small closet.\nlarge: Large street room. Largest room, large closet, bright, noticeable street noise.\nquiet: Quiet interior room. Smallest room, very quiet, little daylight, blackout curtains.\n\nYou are Claire (claire).\nYou are a tenant. You PAY the listed monthly rent to live in your assigned room; you do not receive this money. For the same room, paying less leaves you with more money.\nYour previously submitted room valuations, in USD: {'garden': 900.0, 'large': 0.0, 'quiet': 2100.0}\nThese valuations express the value you place on living in each room. They are not amounts you are owed, and are not instructions to charge you exactly that much. In this model, your net benefit equals your value for your room MINUS the rent you pay.\nProposed rooms and monthly rent each tenant would PAY:\nAlice: garden, 700.00 USD\nBob: large, 700.00 USD\nClaire: quiet, 1600.00 USD\nEvaluate the proposal from your perspective. You know your own valuations; the other tenants' valuations are not shown. Do not assume they value rooms the same way you do.\nComprehension check: what is your net benefit for your assigned room, using your submitted valuation minus your proposed rent? Enter a number in currency units.",
+    "question_type": "numerical"
+  },
+  {
+    "question_name": "fairness",
+    "question_text": "Three roommates in Cambridge\nThree fictional roommates share an apartment. Common spaces are identical for everyone.\nTotal monthly rent: 3000 USD.\ngarden: Garden room. Medium size, quiet courtyard, excellent daylight, small closet.\nlarge: Large street room. Largest room, large closet, bright, noticeable street noise.\nquiet: Quiet interior room. Smallest room, very quiet, little daylight, blackout curtains.\n\nYou are Claire (claire).\nYou are a tenant. You PAY the listed monthly rent to live in your assigned room; you do not receive this money. For the same room, paying less leaves you with more money.\nYour previously submitted room valuations, in USD: {'garden': 900.0, 'large': 0.0, 'quiet': 2100.0}\nThese valuations express the value you place on living in each room. They are not amounts you are owed, and are not instructions to charge you exactly that much. In this model, your net benefit equals your value for your room MINUS the rent you pay.\nProposed rooms and monthly rent each tenant would PAY:\nAlice: garden, 700.00 USD\nBob: large, 700.00 USD\nClaire: quiet, 1600.00 USD\nEvaluate the proposal from your perspective. You know your own valuations; the other tenants' valuations are not shown. Do not assume they value rooms the same way you do.\nYour comprehension answers were: {{ payment_direction.answer }}; net benefit {{ net_benefit.answer }}.\nHow fair does this proposal seem to you?",
+    "question_options": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "option_labels": {
+      "1": "Very unfair",
+      "7": "Very fair"
+    },
+    "question_type": "linear_scale"
+  },
+  {
+    "question_name": "acceptance",
+    "question_text": "Three roommates in Cambridge\nThree fictional roommates share an apartment. Common spaces are identical for everyone.\nTotal monthly rent: 3000 USD.\ngarden: Garden room. Medium size, quiet courtyard, excellent daylight, small closet.\nlarge: Large street room. Largest room, large closet, bright, noticeable street noise.\nquiet: Quiet interior room. Smallest room, very quiet, little daylight, blackout curtains.\n\nYou are Claire (claire).\nYou are a tenant. You PAY the listed monthly rent to live in your assigned room; you do not receive this money. For the same room, paying less leaves you with more money.\nYour previously submitted room valuations, in USD: {'garden': 900.0, 'large': 0.0, 'quiet': 2100.0}\nThese valuations express the value you place on living in each room. They are not amounts you are owed, and are not instructions to charge you exactly that much. In this model, your net benefit equals your value for your room MINUS the rent you pay.\nProposed rooms and monthly rent each tenant would PAY:\nAlice: garden, 700.00 USD\nBob: large, 700.00 USD\nClaire: quiet, 1600.00 USD\nEvaluate the proposal from your perspective. You know your own valuations; the other tenants' valuations are not shown. Do not assume they value rooms the same way you do.\nYou rated the proposal's fairness {{ fairness.answer }} out of 7.\nWould you agree to this room assignment and pay the listed monthly rent? Here 'accept' means agree to proceed with this proposal; 'reject' means ask the group to keep discussing rather than agree now. Rejection does not guarantee a cheaper room or another offer. Choose 'unsure' if you need more information.",
+    "question_options": [
+      "accept",
+      "reject",
+      "unsure"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "question_name": "explanation",
+    "question_text": "Three roommates in Cambridge\nThree fictional roommates share an apartment. Common spaces are identical for everyone.\nTotal monthly rent: 3000 USD.\ngarden: Garden room. Medium size, quiet courtyard, excellent daylight, small closet.\nlarge: Large street room. Largest room, large closet, bright, noticeable street noise.\nquiet: Quiet interior room. Smallest room, very quiet, little daylight, blackout curtains.\n\nYou are Claire (claire).\nYou are a tenant. You PAY the listed monthly rent to live in your assigned room; you do not receive this money. For the same room, paying less leaves you with more money.\nYour previously submitted room valuations, in USD: {'garden': 900.0, 'large': 0.0, 'quiet': 2100.0}\nThese valuations express the value you place on living in each room. They are not amounts you are owed, and are not instructions to charge you exactly that much. In this model, your net benefit equals your value for your room MINUS the rent you pay.\nProposed rooms and monthly rent each tenant would PAY:\nAlice: garden, 700.00 USD\nBob: large, 700.00 USD\nClaire: quiet, 1600.00 USD\nEvaluate the proposal from your perspective. You know your own valuations; the other tenants' valuations are not shown. Do not assume they value rooms the same way you do.\nYour fairness rating was {{ fairness.answer }} out of 7 and your decision was {{ acceptance.answer }}. Explain that decision briefly. Distinguish your own room and payment from concerns about the overall division, and identify any missing information that matters to you.",
+    "question_type": "free_text"
+  }
+]

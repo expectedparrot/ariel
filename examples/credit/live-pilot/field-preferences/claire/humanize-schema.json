@@ -1,0 +1,16 @@
+{
+  "questions": {
+    "peer_0": {
+      "optional": false
+    },
+    "peer_1": {
+      "optional": false
+    },
+    "peer_2": {
+      "optional": false
+    },
+    "valuation_reason": {
+      "optional": false
+    }
+  }
+}

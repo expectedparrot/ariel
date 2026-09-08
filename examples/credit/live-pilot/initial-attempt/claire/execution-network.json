@@ -1,0 +1,21 @@
+{
+  "status": "error",
+  "error": {
+    "code": "REMOTE_JOB_PARTIAL_FAILED",
+    "message": "Remote inference produced no successful interviews.",
+    "suggestion": "Retrieve the exception report with ep jobs errors 654cee4e-ff39-4446-8019-58dc0e3103e6 --output error.md.",
+    "details": [
+      {
+        "job_uuid": "654cee4e-ff39-4446-8019-58dc0e3103e6",
+        "results_uuid": "2152a16f-cd40-4f8d-8726-1069301246d2",
+        "total_interviews": 1,
+        "completed_interviews": 0,
+        "failed_interviews": 1,
+        "cost_usd": 0.0,
+        "error_report_uuid": "e460e18c-bb50-45d8-a7a7-11cb041444b4",
+        "error_report_url": "https://chick.expectedparrot.com/home/remote-inference/error/e460e18c-bb50-45d8-a7a7-11cb041444b4",
+        "remote_status": "partial_failed"
+      }
+    ]
+  }
+}

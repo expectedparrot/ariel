@@ -1,0 +1,10 @@
+{
+  "questions": {
+    "input_confirmation": {
+      "optional": false
+    },
+    "valuation_reason": {
+      "optional": false
+    }
+  }
+}

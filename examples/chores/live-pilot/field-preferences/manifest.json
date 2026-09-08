@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "id": "5f68af8c65074a9fb6bdd2c966e37f8c",
+  "created_at": "2026-09-08T14:52:45.053827+00:00",
+  "study_hash": "67cfa6541e0627e7dc929b97eb39907af11e3a96176aafde65eefab9fcf07aec",
+  "field_id": "53b0f310d3164c7386d5944d057ac7f4",
+  "stage": "preferences",
+  "model": "gpt-4o-mini",
+  "service": "openai",
+  "instrument_version": "chores-preferences-v1",
+  "participant_histories": {},
+  "history_sources": [],
+  "run_id": null,
+  "packages": [
+    {
+      "participant_id": "alice",
+      "kind": "simulated",
+      "paths": {
+        "survey": "/Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-preferences/alice/survey.ep",
+        "agent_list": "/Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-preferences/alice/agent_list.ep",
+        "jobs": "/Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-preferences/alice/jobs.ep"
+      },
+      "hashes": {
+        "survey": "60744867a05b23299eb64fed80a60087ba02146025889a42616f09fe03495b0f",
+        "agent_list": "a85aa51ec9766994c6c66fe72cb12652aa149a639f6cb7ff683dc29690873a27",
+        "jobs": "33388bad457471a71fc3cbc185e8cc870c9d7eb4f1f687a12970c1ad4e5968aa"
+      },
+      "survey": [
+        {
+          "question_name": "cost_0",
+          "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Alice.\ndishes: One weekly dishes task.\nlaundry: One weekly laundry task.\nbathroom: One weekly bathroom task.\nvacuum: One weekly vacuum task.\nshopping: One weekly shopping task.\nFor you, is dishes easy (cost 1) or difficult (cost 3)? Costs add across chores; lower is better.",
+          "question_options": [
+            "easy",
+            "difficult"
+          ],
+          "question_type": "multiple_choice"
+        },
+        {
+          "question_name": "cost_1",
+          "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Alice.\ndishes: One weekly dishes task.\nlaundry: One weekly laundry task.\nbathroom: One weekly bathroom task.\nvacuum: One weekly vacuum task.\nshopping: One weekly shopping task.\nFor you, is laundry easy (cost 1) or difficult (cost 3)? Costs add across chores; lower is better.",
+          "question_options": [
+            "easy",
+            "difficult"
+          ],
+          "question_type": "multiple_choice"
+        },
+        {
+          "question_name": "cost_2",
+          "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Alice.\ndishes: One weekly dishes task.\nlaundry: One weekly laundry task.\nbathroom: One weekly bathroom task.\nvacuum: One weekly vacuum task.\nshopping: One weekly shopping task.\nFor you, is bathroom easy (cost 1) or difficult (cost 3)? Costs add across chores; lower is better.",
+          "question_options": [
+            "easy",
+            "difficult"
+          ],
+          "question_type": "multiple_choice"
+        },
+        {
+          "question_name": "cost_3",
+          "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Alice.\ndishes: One weekly dishes task.\nlaundry: One weekly laundry task.\nbathroom: One weekly bathroom task.\nvacuum: One weekly vacuum task.\nshopping: One weekly shopping task.\nFor you, is vacuum easy (cost 1) or difficult (cost 3)? Costs add across chores; lower is better.",
+          "question_options": [
+            "easy",
+            "difficult"
+          ],
+          "question_type": "multiple_choice"
+        },
+        {
+          "question_name": "cost_4",
+          "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Alice.\ndishes: One weekly dishes task.\nlaundry: One weekly laundry task.\nbathroom: One weekly bathroom task.\nvacuum: One weekly vacuum task.\nshopping: One weekly shopping task.\nFor you, is shopping easy (cost 1) or difficult (cost 3)? Costs add across chores; lower is better.",
+          "question_options": [
+            "easy",
+            "difficult"
+          ],
+          "question_type": "multiple_choice"
+        },
+        {
+          "question_name": "valuation_reason",
+          "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Alice.\ndishes: One weekly dishes task.\nlaundry: One weekly laundry task.\nbathroom: One weekly bathroom task.\nvacuum: One weekly vacuum task.\nshopping: One weekly shopping task.\nExplain which chores you find easy or difficult, using your own preferences.",
+          "question_type": "free_text"
+        }
+      ],
+      "results_path": "/Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-preferences/alice/results.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-preferences/alice/jobs.ep --output /Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-preferences/alice/results.ep",
+      "human_handoff": null
+    },
+    {
+      "participant_id": "bob",
+      "kind": "simulated",
+      "paths": {
+        "survey": "/Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-preferences/bob/survey.ep",
+        "agent_list": "/Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-preferences/bob/agent_list.ep",
+        "jobs": "/Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-preferences/bob/jobs.ep"
+      },
+      "hashes": {
+        "survey": "29862981794d473944dc54f1cff7dbde62790947816ad903206569989492eed1",
+        "agent_list": "b0fa9104a06c3d4fb51323149d399c20b69b0243b1a60d062609a7ade8e2b7f1",
+        "jobs": "5ceeecf4df3548412b7d64f397eaf46412502693b826b0cbbc8e044ce9118aab"
+      },
+      "survey": [
+        {
+          "question_name": "cost_0",
+          "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Bob.\ndishes: One weekly dishes task.\nlaundry: One weekly laundry task.\nbathroom: One weekly bathroom task.\nvacuum: One weekly vacuum task.\nshopping: One weekly shopping task.\nFor you, is dishes easy (cost 1) or difficult (cost 3)? Costs add across chores; lower is better.",
+          "question_options": [
+            "easy",
+            "difficult"
+          ],
+          "question_type": "multiple_choice"
+        },
+        {
+          "question_name": "cost_1",
+          "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Bob.\ndishes: One weekly dishes task.\nlaundry: One weekly laundry task.\nbathroom: One weekly bathroom task.\nvacuum: One weekly vacuum task.\nshopping: One weekly shopping task.\nFor you, is laundry easy (cost 1) or difficult (cost 3)? Costs add across chores; lower is better.",
+          "question_options": [
+            "easy",
+            "difficult"
+          ],
+          "question_type": "multiple_choice"
+        },
+        {
+          "question_name": "cost_2",
+          "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Bob.\ndishes: One weekly dishes task.\nlaundry: One weekly laundry task.\nbathroom: One weekly bathroom task.\nvacuum: One weekly vacuum task.\nshopping: One weekly shopping task.\nFor you, is bathroom easy (cost 1) or difficult (cost 3)? Costs add across chores; lower is better.",
+          "question_options": [
+            "easy",
+            "difficult"
+          ],
+          "question_type": "multiple_choice"
+        },
+        {
+          "question_name": "cost_3",
+          "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Bob.\ndishes: One weekly dishes task.\nlaundry: One weekly laundry task.\nbathroom: One weekly bathroom task.\nvacuum: One weekly vacuum task.\nshopping: One weekly shopping task.\nFor you, is vacuum easy (cost 1) or difficult (cost 3)? Costs add across chores; lower is better.",
+          "question_options": [
+            "easy",
+            "difficult"
+          ],
+          "question_type": "multiple_choice"
+        },
+        {
+          "question_name": "cost_4",
+          "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Bob.\ndishes: One weekly dishes task.\nlaundry: One weekly laundry task.\nbathroom: One weekly bathroom task.\nvacuum: One weekly vacuum task.\nshopping: One weekly shopping task.\nFor you, is shopping easy (cost 1) or difficult (cost 3)? Costs add across chores; lower is better.",
+          "question_options": [
+            "easy",
+            "difficult"
+          ],
+          "question_type": "multiple_choice"
+        },
+        {
+          "question_name": "valuation_reason",
+          "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Bob.\ndishes: One weekly dishes task.\nlaundry: One weekly laundry task.\nbathroom: One weekly bathroom task.\nvacuum: One weekly vacuum task.\nshopping: One weekly shopping task.\nExplain which chores you find easy or difficult, using your own preferences.",
+          "question_type": "free_text"
+        }
+      ],
+      "results_path": "/Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-preferences/bob/results.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-preferences/bob/jobs.ep --output /Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-preferences/bob/results.ep",
+      "human_handoff": null
+    },
+    {
+      "participant_id": "claire",
+      "kind": "simulated",
+      "paths": {
+        "survey": "/Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-preferences/claire/survey.ep",
+        "agent_list": "/Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-preferences/claire/agent_list.ep",
+        "jobs": "/Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-preferences/claire/jobs.ep"
+      },
+      "hashes": {
+        "survey": "efc417b54cc8cfbec1aaafcd3d9d15985e38fc443dd1166604446c09cbdd6ce4",
+        "agent_list": "afc69bcbcf259241194a1602a0970769608b27e32736faabb1cbcb64a1f7f38a",
+        "jobs": "482cf5e18ee3b08ebd2945fe7d34c48a00ccd98b53b2aff44b65c8cb5afc4f89"
+      },
+      "survey": [
+        {
+          "question_name": "cost_0",
+          "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Claire.\ndishes: One weekly dishes task.\nlaundry: One weekly laundry task.\nbathroom: One weekly bathroom task.\nvacuum: One weekly vacuum task.\nshopping: One weekly shopping task.\nFor you, is dishes easy (cost 1) or difficult (cost 3)? Costs add across chores; lower is better.",
+          "question_options": [
+            "easy",
+            "difficult"
+          ],
+          "question_type": "multiple_choice"
+        },
+        {
+          "question_name": "cost_1",
+          "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Claire.\ndishes: One weekly dishes task.\nlaundry: One weekly laundry task.\nbathroom: One weekly bathroom task.\nvacuum: One weekly vacuum task.\nshopping: One weekly shopping task.\nFor you, is laundry easy (cost 1) or difficult (cost 3)? Costs add across chores; lower is better.",
+          "question_options": [
+            "easy",
+            "difficult"
+          ],
+          "question_type": "multiple_choice"
+        },
+        {
+          "question_name": "cost_2",
+          "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Claire.\ndishes: One weekly dishes task.\nlaundry: One weekly laundry task.\nbathroom: One weekly bathroom task.\nvacuum: One weekly vacuum task.\nshopping: One weekly shopping task.\nFor you, is bathroom easy (cost 1) or difficult (cost 3)? Costs add across chores; lower is better.",
+          "question_options": [
+            "easy",
+            "difficult"
+          ],
+          "question_type": "multiple_choice"
+        },
+        {
+          "question_name": "cost_3",
+          "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Claire.\ndishes: One weekly dishes task.\nlaundry: One weekly laundry task.\nbathroom: One weekly bathroom task.\nvacuum: One weekly vacuum task.\nshopping: One weekly shopping task.\nFor you, is vacuum easy (cost 1) or difficult (cost 3)? Costs add across chores; lower is better.",
+          "question_options": [
+            "easy",
+            "difficult"
+          ],
+          "question_type": "multiple_choice"
+        },
+        {
+          "question_name": "cost_4",
+          "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Claire.\ndishes: One weekly dishes task.\nlaundry: One weekly laundry task.\nbathroom: One weekly bathroom task.\nvacuum: One weekly vacuum task.\nshopping: One weekly shopping task.\nFor you, is shopping easy (cost 1) or difficult (cost 3)? Costs add across chores; lower is better.",
+          "question_options": [
+            "easy",
+            "difficult"
+          ],
+          "question_type": "multiple_choice"
+        },
+        {
+          "question_name": "valuation_reason",
+          "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Claire.\ndishes: One weekly dishes task.\nlaundry: One weekly laundry task.\nbathroom: One weekly bathroom task.\nvacuum: One weekly vacuum task.\nshopping: One weekly shopping task.\nExplain which chores you find easy or difficult, using your own preferences.",
+          "question_type": "free_text"
+        }
+      ],
+      "results_path": "/Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-preferences/claire/results.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-preferences/claire/jobs.ep --output /Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-preferences/claire/results.ep",
+      "human_handoff": null
+    }
+  ],
+  "expected_participants": 3,
+  "expected_answers": 18,
+  "simulated_answers": 18,
+  "edsl_version": "1.0.8.dev1",
+  "output": "/Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-preferences",
+  "conversion": null,
+  "record_hash": "f313d29188875eb08c2a42519f11a9ff5d4c387ed662271d82ac6913782a9618"
+}

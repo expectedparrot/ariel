@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "id": "7903eba2db96475097aec28c8b6f35ce",
+  "created_at": "2026-09-08T15:11:13.124522+00:00",
+  "study_hash": "43e64d6c7838ed3ccbe06d41b6bd3ff277d2cdeda13ae08023eceb4987c9a401",
+  "field_id": "aa73d7f1115f4d9a9fc5e75f35ee4794",
+  "stage": "reactions",
+  "model": "gpt-4o-mini",
+  "service": "openai",
+  "instrument_version": "goods-reactions-v1",
+  "participant_histories": {
+    "alice": [
+      {
+        "record_id": "267530d05ce74aa9aef543d7abf4b670",
+        "stage": "preferences",
+        "created_at": "2026-09-08T15:11:12.129634+00:00",
+        "source": "llm",
+        "recorded_inputs": {
+          "desk": 500,
+          "bike": 0,
+          "lamp": 300,
+          "rug": 0,
+          "chair": 200
+        },
+        "answers": {
+          "assessments": [
+            500.0,
+            0.0,
+            300.0,
+            0.0,
+            200.0
+          ],
+          "valuation_reason": "In my assessment of the household goods, I prioritized items based on their utility and personal value to me. \n\n- **Desk (Work desk)**: I assigned a high value of $500. This is essential for my work-from-home setup, providing me with a dedicated space to be productive.\n  \n- **Bike (City bicycle)**: I valued this at $0 because I don\u2019t use it often and it doesn\u2019t hold much significance for me.\n\n- **Lamp (Reading lamp)**: I assessed this at $300. A good reading light is important for my work and leisure, making it a valuable asset in my home.\n\n- **Rug (Living room rug)**: I assigned a value of $0 to the rug as it doesn\u2019t contribute significantly to my daily activities or comfort.\n\n- **Chair (Armchair)**: I valued the armchair at $200. While it\u2019s nice to have for relaxation, it\u2019s not as crucial as my desk or lamp.\n\nOverall, my values reflect my focus on items that enhance my work environment and reading experience, which are priorities for me."
+        },
+        "comments": {
+          "assessments_comment": "I allocated the highest value to the desk because I work from home and it is essential for my productivity. The reading lamp also received a significant portion since good lighting is important for my reading and work. I gave some value to the armchair for relaxation, while the bike and rug were not prioritized as they are less essential for my daily tasks.",
+          "valuation_reason_comment": null
+        },
+        "model": {
+          "model": "gpt-4o-mini",
+          "parameters": {
+            "frequency_penalty": 0,
+            "logprobs": false,
+            "max_tokens": 1000,
+            "presence_penalty": 0,
+            "reasoning_effort": null,
+            "temperature": 0.5,
+            "top_logprobs": 3,
+            "top_p": 1
+          },
+          "inference_service": "openai"
+        }
+      }
+    ],
+    "bob": [
+      {
+        "record_id": "267530d05ce74aa9aef543d7abf4b670",
+        "stage": "preferences",
+        "created_at": "2026-09-08T15:11:12.129634+00:00",
+        "source": "llm",
+        "recorded_inputs": {
+          "desk": 0,
+          "bike": 600,
+          "lamp": 0,
+          "rug": 200,
+          "chair": 200
+        },
+        "answers": {
+          "assessments": [
+            0.0,
+            600.0,
+            0.0,
+            200.0,
+            200.0
+          ],
+          "valuation_reason": "In my assessment of the household goods, I valued the items based on their utility and my personal preferences. \n\n- **Desk (Work desk)**: I assigned a value of 0.0 because I primarily work from my bicycle or outdoors and don't use a desk much.\n- **Bike (City bicycle)**: I valued this at 600.0 because my bicycle is essential for my daily commuting and outdoor mobility, making it invaluable to me.\n- **Lamp (Reading lamp)**: I gave this a value of 0.0 since I prefer natural light for reading outdoors and don't rely on a lamp.\n- **Rug (Living room rug)**: I assessed the rug at 200.0 because it adds comfort to my living space, even though I spend more time outside.\n- **Chair (Armchair)**: I also valued the armchair at 200.0, as it provides a cozy place to relax when I am indoors.\n\nOverall, my values reflect my lifestyle choices and the importance I place on outdoor mobility and comfort when at home."
+        },
+        "comments": {
+          "assessments_comment": "I allocated a significant portion to the bike because it is essential for my daily commute and outdoor mobility. The lamp and chair received equal values as they are both important for comfort and functionality in my living space, while the desk and rug were assigned zero since they are less critical to my lifestyle.",
+          "valuation_reason_comment": null
+        },
+        "model": {
+          "model": "gpt-4o-mini",
+          "parameters": {
+            "frequency_penalty": 0,
+            "logprobs": false,
+            "max_tokens": 1000,
+            "presence_penalty": 0,
+            "reasoning_effort": null,
+            "temperature": 0.5,
+            "top_logprobs": 3,
+            "top_p": 1
+          },
+          "inference_service": "openai"
+        }
+      }
+    ],
+    "claire": [
+      {
+        "record_id": "267530d05ce74aa9aef543d7abf4b670",
+        "stage": "preferences",
+        "created_at": "2026-09-08T15:11:12.129634+00:00",
+        "source": "llm",
+        "recorded_inputs": {
+          "desk": 0,
+          "bike": 200,
+          "lamp": 100,
+          "rug": 400,
+          "chair": 300
+        },
+        "answers": {
+          "assessments": [
+            0.0,
+            200.0,
+            100.0,
+            400.0,
+            300.0
+          ],
+          "valuation_reason": "In my assessment of the household goods, I focused on their value and utility in a comfortable living room setting. \n\n- **Desk (Work desk)**: I assigned it a value of 0.0 because, while it's essential for productivity, it doesn't contribute to the comfort or aesthetic of a living room.\n  \n- **Bike (City bicycle)**: I valued the bike at 200.0 since it's practical for transportation and outdoor activities, but it doesn't belong in the living room environment.\n\n- **Lamp (Reading lamp)**: I rated the reading lamp at 100.0 because it adds some comfort and functionality for lighting but isn't a central piece in a living room.\n\n- **Rug (Living room rug)**: I assigned a value of 400.0 to the rug as it significantly enhances the comfort and warmth of the living room, making it a vital furnishing.\n\n- **Chair (Armchair)**: I valued the armchair at 300.0 because it is an essential part of a cozy living room, providing seating and comfort for relaxation.\n\nOverall, my assessment reflects how each item contributes to the comfort and functionality of the living room space."
+        },
+        "comments": {
+          "assessments_comment": "I allocated the most points to the rug because I believe a comfortable living room needs a cozy and inviting atmosphere, which a good rug can provide. The chair also received a significant portion as it's essential for relaxation. The bike and lamp got lesser values since they are not as central to the living room experience. The desk received no points since it's not part of the living room setup.",
+          "valuation_reason_comment": null
+        },
+        "model": {
+          "model": "gpt-4o-mini",
+          "parameters": {
+            "frequency_penalty": 0,
+            "logprobs": false,
+            "max_tokens": 1000,
+            "presence_penalty": 0,
+            "reasoning_effort": null,
+            "temperature": 0.5,
+            "top_logprobs": 3,
+            "top_p": 1
+          },
+          "inference_service": "openai"
+        }
+      }
+    ]
+  },
+  "history_sources": [
+    {
+      "kind": "preferences",
+      "id": "267530d05ce74aa9aef543d7abf4b670",
+      "record_hash": "9d6f206ec518da4b20e3d6b6fb412c0114ad16ca60c1fc24f5f559a42a75d137"
+    }
+  ],
+  "run_id": "ea6c0a6deeca4bb1bb247ecf87acc6bf",
+  "packages": [
+    {
+      "participant_id": "alice",
+      "kind": "simulated",
+      "paths": {
+        "survey": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-reactions/alice/survey.ep",
+        "agent_list": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-reactions/alice/agent_list.ep",
+        "jobs": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-reactions/alice/jobs.ep"
+      },
+      "hashes": {
+        "survey": "e7a641fb47c6d92b1ba3a1fdaf10e6d73f1f299a9314ed22d70d9e3fac814d11",
+        "agent_list": "07a94b9850f44a6d13347a5ffa1baaa6e75a72701a9463758075d29ebf3b770e",
+        "jobs": "fcfa236aae8598792aab61cd2701a352e97b93695c2c2639de4c00bf1cf0d8e1"
+      },
+      "survey": [
+        {
+          "question_name": "fairness",
+          "question_text": "Divide household goods\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Alice.\nYour recorded inputs: {'desk': 500, 'bike': 0, 'lamp': 300, 'rug': 0, 'chair': 200}\nProposed outcome: {'bundles': {'alice': ['desk', 'lamp'], 'bob': ['bike'], 'claire': ['chair', 'rug']}}\nYour bundle value is the sum of your values for its items. There are no payments.\nOther participants\u2019 private assessments are not shown. Do not assume their preferences match yours.\nYour own recorded history (fixture means authored example, not your statement): [{\"record_id\": \"267530d05ce74aa9aef543d7abf4b670\", \"stage\": \"preferences\", \"created_at\": \"2026-09-08T15:11:12.129634+00:00\", \"source\": \"llm\", \"recorded_inputs\": {\"desk\": 500, \"bike\": 0, \"lamp\": 300, \"rug\": 0, \"chair\": 200}, \"answers\": {\"assessments\": [500.0, 0.0, 300.0, 0.0, 200.0], \"valuation_reason\": \"In my assessment of the household goods, I prioritized items based on their utility and personal value to me. \\n\\n- **Desk (Work desk)**: I assigned a high value of $500. This is essential for my work-from-home setup, providing me with a dedicated space to be productive.\\n  \\n- **Bike (City bicycle)**: I valued this at $0 because I don\\u2019t use it often and it doesn\\u2019t hold much significance for me.\\n\\n- **Lamp (Reading lamp)**: I assessed this at $300. A good reading light is important for my work and leisure, making it a valuable asset in my home.\\n\\n- **Rug (Living room rug)**: I assigned a value of $0 to the rug as it doesn\\u2019t contribute significantly to my daily activities or comfort.\\n\\n- **Chair (Armchair)**: I valued the armchair at $200. While it\\u2019s nice to have for relaxation, it\\u2019s not as crucial as my desk or lamp.\\n\\nOverall, my values reflect my focus on items that enhance my work environment and reading experience, which are priorities for me.\"}, \"comments\": {\"assessments_comment\": \"I allocated the highest value to the desk because I work from home and it is essential for my productivity. The reading lamp also received a significant portion since good lighting is important for my reading and work. I gave some value to the armchair for relaxation, while the bike and rug were not prioritized as they are less essential for my daily tasks.\", \"valuation_reason_comment\": null}, \"model\": {\"model\": \"gpt-4o-mini\", \"parameters\": {\"frequency_penalty\": 0, \"logprobs\": false, \"max_tokens\": 1000, \"presence_penalty\": 0, \"reasoning_effort\": null, \"temperature\": 0.5, \"top_logprobs\": 3, \"top_p\": 1}, \"inference_service\": \"openai\"}}]\nPast answers may contain mistakes; you may revise your judgment.\nHow fair does this proposal seem?",
+          "question_options": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "option_labels": {
+            "1": "Very unfair",
+            "7": "Very fair"
+          },
+          "question_type": "linear_scale"
+        },
+        {
+          "question_name": "acceptance",
+          "question_text": "Divide household goods\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Alice.\nYour recorded inputs: {'desk': 500, 'bike': 0, 'lamp': 300, 'rug': 0, 'chair': 200}\nProposed outcome: {'bundles': {'alice': ['desk', 'lamp'], 'bob': ['bike'], 'claire': ['chair', 'rug']}}\nYour bundle value is the sum of your values for its items. There are no payments.\nOther participants\u2019 private assessments are not shown. Do not assume their preferences match yours.\nYour own recorded history (fixture means authored example, not your statement): [{\"record_id\": \"267530d05ce74aa9aef543d7abf4b670\", \"stage\": \"preferences\", \"created_at\": \"2026-09-08T15:11:12.129634+00:00\", \"source\": \"llm\", \"recorded_inputs\": {\"desk\": 500, \"bike\": 0, \"lamp\": 300, \"rug\": 0, \"chair\": 200}, \"answers\": {\"assessments\": [500.0, 0.0, 300.0, 0.0, 200.0], \"valuation_reason\": \"In my assessment of the household goods, I prioritized items based on their utility and personal value to me. \\n\\n- **Desk (Work desk)**: I assigned a high value of $500. This is essential for my work-from-home setup, providing me with a dedicated space to be productive.\\n  \\n- **Bike (City bicycle)**: I valued this at $0 because I don\\u2019t use it often and it doesn\\u2019t hold much significance for me.\\n\\n- **Lamp (Reading lamp)**: I assessed this at $300. A good reading light is important for my work and leisure, making it a valuable asset in my home.\\n\\n- **Rug (Living room rug)**: I assigned a value of $0 to the rug as it doesn\\u2019t contribute significantly to my daily activities or comfort.\\n\\n- **Chair (Armchair)**: I valued the armchair at $200. While it\\u2019s nice to have for relaxation, it\\u2019s not as crucial as my desk or lamp.\\n\\nOverall, my values reflect my focus on items that enhance my work environment and reading experience, which are priorities for me.\"}, \"comments\": {\"assessments_comment\": \"I allocated the highest value to the desk because I work from home and it is essential for my productivity. The reading lamp also received a significant portion since good lighting is important for my reading and work. I gave some value to the armchair for relaxation, while the bike and rug were not prioritized as they are less essential for my daily tasks.\", \"valuation_reason_comment\": null}, \"model\": {\"model\": \"gpt-4o-mini\", \"parameters\": {\"frequency_penalty\": 0, \"logprobs\": false, \"max_tokens\": 1000, \"presence_penalty\": 0, \"reasoning_effort\": null, \"temperature\": 0.5, \"top_logprobs\": 3, \"top_p\": 1}, \"inference_service\": \"openai\"}}]\nPast answers may contain mistakes; you may revise your judgment.\nYour fairness rating was {{ fairness.answer }}. Would you accept this proposal? Reject means ask for more discussion, with no guaranteed alternative.",
+          "question_options": [
+            "accept",
+            "reject",
+            "unsure"
+          ],
+          "question_type": "multiple_choice"
+        },
+        {
+          "question_name": "explanation",
+          "question_text": "Divide household goods\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Alice.\nYour recorded inputs: {'desk': 500, 'bike': 0, 'lamp': 300, 'rug': 0, 'chair': 200}\nProposed outcome: {'bundles': {'alice': ['desk', 'lamp'], 'bob': ['bike'], 'claire': ['chair', 'rug']}}\nYour bundle value is the sum of your values for its items. There are no payments.\nOther participants\u2019 private assessments are not shown. Do not assume their preferences match yours.\nYour own recorded history (fixture means authored example, not your statement): [{\"record_id\": \"267530d05ce74aa9aef543d7abf4b670\", \"stage\": \"preferences\", \"created_at\": \"2026-09-08T15:11:12.129634+00:00\", \"source\": \"llm\", \"recorded_inputs\": {\"desk\": 500, \"bike\": 0, \"lamp\": 300, \"rug\": 0, \"chair\": 200}, \"answers\": {\"assessments\": [500.0, 0.0, 300.0, 0.0, 200.0], \"valuation_reason\": \"In my assessment of the household goods, I prioritized items based on their utility and personal value to me. \\n\\n- **Desk (Work desk)**: I assigned a high value of $500. This is essential for my work-from-home setup, providing me with a dedicated space to be productive.\\n  \\n- **Bike (City bicycle)**: I valued this at $0 because I don\\u2019t use it often and it doesn\\u2019t hold much significance for me.\\n\\n- **Lamp (Reading lamp)**: I assessed this at $300. A good reading light is important for my work and leisure, making it a valuable asset in my home.\\n\\n- **Rug (Living room rug)**: I assigned a value of $0 to the rug as it doesn\\u2019t contribute significantly to my daily activities or comfort.\\n\\n- **Chair (Armchair)**: I valued the armchair at $200. While it\\u2019s nice to have for relaxation, it\\u2019s not as crucial as my desk or lamp.\\n\\nOverall, my values reflect my focus on items that enhance my work environment and reading experience, which are priorities for me.\"}, \"comments\": {\"assessments_comment\": \"I allocated the highest value to the desk because I work from home and it is essential for my productivity. The reading lamp also received a significant portion since good lighting is important for my reading and work. I gave some value to the armchair for relaxation, while the bike and rug were not prioritized as they are less essential for my daily tasks.\", \"valuation_reason_comment\": null}, \"model\": {\"model\": \"gpt-4o-mini\", \"parameters\": {\"frequency_penalty\": 0, \"logprobs\": false, \"max_tokens\": 1000, \"presence_penalty\": 0, \"reasoning_effort\": null, \"temperature\": 0.5, \"top_logprobs\": 3, \"top_p\": 1}, \"inference_service\": \"openai\"}}]\nPast answers may contain mistakes; you may revise your judgment.\nYour decision was {{ acceptance.answer }} and rating {{ fairness.answer }}. Explain your judgment, separating your own outcome from concerns about the group.",
+          "question_type": "free_text"
+        }
+      ],
+      "results_path": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-reactions/alice/results.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-reactions/alice/jobs.ep --output /Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-reactions/alice/results.ep",
+      "human_handoff": null
+    },
+    {
+      "participant_id": "bob",
+      "kind": "simulated",
+      "paths": {
+        "survey": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-reactions/bob/survey.ep",
+        "agent_list": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-reactions/bob/agent_list.ep",
+        "jobs": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-reactions/bob/jobs.ep"
+      },
+      "hashes": {
+        "survey": "0c336f2711207ebabab44b1e75eb8c4d183169a8c1b50175bf5d440674eb3b8e",
+        "agent_list": "b7aa9969ab58051cf834ad1d7f488828e0a44a756ad580a1883d97ec7ca43372",
+        "jobs": "02fb0a328692b9c54b707dd0113c6ef8c2b6755d85114bce54e26a9028f21dea"
+      },
+      "survey": [
+        {
+          "question_name": "fairness",
+          "question_text": "Divide household goods\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Bob.\nYour recorded inputs: {'desk': 0, 'bike': 600, 'lamp': 0, 'rug': 200, 'chair': 200}\nProposed outcome: {'bundles': {'alice': ['desk', 'lamp'], 'bob': ['bike'], 'claire': ['chair', 'rug']}}\nYour bundle value is the sum of your values for its items. There are no payments.\nOther participants\u2019 private assessments are not shown. Do not assume their preferences match yours.\nYour own recorded history (fixture means authored example, not your statement): [{\"record_id\": \"267530d05ce74aa9aef543d7abf4b670\", \"stage\": \"preferences\", \"created_at\": \"2026-09-08T15:11:12.129634+00:00\", \"source\": \"llm\", \"recorded_inputs\": {\"desk\": 0, \"bike\": 600, \"lamp\": 0, \"rug\": 200, \"chair\": 200}, \"answers\": {\"assessments\": [0.0, 600.0, 0.0, 200.0, 200.0], \"valuation_reason\": \"In my assessment of the household goods, I valued the items based on their utility and my personal preferences. \\n\\n- **Desk (Work desk)**: I assigned a value of 0.0 because I primarily work from my bicycle or outdoors and don't use a desk much.\\n- **Bike (City bicycle)**: I valued this at 600.0 because my bicycle is essential for my daily commuting and outdoor mobility, making it invaluable to me.\\n- **Lamp (Reading lamp)**: I gave this a value of 0.0 since I prefer natural light for reading outdoors and don't rely on a lamp.\\n- **Rug (Living room rug)**: I assessed the rug at 200.0 because it adds comfort to my living space, even though I spend more time outside.\\n- **Chair (Armchair)**: I also valued the armchair at 200.0, as it provides a cozy place to relax when I am indoors.\\n\\nOverall, my values reflect my lifestyle choices and the importance I place on outdoor mobility and comfort when at home.\"}, \"comments\": {\"assessments_comment\": \"I allocated a significant portion to the bike because it is essential for my daily commute and outdoor mobility. The lamp and chair received equal values as they are both important for comfort and functionality in my living space, while the desk and rug were assigned zero since they are less critical to my lifestyle.\", \"valuation_reason_comment\": null}, \"model\": {\"model\": \"gpt-4o-mini\", \"parameters\": {\"frequency_penalty\": 0, \"logprobs\": false, \"max_tokens\": 1000, \"presence_penalty\": 0, \"reasoning_effort\": null, \"temperature\": 0.5, \"top_logprobs\": 3, \"top_p\": 1}, \"inference_service\": \"openai\"}}]\nPast answers may contain mistakes; you may revise your judgment.\nHow fair does this proposal seem?",
+          "question_options": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "option_labels": {
+            "1": "Very unfair",
+            "7": "Very fair"
+          },
+          "question_type": "linear_scale"
+        },
+        {
+          "question_name": "acceptance",
+          "question_text": "Divide household goods\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Bob.\nYour recorded inputs: {'desk': 0, 'bike': 600, 'lamp': 0, 'rug': 200, 'chair': 200}\nProposed outcome: {'bundles': {'alice': ['desk', 'lamp'], 'bob': ['bike'], 'claire': ['chair', 'rug']}}\nYour bundle value is the sum of your values for its items. There are no payments.\nOther participants\u2019 private assessments are not shown. Do not assume their preferences match yours.\nYour own recorded history (fixture means authored example, not your statement): [{\"record_id\": \"267530d05ce74aa9aef543d7abf4b670\", \"stage\": \"preferences\", \"created_at\": \"2026-09-08T15:11:12.129634+00:00\", \"source\": \"llm\", \"recorded_inputs\": {\"desk\": 0, \"bike\": 600, \"lamp\": 0, \"rug\": 200, \"chair\": 200}, \"answers\": {\"assessments\": [0.0, 600.0, 0.0, 200.0, 200.0], \"valuation_reason\": \"In my assessment of the household goods, I valued the items based on their utility and my personal preferences. \\n\\n- **Desk (Work desk)**: I assigned a value of 0.0 because I primarily work from my bicycle or outdoors and don't use a desk much.\\n- **Bike (City bicycle)**: I valued this at 600.0 because my bicycle is essential for my daily commuting and outdoor mobility, making it invaluable to me.\\n- **Lamp (Reading lamp)**: I gave this a value of 0.0 since I prefer natural light for reading outdoors and don't rely on a lamp.\\n- **Rug (Living room rug)**: I assessed the rug at 200.0 because it adds comfort to my living space, even though I spend more time outside.\\n- **Chair (Armchair)**: I also valued the armchair at 200.0, as it provides a cozy place to relax when I am indoors.\\n\\nOverall, my values reflect my lifestyle choices and the importance I place on outdoor mobility and comfort when at home.\"}, \"comments\": {\"assessments_comment\": \"I allocated a significant portion to the bike because it is essential for my daily commute and outdoor mobility. The lamp and chair received equal values as they are both important for comfort and functionality in my living space, while the desk and rug were assigned zero since they are less critical to my lifestyle.\", \"valuation_reason_comment\": null}, \"model\": {\"model\": \"gpt-4o-mini\", \"parameters\": {\"frequency_penalty\": 0, \"logprobs\": false, \"max_tokens\": 1000, \"presence_penalty\": 0, \"reasoning_effort\": null, \"temperature\": 0.5, \"top_logprobs\": 3, \"top_p\": 1}, \"inference_service\": \"openai\"}}]\nPast answers may contain mistakes; you may revise your judgment.\nYour fairness rating was {{ fairness.answer }}. Would you accept this proposal? Reject means ask for more discussion, with no guaranteed alternative.",
+          "question_options": [
+            "accept",
+            "reject",
+            "unsure"
+          ],
+          "question_type": "multiple_choice"
+        },
+        {
+          "question_name": "explanation",
+          "question_text": "Divide household goods\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Bob.\nYour recorded inputs: {'desk': 0, 'bike': 600, 'lamp': 0, 'rug': 200, 'chair': 200}\nProposed outcome: {'bundles': {'alice': ['desk', 'lamp'], 'bob': ['bike'], 'claire': ['chair', 'rug']}}\nYour bundle value is the sum of your values for its items. There are no payments.\nOther participants\u2019 private assessments are not shown. Do not assume their preferences match yours.\nYour own recorded history (fixture means authored example, not your statement): [{\"record_id\": \"267530d05ce74aa9aef543d7abf4b670\", \"stage\": \"preferences\", \"created_at\": \"2026-09-08T15:11:12.129634+00:00\", \"source\": \"llm\", \"recorded_inputs\": {\"desk\": 0, \"bike\": 600, \"lamp\": 0, \"rug\": 200, \"chair\": 200}, \"answers\": {\"assessments\": [0.0, 600.0, 0.0, 200.0, 200.0], \"valuation_reason\": \"In my assessment of the household goods, I valued the items based on their utility and my personal preferences. \\n\\n- **Desk (Work desk)**: I assigned a value of 0.0 because I primarily work from my bicycle or outdoors and don't use a desk much.\\n- **Bike (City bicycle)**: I valued this at 600.0 because my bicycle is essential for my daily commuting and outdoor mobility, making it invaluable to me.\\n- **Lamp (Reading lamp)**: I gave this a value of 0.0 since I prefer natural light for reading outdoors and don't rely on a lamp.\\n- **Rug (Living room rug)**: I assessed the rug at 200.0 because it adds comfort to my living space, even though I spend more time outside.\\n- **Chair (Armchair)**: I also valued the armchair at 200.0, as it provides a cozy place to relax when I am indoors.\\n\\nOverall, my values reflect my lifestyle choices and the importance I place on outdoor mobility and comfort when at home.\"}, \"comments\": {\"assessments_comment\": \"I allocated a significant portion to the bike because it is essential for my daily commute and outdoor mobility. The lamp and chair received equal values as they are both important for comfort and functionality in my living space, while the desk and rug were assigned zero since they are less critical to my lifestyle.\", \"valuation_reason_comment\": null}, \"model\": {\"model\": \"gpt-4o-mini\", \"parameters\": {\"frequency_penalty\": 0, \"logprobs\": false, \"max_tokens\": 1000, \"presence_penalty\": 0, \"reasoning_effort\": null, \"temperature\": 0.5, \"top_logprobs\": 3, \"top_p\": 1}, \"inference_service\": \"openai\"}}]\nPast answers may contain mistakes; you may revise your judgment.\nYour decision was {{ acceptance.answer }} and rating {{ fairness.answer }}. Explain your judgment, separating your own outcome from concerns about the group.",
+          "question_type": "free_text"
+        }
+      ],
+      "results_path": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-reactions/bob/results.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-reactions/bob/jobs.ep --output /Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-reactions/bob/results.ep",
+      "human_handoff": null
+    },
+    {
+      "participant_id": "claire",
+      "kind": "simulated",
+      "paths": {
+        "survey": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-reactions/claire/survey.ep",
+        "agent_list": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-reactions/claire/agent_list.ep",
+        "jobs": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-reactions/claire/jobs.ep"
+      },
+      "hashes": {
+        "survey": "09ebda12eeb6b22c79048ef9d0914d4ec8fe17c23fb7c33d3e7f44d3e1da572b",
+        "agent_list": "958b3eaad6f3202685d734360e7a748886feaddcbb980b3d8a2b10870062c9f0",
+        "jobs": "8d369a6f9a1c5d91d6890c445ce1dcaa707fa0b083a63bafa9a8b543f9a06b92"
+      },
+      "survey": [
+        {
+          "question_name": "fairness",
+          "question_text": "Divide household goods\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Claire.\nYour recorded inputs: {'desk': 0, 'bike': 200, 'lamp': 100, 'rug': 400, 'chair': 300}\nProposed outcome: {'bundles': {'alice': ['desk', 'lamp'], 'bob': ['bike'], 'claire': ['chair', 'rug']}}\nYour bundle value is the sum of your values for its items. There are no payments.\nOther participants\u2019 private assessments are not shown. Do not assume their preferences match yours.\nYour own recorded history (fixture means authored example, not your statement): [{\"record_id\": \"267530d05ce74aa9aef543d7abf4b670\", \"stage\": \"preferences\", \"created_at\": \"2026-09-08T15:11:12.129634+00:00\", \"source\": \"llm\", \"recorded_inputs\": {\"desk\": 0, \"bike\": 200, \"lamp\": 100, \"rug\": 400, \"chair\": 300}, \"answers\": {\"assessments\": [0.0, 200.0, 100.0, 400.0, 300.0], \"valuation_reason\": \"In my assessment of the household goods, I focused on their value and utility in a comfortable living room setting. \\n\\n- **Desk (Work desk)**: I assigned it a value of 0.0 because, while it's essential for productivity, it doesn't contribute to the comfort or aesthetic of a living room.\\n  \\n- **Bike (City bicycle)**: I valued the bike at 200.0 since it's practical for transportation and outdoor activities, but it doesn't belong in the living room environment.\\n\\n- **Lamp (Reading lamp)**: I rated the reading lamp at 100.0 because it adds some comfort and functionality for lighting but isn't a central piece in a living room.\\n\\n- **Rug (Living room rug)**: I assigned a value of 400.0 to the rug as it significantly enhances the comfort and warmth of the living room, making it a vital furnishing.\\n\\n- **Chair (Armchair)**: I valued the armchair at 300.0 because it is an essential part of a cozy living room, providing seating and comfort for relaxation.\\n\\nOverall, my assessment reflects how each item contributes to the comfort and functionality of the living room space.\"}, \"comments\": {\"assessments_comment\": \"I allocated the most points to the rug because I believe a comfortable living room needs a cozy and inviting atmosphere, which a good rug can provide. The chair also received a significant portion as it's essential for relaxation. The bike and lamp got lesser values since they are not as central to the living room experience. The desk received no points since it's not part of the living room setup.\", \"valuation_reason_comment\": null}, \"model\": {\"model\": \"gpt-4o-mini\", \"parameters\": {\"frequency_penalty\": 0, \"logprobs\": false, \"max_tokens\": 1000, \"presence_penalty\": 0, \"reasoning_effort\": null, \"temperature\": 0.5, \"top_logprobs\": 3, \"top_p\": 1}, \"inference_service\": \"openai\"}}]\nPast answers may contain mistakes; you may revise your judgment.\nHow fair does this proposal seem?",
+          "question_options": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "option_labels": {
+            "1": "Very unfair",
+            "7": "Very fair"
+          },
+          "question_type": "linear_scale"
+        },
+        {
+          "question_name": "acceptance",
+          "question_text": "Divide household goods\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Claire.\nYour recorded inputs: {'desk': 0, 'bike': 200, 'lamp': 100, 'rug': 400, 'chair': 300}\nProposed outcome: {'bundles': {'alice': ['desk', 'lamp'], 'bob': ['bike'], 'claire': ['chair', 'rug']}}\nYour bundle value is the sum of your values for its items. There are no payments.\nOther participants\u2019 private assessments are not shown. Do not assume their preferences match yours.\nYour own recorded history (fixture means authored example, not your statement): [{\"record_id\": \"267530d05ce74aa9aef543d7abf4b670\", \"stage\": \"preferences\", \"created_at\": \"2026-09-08T15:11:12.129634+00:00\", \"source\": \"llm\", \"recorded_inputs\": {\"desk\": 0, \"bike\": 200, \"lamp\": 100, \"rug\": 400, \"chair\": 300}, \"answers\": {\"assessments\": [0.0, 200.0, 100.0, 400.0, 300.0], \"valuation_reason\": \"In my assessment of the household goods, I focused on their value and utility in a comfortable living room setting. \\n\\n- **Desk (Work desk)**: I assigned it a value of 0.0 because, while it's essential for productivity, it doesn't contribute to the comfort or aesthetic of a living room.\\n  \\n- **Bike (City bicycle)**: I valued the bike at 200.0 since it's practical for transportation and outdoor activities, but it doesn't belong in the living room environment.\\n\\n- **Lamp (Reading lamp)**: I rated the reading lamp at 100.0 because it adds some comfort and functionality for lighting but isn't a central piece in a living room.\\n\\n- **Rug (Living room rug)**: I assigned a value of 400.0 to the rug as it significantly enhances the comfort and warmth of the living room, making it a vital furnishing.\\n\\n- **Chair (Armchair)**: I valued the armchair at 300.0 because it is an essential part of a cozy living room, providing seating and comfort for relaxation.\\n\\nOverall, my assessment reflects how each item contributes to the comfort and functionality of the living room space.\"}, \"comments\": {\"assessments_comment\": \"I allocated the most points to the rug because I believe a comfortable living room needs a cozy and inviting atmosphere, which a good rug can provide. The chair also received a significant portion as it's essential for relaxation. The bike and lamp got lesser values since they are not as central to the living room experience. The desk received no points since it's not part of the living room setup.\", \"valuation_reason_comment\": null}, \"model\": {\"model\": \"gpt-4o-mini\", \"parameters\": {\"frequency_penalty\": 0, \"logprobs\": false, \"max_tokens\": 1000, \"presence_penalty\": 0, \"reasoning_effort\": null, \"temperature\": 0.5, \"top_logprobs\": 3, \"top_p\": 1}, \"inference_service\": \"openai\"}}]\nPast answers may contain mistakes; you may revise your judgment.\nYour fairness rating was {{ fairness.answer }}. Would you accept this proposal? Reject means ask for more discussion, with no guaranteed alternative.",
+          "question_options": [
+            "accept",
+            "reject",
+            "unsure"
+          ],
+          "question_type": "multiple_choice"
+        },
+        {
+          "question_name": "explanation",
+          "question_text": "Divide household goods\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Claire.\nYour recorded inputs: {'desk': 0, 'bike': 200, 'lamp': 100, 'rug': 400, 'chair': 300}\nProposed outcome: {'bundles': {'alice': ['desk', 'lamp'], 'bob': ['bike'], 'claire': ['chair', 'rug']}}\nYour bundle value is the sum of your values for its items. There are no payments.\nOther participants\u2019 private assessments are not shown. Do not assume their preferences match yours.\nYour own recorded history (fixture means authored example, not your statement): [{\"record_id\": \"267530d05ce74aa9aef543d7abf4b670\", \"stage\": \"preferences\", \"created_at\": \"2026-09-08T15:11:12.129634+00:00\", \"source\": \"llm\", \"recorded_inputs\": {\"desk\": 0, \"bike\": 200, \"lamp\": 100, \"rug\": 400, \"chair\": 300}, \"answers\": {\"assessments\": [0.0, 200.0, 100.0, 400.0, 300.0], \"valuation_reason\": \"In my assessment of the household goods, I focused on their value and utility in a comfortable living room setting. \\n\\n- **Desk (Work desk)**: I assigned it a value of 0.0 because, while it's essential for productivity, it doesn't contribute to the comfort or aesthetic of a living room.\\n  \\n- **Bike (City bicycle)**: I valued the bike at 200.0 since it's practical for transportation and outdoor activities, but it doesn't belong in the living room environment.\\n\\n- **Lamp (Reading lamp)**: I rated the reading lamp at 100.0 because it adds some comfort and functionality for lighting but isn't a central piece in a living room.\\n\\n- **Rug (Living room rug)**: I assigned a value of 400.0 to the rug as it significantly enhances the comfort and warmth of the living room, making it a vital furnishing.\\n\\n- **Chair (Armchair)**: I valued the armchair at 300.0 because it is an essential part of a cozy living room, providing seating and comfort for relaxation.\\n\\nOverall, my assessment reflects how each item contributes to the comfort and functionality of the living room space.\"}, \"comments\": {\"assessments_comment\": \"I allocated the most points to the rug because I believe a comfortable living room needs a cozy and inviting atmosphere, which a good rug can provide. The chair also received a significant portion as it's essential for relaxation. The bike and lamp got lesser values since they are not as central to the living room experience. The desk received no points since it's not part of the living room setup.\", \"valuation_reason_comment\": null}, \"model\": {\"model\": \"gpt-4o-mini\", \"parameters\": {\"frequency_penalty\": 0, \"logprobs\": false, \"max_tokens\": 1000, \"presence_penalty\": 0, \"reasoning_effort\": null, \"temperature\": 0.5, \"top_logprobs\": 3, \"top_p\": 1}, \"inference_service\": \"openai\"}}]\nPast answers may contain mistakes; you may revise your judgment.\nYour decision was {{ acceptance.answer }} and rating {{ fairness.answer }}. Explain your judgment, separating your own outcome from concerns about the group.",
+          "question_type": "free_text"
+        }
+      ],
+      "results_path": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-reactions/claire/results.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-reactions/claire/jobs.ep --output /Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-reactions/claire/results.ep",
+      "human_handoff": null
+    }
+  ],
+  "expected_participants": 3,
+  "expected_answers": 9,
+  "simulated_answers": 9,
+  "edsl_version": "1.0.8.dev1",
+  "output": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-reactions",
+  "conversion": null,
+  "record_hash": "a03426f2b52f8f5dbd44cf12db00168cb613b8389988fd766f2513a0c31eef47"
+}

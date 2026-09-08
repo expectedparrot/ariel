@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "id": "3449c748ff594add8521bb2124c48338",
+  "created_at": "2026-09-08T16:35:32.561036+00:00",
+  "study_hash": "2b582d1c0bde166011f7e9a1fb19b8a82e41a302e2fefaa32ff19e1c008f7eed",
+  "field_id": "76d58ba1a5054c2a970442ad6c1e5b22",
+  "stage": "preferences",
+  "model": "gpt-4o-mini",
+  "service": "openai",
+  "instrument_version": "fare-preferences-v2",
+  "participant_histories": {},
+  "history_sources": [],
+  "run_id": null,
+  "packages": [
+    {
+      "participant_id": "alice",
+      "kind": "simulated",
+      "paths": {
+        "survey": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated-v2/field-preferences/alice/survey.ep",
+        "agent_list": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated-v2/field-preferences/alice/agent_list.ep",
+        "jobs": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated-v2/field-preferences/alice/jobs.ep"
+      },
+      "hashes": {
+        "survey": "0eb0855b6ed2075aad14528f497a0c9845684b78b575c1c60fa665e9748f2f85",
+        "agent_list": "0a846b061a8b39cfcadd46994a362fcec48ff775d978bea3ada615d66549ee2e",
+        "jobs": "bd62dfbb4c0abc1229cdff3d7b4a0cafd0303ce79062d6ecb7a13a4fc7ff0315"
+      },
+      "survey": [
+        {
+          "question_name": "input_confirmation",
+          "question_text": "Split a shared ride\nA fictional worked example of fair division. The table lists total vehicle costs before calculating any individual payments.\nYou are Alice.\nSupplied TOTAL trip costs in USD: {'': 0, 'alice': 5, 'bob': 9, 'claire': 12, 'alice|bob': 9, 'alice|claire': 12, 'bob|claire': 12, 'alice|bob|claire': 12}. Source: Authored line-route example: shared origin, destinations at 5, 9 and 12 cost units. A subset pays its farthest distance.. Each key names the passengers taking a trip; the empty key is nobody. These are costs for the whole vehicle, NOT proposed payments by individual passengers. No individual payments have been computed yet. For example, alice|bob costing 9 means their entire shared trip costs 9, not that each pays 9. When destinations are on one line, dropping someone along the route need not increase the vehicle's total distance.\nCan these explicitly hypothetical total trip costs be used as inputs to calculate a division? This question checks the trip inputs, not whether you accept a payment proposal. You will assess that separately after calculation. Select needs_correction if an input requires correction; do not invent live travel estimates.",
+          "question_options": [
+            "confirmed",
+            "needs_correction"
+          ],
+          "question_type": "multiple_choice"
+        },
+        {
+          "question_name": "valuation_reason",
+          "question_text": "Split a shared ride\nA fictional worked example of fair division. The table lists total vehicle costs before calculating any individual payments.\nYou are Alice.\nSupplied TOTAL trip costs in USD: {'': 0, 'alice': 5, 'bob': 9, 'claire': 12, 'alice|bob': 9, 'alice|claire': 12, 'bob|claire': 12, 'alice|bob|claire': 12}. Source: Authored line-route example: shared origin, destinations at 5, 9 and 12 cost units. A subset pays its farthest distance.. Each key names the passengers taking a trip; the empty key is nobody. These are costs for the whole vehicle, NOT proposed payments by individual passengers. No individual payments have been computed yet. For example, alice|bob costing 9 means their entire shared trip costs 9, not that each pays 9. When destinations are on one line, dropping someone along the route need not increase the vehicle's total distance.\n\nYour answer was {{ input_confirmation.answer }}. Explain your own assessment briefly.",
+          "question_type": "free_text"
+        }
+      ],
+      "results_path": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated-v2/field-preferences/alice/results.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/fare-simulated-v2/field-preferences/alice/jobs.ep --output /Users/johnhorton/tools/ep/ariel/work/fare-simulated-v2/field-preferences/alice/results.ep",
+      "human_handoff": null
+    },
+    {
+      "participant_id": "bob",
+      "kind": "simulated",
+      "paths": {
+        "survey": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated-v2/field-preferences/bob/survey.ep",
+        "agent_list": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated-v2/field-preferences/bob/agent_list.ep",
+        "jobs": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated-v2/field-preferences/bob/jobs.ep"
+      },
+      "hashes": {
+        "survey": "0922f0715b7d713df649c7981da9914cf67690d2bfac30f27094d73213d59058",
+        "agent_list": "77752fd4d5591d808e8de7f1c8c685a98935805f93aefcf7e0ebfe0ac3f84f84",
+        "jobs": "9c3e916d3f29e2fec462a2ab4d9997cc4e37656b6c6f75827ca7af8f4690b635"
+      },
+      "survey": [
+        {
+          "question_name": "input_confirmation",
+          "question_text": "Split a shared ride\nA fictional worked example of fair division. The table lists total vehicle costs before calculating any individual payments.\nYou are Bob.\nSupplied TOTAL trip costs in USD: {'': 0, 'alice': 5, 'bob': 9, 'claire': 12, 'alice|bob': 9, 'alice|claire': 12, 'bob|claire': 12, 'alice|bob|claire': 12}. Source: Authored line-route example: shared origin, destinations at 5, 9 and 12 cost units. A subset pays its farthest distance.. Each key names the passengers taking a trip; the empty key is nobody. These are costs for the whole vehicle, NOT proposed payments by individual passengers. No individual payments have been computed yet. For example, alice|bob costing 9 means their entire shared trip costs 9, not that each pays 9. When destinations are on one line, dropping someone along the route need not increase the vehicle's total distance.\nCan these explicitly hypothetical total trip costs be used as inputs to calculate a division? This question checks the trip inputs, not whether you accept a payment proposal. You will assess that separately after calculation. Select needs_correction if an input requires correction; do not invent live travel estimates.",
+          "question_options": [
+            "confirmed",
+            "needs_correction"
+          ],
+          "question_type": "multiple_choice"
+        },
+        {
+          "question_name": "valuation_reason",
+          "question_text": "Split a shared ride\nA fictional worked example of fair division. The table lists total vehicle costs before calculating any individual payments.\nYou are Bob.\nSupplied TOTAL trip costs in USD: {'': 0, 'alice': 5, 'bob': 9, 'claire': 12, 'alice|bob': 9, 'alice|claire': 12, 'bob|claire': 12, 'alice|bob|claire': 12}. Source: Authored line-route example: shared origin, destinations at 5, 9 and 12 cost units. A subset pays its farthest distance.. Each key names the passengers taking a trip; the empty key is nobody. These are costs for the whole vehicle, NOT proposed payments by individual passengers. No individual payments have been computed yet. For example, alice|bob costing 9 means their entire shared trip costs 9, not that each pays 9. When destinations are on one line, dropping someone along the route need not increase the vehicle's total distance.\n\nYour answer was {{ input_confirmation.answer }}. Explain your own assessment briefly.",
+          "question_type": "free_text"
+        }
+      ],
+      "results_path": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated-v2/field-preferences/bob/results.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/fare-simulated-v2/field-preferences/bob/jobs.ep --output /Users/johnhorton/tools/ep/ariel/work/fare-simulated-v2/field-preferences/bob/results.ep",
+      "human_handoff": null
+    },
+    {
+      "participant_id": "claire",
+      "kind": "simulated",
+      "paths": {
+        "survey": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated-v2/field-preferences/claire/survey.ep",
+        "agent_list": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated-v2/field-preferences/claire/agent_list.ep",
+        "jobs": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated-v2/field-preferences/claire/jobs.ep"
+      },
+      "hashes": {
+        "survey": "f06abf19fcd2cc03a6384f70b24077b73d889ec27d19ee39045e6b8b364f4b29",
+        "agent_list": "964aedf54609c877267f01b22fd541e0f1da640f89e722f8ace8d70ede1e005a",
+        "jobs": "cb8cd3bdad96bd309c81c529cc0f37f4184f411c6f11a0d7517d8bfbf807d174"
+      },
+      "survey": [
+        {
+          "question_name": "input_confirmation",
+          "question_text": "Split a shared ride\nA fictional worked example of fair division. The table lists total vehicle costs before calculating any individual payments.\nYou are Claire.\nSupplied TOTAL trip costs in USD: {'': 0, 'alice': 5, 'bob': 9, 'claire': 12, 'alice|bob': 9, 'alice|claire': 12, 'bob|claire': 12, 'alice|bob|claire': 12}. Source: Authored line-route example: shared origin, destinations at 5, 9 and 12 cost units. A subset pays its farthest distance.. Each key names the passengers taking a trip; the empty key is nobody. These are costs for the whole vehicle, NOT proposed payments by individual passengers. No individual payments have been computed yet. For example, alice|bob costing 9 means their entire shared trip costs 9, not that each pays 9. When destinations are on one line, dropping someone along the route need not increase the vehicle's total distance.\nCan these explicitly hypothetical total trip costs be used as inputs to calculate a division? This question checks the trip inputs, not whether you accept a payment proposal. You will assess that separately after calculation. Select needs_correction if an input requires correction; do not invent live travel estimates.",
+          "question_options": [
+            "confirmed",
+            "needs_correction"
+          ],
+          "question_type": "multiple_choice"
+        },
+        {
+          "question_name": "valuation_reason",
+          "question_text": "Split a shared ride\nA fictional worked example of fair division. The table lists total vehicle costs before calculating any individual payments.\nYou are Claire.\nSupplied TOTAL trip costs in USD: {'': 0, 'alice': 5, 'bob': 9, 'claire': 12, 'alice|bob': 9, 'alice|claire': 12, 'bob|claire': 12, 'alice|bob|claire': 12}. Source: Authored line-route example: shared origin, destinations at 5, 9 and 12 cost units. A subset pays its farthest distance.. Each key names the passengers taking a trip; the empty key is nobody. These are costs for the whole vehicle, NOT proposed payments by individual passengers. No individual payments have been computed yet. For example, alice|bob costing 9 means their entire shared trip costs 9, not that each pays 9. When destinations are on one line, dropping someone along the route need not increase the vehicle's total distance.\n\nYour answer was {{ input_confirmation.answer }}. Explain your own assessment briefly.",
+          "question_type": "free_text"
+        }
+      ],
+      "results_path": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated-v2/field-preferences/claire/results.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/fare-simulated-v2/field-preferences/claire/jobs.ep --output /Users/johnhorton/tools/ep/ariel/work/fare-simulated-v2/field-preferences/claire/results.ep",
+      "human_handoff": null
+    }
+  ],
+  "expected_participants": 3,
+  "expected_answers": 6,
+  "simulated_answers": 6,
+  "edsl_version": "1.0.8.dev1",
+  "output": "/Users/johnhorton/tools/ep/ariel/work/fare-simulated-v2/field-preferences",
+  "conversion": null,
+  "record_hash": "debb3ddabcedd85478d66526ee67d69d49f393ba7eb13b091590dd17c37f8ea9"
+}

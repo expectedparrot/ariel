@@ -1,0 +1,28 @@
+[
+  {
+    "question_name": "peer_0",
+    "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report.\nYou are Alice.\nGive each OTHER contributor a positive integer weight from 1 to 1000 on the same scale. Only ratios matter: 20 means twice the contribution of 10. The weights do not need to sum to any fixed total. Do not assess yourself.\nWhat weight do you give bob?",
+    "min_value": 1,
+    "max_value": 1000,
+    "question_type": "numerical"
+  },
+  {
+    "question_name": "peer_1",
+    "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report.\nYou are Alice.\nGive each OTHER contributor a positive integer weight from 1 to 1000 on the same scale. Only ratios matter: 20 means twice the contribution of 10. The weights do not need to sum to any fixed total. Do not assess yourself.\nWhat weight do you give claire?",
+    "min_value": 1,
+    "max_value": 1000,
+    "question_type": "numerical"
+  },
+  {
+    "question_name": "peer_2",
+    "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report.\nYou are Alice.\nGive each OTHER contributor a positive integer weight from 1 to 1000 on the same scale. Only ratios matter: 20 means twice the contribution of 10. The weights do not need to sum to any fixed total. Do not assess yourself.\nWhat weight do you give david?",
+    "min_value": 1,
+    "max_value": 1000,
+    "question_type": "numerical"
+  },
+  {
+    "question_name": "valuation_reason",
+    "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report.\nYou are Alice.\nGive each OTHER contributor a positive integer weight from 1 to 1000 on the same scale. Only ratios matter: 20 means twice the contribution of 10. The weights do not need to sum to any fixed total. Do not assess yourself.\nYour recorded weights are bob: {{ peer_0.answer }}; claire: {{ peer_1.answer }}; david: {{ peer_2.answer }}. Explain your relative assessments briefly.",
+    "question_type": "free_text"
+  }
+]

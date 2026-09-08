@@ -1,0 +1,73 @@
+{
+  "status": "ok",
+  "data": {
+    "results": [],
+    "meta": {
+      "input_mode": "jobs",
+      "model_count": 1,
+      "agent_count": 1,
+      "scenario_count": 1,
+      "result_count": 1,
+      "n": 1,
+      "local": false,
+      "saved": {
+        "path": "work/chores-simulated/field-reactions/claire/results.ep",
+        "format": "ep",
+        "object_type": "Results",
+        "commit": "0892872147cd4b005a8bd6a6960a769a835efb29"
+      },
+      "remote_job": {
+        "job_uuid": "e928656d-760d-4f1b-97f6-f3abfbb77669",
+        "results_uuid": "302f01c8-ee26-4150-ab32-31c58f9931fd",
+        "results_url": "https://chick.expectedparrot.com/content/302f01c8-ee26-4150-ab32-31c58f9931fd",
+        "status": "completed",
+        "version": "1.0.8.dev1",
+        "job_json_string": null,
+        "latest_job_run_details": {
+          "interview_details": {
+            "total_interviews": 1,
+            "interviews_with_exceptions": 0,
+            "completed_interviews": 1,
+            "exception_summary": []
+          },
+          "failure_reason": null,
+          "failure_description": null,
+          "error_report_uuid": null,
+          "cost_credits": 0.05,
+          "cost_usd": 0.0005,
+          "expenses": [
+            {
+              "service": "openai",
+              "model": "gpt-4o-mini",
+              "token_type": "input",
+              "price_per_million_tokens": 0.1499999925,
+              "token_count": 3050,
+              "cost_credits": 0.04,
+              "cost_usd": 0.0004
+            },
+            {
+              "service": "openai",
+              "model": "gpt-4o-mini",
+              "token_type": "output",
+              "price_per_million_tokens": 0.59999988,
+              "token_count": 325,
+              "cost_credits": 0.01,
+              "cost_usd": 0.0001
+            }
+          ],
+          "results_available": null
+        }
+      },
+      "run_status": "complete",
+      "failed_interview_count": 0,
+      "completed_interview_count": 1
+    }
+  },
+  "warnings": [
+    {
+      "code": "SUPPRESSED_STDOUT",
+      "message": "Output emitted during job execution was captured to keep stdout as a single JSON envelope.",
+      "output": "Results UUID: 302f01c8-ee26-4150-ab32-31c58f9931fd\nResults URL: \nhttps://chick.expectedparrot.com/content/302f01c8-ee26-4150-ab32-31c58f9931fd"
+    }
+  ]
+}

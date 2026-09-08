@@ -1,0 +1,321 @@
+{
+  "schema_version": 1,
+  "id": "8a3c7e6ec5d74b5ca42ef81b74d95cc4",
+  "created_at": "2026-09-08T15:35:06.842943+00:00",
+  "study_hash": "67cfa6541e0627e7dc929b97eb39907af11e3a96176aafde65eefab9fcf07aec",
+  "field_id": "e7fb6a9e5f6544039435791c018562c2",
+  "stage": "reactions",
+  "model": "gpt-4o-mini",
+  "service": "openai",
+  "instrument_version": "chores-reactions-v1",
+  "participant_histories": {
+    "alice": [
+      {
+        "record_id": "ce01168267c34d5f80d5071b5f2564dc",
+        "stage": "preferences",
+        "created_at": "2026-09-08T15:35:06.007565+00:00",
+        "source": "llm",
+        "recorded_inputs": {
+          "dishes": 1,
+          "laundry": 1,
+          "bathroom": 3,
+          "vacuum": 1,
+          "shopping": 1
+        },
+        "answers": {
+          "cost_0": "easy",
+          "cost_1": "easy",
+          "cost_2": "difficult",
+          "cost_3": "easy",
+          "cost_4": "easy",
+          "valuation_reason": "As Alice, I find kitchen tasks like doing the dishes and laundry pretty easy. I enjoy the process of cleaning up after meals and folding clothes\u2014it feels satisfying to have everything neat and organized. \n\nHowever, when it comes to bathroom cleaning, I really dislike it. It feels like a chore that takes more effort and isn\u2019t as rewarding as tidying up the kitchen. \n\nVacuuming is manageable for me; I don\u2019t mind it too much. Shopping is also straightforward, as I enjoy picking out groceries and planning meals. Overall, I prefer chores that keep the kitchen in order over those that involve cleaning the bathroom!"
+        },
+        "comments": {
+          "cost_0_comment": "I find doing the dishes straightforward and manageable, so it feels easy for me.",
+          "cost_1_comment": "I find laundry tasks straightforward, so I would rate them as easy.",
+          "cost_2_comment": "I find kitchen tasks easy, but I really dislike cleaning the bathroom, so it feels much more challenging for me.",
+          "cost_3_comment": "I find vacuuming pretty straightforward and not too time-consuming, so it feels easy for me.",
+          "cost_4_comment": "I find shopping to be straightforward and enjoyable, so it feels easy for me.",
+          "valuation_reason_comment": null
+        },
+        "model": {
+          "model": "gpt-4o-mini",
+          "parameters": {
+            "frequency_penalty": 0,
+            "logprobs": false,
+            "max_tokens": 1000,
+            "presence_penalty": 0,
+            "reasoning_effort": null,
+            "temperature": 0.5,
+            "top_logprobs": 3,
+            "top_p": 1
+          },
+          "inference_service": "openai"
+        }
+      }
+    ],
+    "bob": [
+      {
+        "record_id": "ce01168267c34d5f80d5071b5f2564dc",
+        "stage": "preferences",
+        "created_at": "2026-09-08T15:35:06.007565+00:00",
+        "source": "llm",
+        "recorded_inputs": {
+          "dishes": 1,
+          "laundry": 1,
+          "bathroom": 1,
+          "vacuum": 1,
+          "shopping": 1
+        },
+        "answers": {
+          "cost_0": "easy",
+          "cost_1": "easy",
+          "cost_2": "easy",
+          "cost_3": "easy",
+          "cost_4": "easy",
+          "valuation_reason": "As Bob, I find shopping and laundry to be quite easy tasks. \n\nFor dishes, I have a weekly task where I wash and dry them, which is manageable but not as enjoyable as shopping. I prefer to get it done quickly so I can move on to other things. \n\nLaundry is straightforward for me; I just sort, wash, dry, and fold. I appreciate the simplicity of the process and find it satisfying to have fresh clothes.\n\nThe bathroom cleaning task is a bit more tedious, as it requires scrubbing and organizing, but I can handle it once a week. Vacuuming is also easy; I just take the vacuum around the house and it\u2019s done in no time.\n\nShopping, on the other hand, is something I genuinely enjoy. I like browsing through different items, comparing prices, and picking out what I need. It feels rewarding to gather everything for the week. \n\nOverall, I\u2019d say laundry and shopping are my favorite chores, while dishes, bathroom cleaning, and vacuuming are just part of the routine that I manage without much fuss."
+        },
+        "comments": {
+          "cost_0_comment": "I find doing the dishes to be a straightforward task, so it costs me very little effort.",
+          "cost_1_comment": "I find laundry easy, so it makes sense for me to assign it a low cost. It\u2019s just another routine task that I can handle without any issues.",
+          "cost_2_comment": "I find cleaning the bathroom straightforward, so it doesn't feel like a burden to me.",
+          "cost_3_comment": "I find vacuuming to be straightforward and quick, so it feels easy to me.",
+          "cost_4_comment": "I find shopping easy, so it only costs me 1. It's just a straightforward task for me, and I enjoy getting the items we need.",
+          "valuation_reason_comment": null
+        },
+        "model": {
+          "model": "gpt-4o-mini",
+          "parameters": {
+            "frequency_penalty": 0,
+            "logprobs": false,
+            "max_tokens": 1000,
+            "presence_penalty": 0,
+            "reasoning_effort": null,
+            "temperature": 0.5,
+            "top_logprobs": 3,
+            "top_p": 1
+          },
+          "inference_service": "openai"
+        }
+      }
+    ],
+    "claire": [
+      {
+        "record_id": "ce01168267c34d5f80d5071b5f2564dc",
+        "stage": "preferences",
+        "created_at": "2026-09-08T15:35:06.007565+00:00",
+        "source": "llm",
+        "recorded_inputs": {
+          "dishes": 3,
+          "laundry": 3,
+          "bathroom": 1,
+          "vacuum": 1,
+          "shopping": 3
+        },
+        "answers": {
+          "cost_0": "difficult",
+          "cost_1": "difficult",
+          "cost_2": "easy",
+          "cost_3": "easy",
+          "cost_4": "difficult",
+          "valuation_reason": "As Claire, I find that my preferences really shape how I feel about each chore. \n\nStarting with the dishes, I have to admit that I don't enjoy this task as much. It can feel tedious, and I often find myself wishing I could be doing something else instead. \n\nLaundry is a bit of a mixed bag for me. While it's not my favorite task, I don't mind it too much. I appreciate that it has a clear beginning and end, and once it's done, you get that satisfying feeling of clean clothes.\n\nNow, when it comes to cleaning the bathroom, I actually find this chore quite enjoyable. I like the sense of accomplishment that comes from making the space feel fresh and tidy. Plus, it's nice to have a clean bathroom to use afterward!\n\nVacuuming is another task I prefer. I find it satisfying to see the immediate results of my efforts as the floors become clean and free of dust and debris. It feels rewarding and is a great way to keep the living space looking nice.\n\nShopping is probably the least appealing task for me. While it can be fun to pick out new items, I often find it overwhelming to navigate through stores and make decisions about what to buy.\n\nIn summary, I find cleaning the bathroom and vacuuming to be the easiest and most enjoyable tasks for me, while dishes and shopping are more challenging and less appealing."
+        },
+        "comments": {
+          "cost_0_comment": "I find doing the dishes to be less enjoyable compared to cleaning the bathroom or vacuuming, so I would consider it more difficult.",
+          "cost_1_comment": "I find laundry to be a bit tedious and time-consuming compared to other chores I prefer, like cleaning the bathroom and vacuuming.",
+          "cost_2_comment": "I find cleaning the bathroom straightforward and even enjoyable, especially compared to kitchen work.",
+          "cost_3_comment": "I find vacuuming to be straightforward and satisfying, especially compared to other chores like kitchen work.",
+          "cost_4_comment": "I find shopping to be a bit overwhelming and time-consuming compared to other chores. I prefer tasks like cleaning the bathroom and vacuuming, which I feel more comfortable doing.",
+          "valuation_reason_comment": null
+        },
+        "model": {
+          "model": "gpt-4o-mini",
+          "parameters": {
+            "frequency_penalty": 0,
+            "logprobs": false,
+            "max_tokens": 1000,
+            "presence_penalty": 0,
+            "reasoning_effort": null,
+            "temperature": 0.5,
+            "top_logprobs": 3,
+            "top_p": 1
+          },
+          "inference_service": "openai"
+        }
+      }
+    ]
+  },
+  "history_sources": [
+    {
+      "kind": "preferences",
+      "id": "ce01168267c34d5f80d5071b5f2564dc",
+      "record_hash": "362f83b5e490105c3e45a82ba3b62cdd052986be93b8cab4f7c3e9eab80a8cf1"
+    }
+  ],
+  "run_id": "46a5a23eb55f4c898847bfb64714583a",
+  "packages": [
+    {
+      "participant_id": "alice",
+      "kind": "simulated",
+      "paths": {
+        "survey": "/Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-reactions/alice/survey.ep",
+        "agent_list": "/Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-reactions/alice/agent_list.ep",
+        "jobs": "/Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-reactions/alice/jobs.ep"
+      },
+      "hashes": {
+        "survey": "a1b72da3617aac40d50ac1824d742851731f8b04e26cc3148df236045412814c",
+        "agent_list": "4ec9227658b20ad1070f2bd529e60a947ef7df9c3dd67014be430156459e7485",
+        "jobs": "1467ae45ffa01d9112fe695a4977b278abcd9b206f6db3115d9a548f028d6653"
+      },
+      "survey": [
+        {
+          "question_name": "fairness",
+          "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Alice.\nYour recorded inputs: {'dishes': 1, 'laundry': 1, 'bathroom': 3, 'vacuum': 1, 'shopping': 1}\nProposed outcome: {'bundles': {'alice': ['dishes', 'laundry'], 'bob': ['bathroom', 'shopping'], 'claire': ['vacuum']}}\nYour burden is the sum of your costs for assigned chores. Lower burden is better; there are no payments.\nOther participants\u2019 private assessments are not shown. Do not assume their preferences match yours.\nYour own recorded history (fixture means authored example, not your statement): [{\"record_id\": \"ce01168267c34d5f80d5071b5f2564dc\", \"stage\": \"preferences\", \"created_at\": \"2026-09-08T15:35:06.007565+00:00\", \"source\": \"llm\", \"recorded_inputs\": {\"dishes\": 1, \"laundry\": 1, \"bathroom\": 3, \"vacuum\": 1, \"shopping\": 1}, \"answers\": {\"cost_0\": \"easy\", \"cost_1\": \"easy\", \"cost_2\": \"difficult\", \"cost_3\": \"easy\", \"cost_4\": \"easy\", \"valuation_reason\": \"As Alice, I find kitchen tasks like doing the dishes and laundry pretty easy. I enjoy the process of cleaning up after meals and folding clothes\\u2014it feels satisfying to have everything neat and organized. \\n\\nHowever, when it comes to bathroom cleaning, I really dislike it. It feels like a chore that takes more effort and isn\\u2019t as rewarding as tidying up the kitchen. \\n\\nVacuuming is manageable for me; I don\\u2019t mind it too much. Shopping is also straightforward, as I enjoy picking out groceries and planning meals. Overall, I prefer chores that keep the kitchen in order over those that involve cleaning the bathroom!\"}, \"comments\": {\"cost_0_comment\": \"I find doing the dishes straightforward and manageable, so it feels easy for me.\", \"cost_1_comment\": \"I find laundry tasks straightforward, so I would rate them as easy.\", \"cost_2_comment\": \"I find kitchen tasks easy, but I really dislike cleaning the bathroom, so it feels much more challenging for me.\", \"cost_3_comment\": \"I find vacuuming pretty straightforward and not too time-consuming, so it feels easy for me.\", \"cost_4_comment\": \"I find shopping to be straightforward and enjoyable, so it feels easy for me.\", \"valuation_reason_comment\": null}, \"model\": {\"model\": \"gpt-4o-mini\", \"parameters\": {\"frequency_penalty\": 0, \"logprobs\": false, \"max_tokens\": 1000, \"presence_penalty\": 0, \"reasoning_effort\": null, \"temperature\": 0.5, \"top_logprobs\": 3, \"top_p\": 1}, \"inference_service\": \"openai\"}}]\nPast answers may contain mistakes; you may revise your judgment.\nHow fair does this proposal seem?",
+          "question_options": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "option_labels": {
+            "1": "Very unfair",
+            "7": "Very fair"
+          },
+          "question_type": "linear_scale"
+        },
+        {
+          "question_name": "acceptance",
+          "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Alice.\nYour recorded inputs: {'dishes': 1, 'laundry': 1, 'bathroom': 3, 'vacuum': 1, 'shopping': 1}\nProposed outcome: {'bundles': {'alice': ['dishes', 'laundry'], 'bob': ['bathroom', 'shopping'], 'claire': ['vacuum']}}\nYour burden is the sum of your costs for assigned chores. Lower burden is better; there are no payments.\nOther participants\u2019 private assessments are not shown. Do not assume their preferences match yours.\nYour own recorded history (fixture means authored example, not your statement): [{\"record_id\": \"ce01168267c34d5f80d5071b5f2564dc\", \"stage\": \"preferences\", \"created_at\": \"2026-09-08T15:35:06.007565+00:00\", \"source\": \"llm\", \"recorded_inputs\": {\"dishes\": 1, \"laundry\": 1, \"bathroom\": 3, \"vacuum\": 1, \"shopping\": 1}, \"answers\": {\"cost_0\": \"easy\", \"cost_1\": \"easy\", \"cost_2\": \"difficult\", \"cost_3\": \"easy\", \"cost_4\": \"easy\", \"valuation_reason\": \"As Alice, I find kitchen tasks like doing the dishes and laundry pretty easy. I enjoy the process of cleaning up after meals and folding clothes\\u2014it feels satisfying to have everything neat and organized. \\n\\nHowever, when it comes to bathroom cleaning, I really dislike it. It feels like a chore that takes more effort and isn\\u2019t as rewarding as tidying up the kitchen. \\n\\nVacuuming is manageable for me; I don\\u2019t mind it too much. Shopping is also straightforward, as I enjoy picking out groceries and planning meals. Overall, I prefer chores that keep the kitchen in order over those that involve cleaning the bathroom!\"}, \"comments\": {\"cost_0_comment\": \"I find doing the dishes straightforward and manageable, so it feels easy for me.\", \"cost_1_comment\": \"I find laundry tasks straightforward, so I would rate them as easy.\", \"cost_2_comment\": \"I find kitchen tasks easy, but I really dislike cleaning the bathroom, so it feels much more challenging for me.\", \"cost_3_comment\": \"I find vacuuming pretty straightforward and not too time-consuming, so it feels easy for me.\", \"cost_4_comment\": \"I find shopping to be straightforward and enjoyable, so it feels easy for me.\", \"valuation_reason_comment\": null}, \"model\": {\"model\": \"gpt-4o-mini\", \"parameters\": {\"frequency_penalty\": 0, \"logprobs\": false, \"max_tokens\": 1000, \"presence_penalty\": 0, \"reasoning_effort\": null, \"temperature\": 0.5, \"top_logprobs\": 3, \"top_p\": 1}, \"inference_service\": \"openai\"}}]\nPast answers may contain mistakes; you may revise your judgment.\nYour fairness rating was {{ fairness.answer }}. Would you accept this proposal? Reject means ask for more discussion, with no guaranteed alternative.",
+          "question_options": [
+            "accept",
+            "reject",
+            "unsure"
+          ],
+          "question_type": "multiple_choice"
+        },
+        {
+          "question_name": "explanation",
+          "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Alice.\nYour recorded inputs: {'dishes': 1, 'laundry': 1, 'bathroom': 3, 'vacuum': 1, 'shopping': 1}\nProposed outcome: {'bundles': {'alice': ['dishes', 'laundry'], 'bob': ['bathroom', 'shopping'], 'claire': ['vacuum']}}\nYour burden is the sum of your costs for assigned chores. Lower burden is better; there are no payments.\nOther participants\u2019 private assessments are not shown. Do not assume their preferences match yours.\nYour own recorded history (fixture means authored example, not your statement): [{\"record_id\": \"ce01168267c34d5f80d5071b5f2564dc\", \"stage\": \"preferences\", \"created_at\": \"2026-09-08T15:35:06.007565+00:00\", \"source\": \"llm\", \"recorded_inputs\": {\"dishes\": 1, \"laundry\": 1, \"bathroom\": 3, \"vacuum\": 1, \"shopping\": 1}, \"answers\": {\"cost_0\": \"easy\", \"cost_1\": \"easy\", \"cost_2\": \"difficult\", \"cost_3\": \"easy\", \"cost_4\": \"easy\", \"valuation_reason\": \"As Alice, I find kitchen tasks like doing the dishes and laundry pretty easy. I enjoy the process of cleaning up after meals and folding clothes\\u2014it feels satisfying to have everything neat and organized. \\n\\nHowever, when it comes to bathroom cleaning, I really dislike it. It feels like a chore that takes more effort and isn\\u2019t as rewarding as tidying up the kitchen. \\n\\nVacuuming is manageable for me; I don\\u2019t mind it too much. Shopping is also straightforward, as I enjoy picking out groceries and planning meals. Overall, I prefer chores that keep the kitchen in order over those that involve cleaning the bathroom!\"}, \"comments\": {\"cost_0_comment\": \"I find doing the dishes straightforward and manageable, so it feels easy for me.\", \"cost_1_comment\": \"I find laundry tasks straightforward, so I would rate them as easy.\", \"cost_2_comment\": \"I find kitchen tasks easy, but I really dislike cleaning the bathroom, so it feels much more challenging for me.\", \"cost_3_comment\": \"I find vacuuming pretty straightforward and not too time-consuming, so it feels easy for me.\", \"cost_4_comment\": \"I find shopping to be straightforward and enjoyable, so it feels easy for me.\", \"valuation_reason_comment\": null}, \"model\": {\"model\": \"gpt-4o-mini\", \"parameters\": {\"frequency_penalty\": 0, \"logprobs\": false, \"max_tokens\": 1000, \"presence_penalty\": 0, \"reasoning_effort\": null, \"temperature\": 0.5, \"top_logprobs\": 3, \"top_p\": 1}, \"inference_service\": \"openai\"}}]\nPast answers may contain mistakes; you may revise your judgment.\nYour decision was {{ acceptance.answer }} and rating {{ fairness.answer }}. Explain your judgment, separating your own outcome from concerns about the group.",
+          "question_type": "free_text"
+        }
+      ],
+      "results_path": "/Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-reactions/alice/results.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-reactions/alice/jobs.ep --output /Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-reactions/alice/results.ep",
+      "human_handoff": null
+    },
+    {
+      "participant_id": "bob",
+      "kind": "simulated",
+      "paths": {
+        "survey": "/Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-reactions/bob/survey.ep",
+        "agent_list": "/Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-reactions/bob/agent_list.ep",
+        "jobs": "/Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-reactions/bob/jobs.ep"
+      },
+      "hashes": {
+        "survey": "1fe7cca2b185bacb5861a708c1f0c5f0a6824b993098f7f0166a47f80e3eda2c",
+        "agent_list": "4a49255545ea7a4e315d2a724ddbdb247546ba5832791babe7b6e6e9fca52cd3",
+        "jobs": "4c4260ab7415d953f0f2630e3cf1a7950656fe4a5301d1939b7cb1b80cfef45a"
+      },
+      "survey": [
+        {
+          "question_name": "fairness",
+          "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Bob.\nYour recorded inputs: {'dishes': 1, 'laundry': 1, 'bathroom': 1, 'vacuum': 1, 'shopping': 1}\nProposed outcome: {'bundles': {'alice': ['dishes', 'laundry'], 'bob': ['bathroom', 'shopping'], 'claire': ['vacuum']}}\nYour burden is the sum of your costs for assigned chores. Lower burden is better; there are no payments.\nOther participants\u2019 private assessments are not shown. Do not assume their preferences match yours.\nYour own recorded history (fixture means authored example, not your statement): [{\"record_id\": \"ce01168267c34d5f80d5071b5f2564dc\", \"stage\": \"preferences\", \"created_at\": \"2026-09-08T15:35:06.007565+00:00\", \"source\": \"llm\", \"recorded_inputs\": {\"dishes\": 1, \"laundry\": 1, \"bathroom\": 1, \"vacuum\": 1, \"shopping\": 1}, \"answers\": {\"cost_0\": \"easy\", \"cost_1\": \"easy\", \"cost_2\": \"easy\", \"cost_3\": \"easy\", \"cost_4\": \"easy\", \"valuation_reason\": \"As Bob, I find shopping and laundry to be quite easy tasks. \\n\\nFor dishes, I have a weekly task where I wash and dry them, which is manageable but not as enjoyable as shopping. I prefer to get it done quickly so I can move on to other things. \\n\\nLaundry is straightforward for me; I just sort, wash, dry, and fold. I appreciate the simplicity of the process and find it satisfying to have fresh clothes.\\n\\nThe bathroom cleaning task is a bit more tedious, as it requires scrubbing and organizing, but I can handle it once a week. Vacuuming is also easy; I just take the vacuum around the house and it\\u2019s done in no time.\\n\\nShopping, on the other hand, is something I genuinely enjoy. I like browsing through different items, comparing prices, and picking out what I need. It feels rewarding to gather everything for the week. \\n\\nOverall, I\\u2019d say laundry and shopping are my favorite chores, while dishes, bathroom cleaning, and vacuuming are just part of the routine that I manage without much fuss.\"}, \"comments\": {\"cost_0_comment\": \"I find doing the dishes to be a straightforward task, so it costs me very little effort.\", \"cost_1_comment\": \"I find laundry easy, so it makes sense for me to assign it a low cost. It\\u2019s just another routine task that I can handle without any issues.\", \"cost_2_comment\": \"I find cleaning the bathroom straightforward, so it doesn't feel like a burden to me.\", \"cost_3_comment\": \"I find vacuuming to be straightforward and quick, so it feels easy to me.\", \"cost_4_comment\": \"I find shopping easy, so it only costs me 1. It's just a straightforward task for me, and I enjoy getting the items we need.\", \"valuation_reason_comment\": null}, \"model\": {\"model\": \"gpt-4o-mini\", \"parameters\": {\"frequency_penalty\": 0, \"logprobs\": false, \"max_tokens\": 1000, \"presence_penalty\": 0, \"reasoning_effort\": null, \"temperature\": 0.5, \"top_logprobs\": 3, \"top_p\": 1}, \"inference_service\": \"openai\"}}]\nPast answers may contain mistakes; you may revise your judgment.\nHow fair does this proposal seem?",
+          "question_options": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "option_labels": {
+            "1": "Very unfair",
+            "7": "Very fair"
+          },
+          "question_type": "linear_scale"
+        },
+        {
+          "question_name": "acceptance",
+          "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Bob.\nYour recorded inputs: {'dishes': 1, 'laundry': 1, 'bathroom': 1, 'vacuum': 1, 'shopping': 1}\nProposed outcome: {'bundles': {'alice': ['dishes', 'laundry'], 'bob': ['bathroom', 'shopping'], 'claire': ['vacuum']}}\nYour burden is the sum of your costs for assigned chores. Lower burden is better; there are no payments.\nOther participants\u2019 private assessments are not shown. Do not assume their preferences match yours.\nYour own recorded history (fixture means authored example, not your statement): [{\"record_id\": \"ce01168267c34d5f80d5071b5f2564dc\", \"stage\": \"preferences\", \"created_at\": \"2026-09-08T15:35:06.007565+00:00\", \"source\": \"llm\", \"recorded_inputs\": {\"dishes\": 1, \"laundry\": 1, \"bathroom\": 1, \"vacuum\": 1, \"shopping\": 1}, \"answers\": {\"cost_0\": \"easy\", \"cost_1\": \"easy\", \"cost_2\": \"easy\", \"cost_3\": \"easy\", \"cost_4\": \"easy\", \"valuation_reason\": \"As Bob, I find shopping and laundry to be quite easy tasks. \\n\\nFor dishes, I have a weekly task where I wash and dry them, which is manageable but not as enjoyable as shopping. I prefer to get it done quickly so I can move on to other things. \\n\\nLaundry is straightforward for me; I just sort, wash, dry, and fold. I appreciate the simplicity of the process and find it satisfying to have fresh clothes.\\n\\nThe bathroom cleaning task is a bit more tedious, as it requires scrubbing and organizing, but I can handle it once a week. Vacuuming is also easy; I just take the vacuum around the house and it\\u2019s done in no time.\\n\\nShopping, on the other hand, is something I genuinely enjoy. I like browsing through different items, comparing prices, and picking out what I need. It feels rewarding to gather everything for the week. \\n\\nOverall, I\\u2019d say laundry and shopping are my favorite chores, while dishes, bathroom cleaning, and vacuuming are just part of the routine that I manage without much fuss.\"}, \"comments\": {\"cost_0_comment\": \"I find doing the dishes to be a straightforward task, so it costs me very little effort.\", \"cost_1_comment\": \"I find laundry easy, so it makes sense for me to assign it a low cost. It\\u2019s just another routine task that I can handle without any issues.\", \"cost_2_comment\": \"I find cleaning the bathroom straightforward, so it doesn't feel like a burden to me.\", \"cost_3_comment\": \"I find vacuuming to be straightforward and quick, so it feels easy to me.\", \"cost_4_comment\": \"I find shopping easy, so it only costs me 1. It's just a straightforward task for me, and I enjoy getting the items we need.\", \"valuation_reason_comment\": null}, \"model\": {\"model\": \"gpt-4o-mini\", \"parameters\": {\"frequency_penalty\": 0, \"logprobs\": false, \"max_tokens\": 1000, \"presence_penalty\": 0, \"reasoning_effort\": null, \"temperature\": 0.5, \"top_logprobs\": 3, \"top_p\": 1}, \"inference_service\": \"openai\"}}]\nPast answers may contain mistakes; you may revise your judgment.\nYour fairness rating was {{ fairness.answer }}. Would you accept this proposal? Reject means ask for more discussion, with no guaranteed alternative.",
+          "question_options": [
+            "accept",
+            "reject",
+            "unsure"
+          ],
+          "question_type": "multiple_choice"
+        },
+        {
+          "question_name": "explanation",
+          "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Bob.\nYour recorded inputs: {'dishes': 1, 'laundry': 1, 'bathroom': 1, 'vacuum': 1, 'shopping': 1}\nProposed outcome: {'bundles': {'alice': ['dishes', 'laundry'], 'bob': ['bathroom', 'shopping'], 'claire': ['vacuum']}}\nYour burden is the sum of your costs for assigned chores. Lower burden is better; there are no payments.\nOther participants\u2019 private assessments are not shown. Do not assume their preferences match yours.\nYour own recorded history (fixture means authored example, not your statement): [{\"record_id\": \"ce01168267c34d5f80d5071b5f2564dc\", \"stage\": \"preferences\", \"created_at\": \"2026-09-08T15:35:06.007565+00:00\", \"source\": \"llm\", \"recorded_inputs\": {\"dishes\": 1, \"laundry\": 1, \"bathroom\": 1, \"vacuum\": 1, \"shopping\": 1}, \"answers\": {\"cost_0\": \"easy\", \"cost_1\": \"easy\", \"cost_2\": \"easy\", \"cost_3\": \"easy\", \"cost_4\": \"easy\", \"valuation_reason\": \"As Bob, I find shopping and laundry to be quite easy tasks. \\n\\nFor dishes, I have a weekly task where I wash and dry them, which is manageable but not as enjoyable as shopping. I prefer to get it done quickly so I can move on to other things. \\n\\nLaundry is straightforward for me; I just sort, wash, dry, and fold. I appreciate the simplicity of the process and find it satisfying to have fresh clothes.\\n\\nThe bathroom cleaning task is a bit more tedious, as it requires scrubbing and organizing, but I can handle it once a week. Vacuuming is also easy; I just take the vacuum around the house and it\\u2019s done in no time.\\n\\nShopping, on the other hand, is something I genuinely enjoy. I like browsing through different items, comparing prices, and picking out what I need. It feels rewarding to gather everything for the week. \\n\\nOverall, I\\u2019d say laundry and shopping are my favorite chores, while dishes, bathroom cleaning, and vacuuming are just part of the routine that I manage without much fuss.\"}, \"comments\": {\"cost_0_comment\": \"I find doing the dishes to be a straightforward task, so it costs me very little effort.\", \"cost_1_comment\": \"I find laundry easy, so it makes sense for me to assign it a low cost. It\\u2019s just another routine task that I can handle without any issues.\", \"cost_2_comment\": \"I find cleaning the bathroom straightforward, so it doesn't feel like a burden to me.\", \"cost_3_comment\": \"I find vacuuming to be straightforward and quick, so it feels easy to me.\", \"cost_4_comment\": \"I find shopping easy, so it only costs me 1. It's just a straightforward task for me, and I enjoy getting the items we need.\", \"valuation_reason_comment\": null}, \"model\": {\"model\": \"gpt-4o-mini\", \"parameters\": {\"frequency_penalty\": 0, \"logprobs\": false, \"max_tokens\": 1000, \"presence_penalty\": 0, \"reasoning_effort\": null, \"temperature\": 0.5, \"top_logprobs\": 3, \"top_p\": 1}, \"inference_service\": \"openai\"}}]\nPast answers may contain mistakes; you may revise your judgment.\nYour decision was {{ acceptance.answer }} and rating {{ fairness.answer }}. Explain your judgment, separating your own outcome from concerns about the group.",
+          "question_type": "free_text"
+        }
+      ],
+      "results_path": "/Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-reactions/bob/results.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-reactions/bob/jobs.ep --output /Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-reactions/bob/results.ep",
+      "human_handoff": null
+    },
+    {
+      "participant_id": "claire",
+      "kind": "simulated",
+      "paths": {
+        "survey": "/Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-reactions/claire/survey.ep",
+        "agent_list": "/Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-reactions/claire/agent_list.ep",
+        "jobs": "/Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-reactions/claire/jobs.ep"
+      },
+      "hashes": {
+        "survey": "0093259aa61130dbe23a89dab9b9c45431581a76e4b7aeff135bab2026959da0",
+        "agent_list": "623e156da894be2f9af72f57481141063df99a204b032b2c8ec95f1292b05ac9",
+        "jobs": "f821a990beff36f0d72cfea91a71aacdf6e29a6a85bed0b26275a9940fed164f"
+      },
+      "survey": [
+        {
+          "question_name": "fairness",
+          "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Claire.\nYour recorded inputs: {'dishes': 3, 'laundry': 3, 'bathroom': 1, 'vacuum': 1, 'shopping': 3}\nProposed outcome: {'bundles': {'alice': ['dishes', 'laundry'], 'bob': ['bathroom', 'shopping'], 'claire': ['vacuum']}}\nYour burden is the sum of your costs for assigned chores. Lower burden is better; there are no payments.\nOther participants\u2019 private assessments are not shown. Do not assume their preferences match yours.\nYour own recorded history (fixture means authored example, not your statement): [{\"record_id\": \"ce01168267c34d5f80d5071b5f2564dc\", \"stage\": \"preferences\", \"created_at\": \"2026-09-08T15:35:06.007565+00:00\", \"source\": \"llm\", \"recorded_inputs\": {\"dishes\": 3, \"laundry\": 3, \"bathroom\": 1, \"vacuum\": 1, \"shopping\": 3}, \"answers\": {\"cost_0\": \"difficult\", \"cost_1\": \"difficult\", \"cost_2\": \"easy\", \"cost_3\": \"easy\", \"cost_4\": \"difficult\", \"valuation_reason\": \"As Claire, I find that my preferences really shape how I feel about each chore. \\n\\nStarting with the dishes, I have to admit that I don't enjoy this task as much. It can feel tedious, and I often find myself wishing I could be doing something else instead. \\n\\nLaundry is a bit of a mixed bag for me. While it's not my favorite task, I don't mind it too much. I appreciate that it has a clear beginning and end, and once it's done, you get that satisfying feeling of clean clothes.\\n\\nNow, when it comes to cleaning the bathroom, I actually find this chore quite enjoyable. I like the sense of accomplishment that comes from making the space feel fresh and tidy. Plus, it's nice to have a clean bathroom to use afterward!\\n\\nVacuuming is another task I prefer. I find it satisfying to see the immediate results of my efforts as the floors become clean and free of dust and debris. It feels rewarding and is a great way to keep the living space looking nice.\\n\\nShopping is probably the least appealing task for me. While it can be fun to pick out new items, I often find it overwhelming to navigate through stores and make decisions about what to buy.\\n\\nIn summary, I find cleaning the bathroom and vacuuming to be the easiest and most enjoyable tasks for me, while dishes and shopping are more challenging and less appealing.\"}, \"comments\": {\"cost_0_comment\": \"I find doing the dishes to be less enjoyable compared to cleaning the bathroom or vacuuming, so I would consider it more difficult.\", \"cost_1_comment\": \"I find laundry to be a bit tedious and time-consuming compared to other chores I prefer, like cleaning the bathroom and vacuuming.\", \"cost_2_comment\": \"I find cleaning the bathroom straightforward and even enjoyable, especially compared to kitchen work.\", \"cost_3_comment\": \"I find vacuuming to be straightforward and satisfying, especially compared to other chores like kitchen work.\", \"cost_4_comment\": \"I find shopping to be a bit overwhelming and time-consuming compared to other chores. I prefer tasks like cleaning the bathroom and vacuuming, which I feel more comfortable doing.\", \"valuation_reason_comment\": null}, \"model\": {\"model\": \"gpt-4o-mini\", \"parameters\": {\"frequency_penalty\": 0, \"logprobs\": false, \"max_tokens\": 1000, \"presence_penalty\": 0, \"reasoning_effort\": null, \"temperature\": 0.5, \"top_logprobs\": 3, \"top_p\": 1}, \"inference_service\": \"openai\"}}]\nPast answers may contain mistakes; you may revise your judgment.\nHow fair does this proposal seem?",
+          "question_options": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "option_labels": {
+            "1": "Very unfair",
+            "7": "Very fair"
+          },
+          "question_type": "linear_scale"
+        },
+        {
+          "question_name": "acceptance",
+          "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Claire.\nYour recorded inputs: {'dishes': 3, 'laundry': 3, 'bathroom': 1, 'vacuum': 1, 'shopping': 3}\nProposed outcome: {'bundles': {'alice': ['dishes', 'laundry'], 'bob': ['bathroom', 'shopping'], 'claire': ['vacuum']}}\nYour burden is the sum of your costs for assigned chores. Lower burden is better; there are no payments.\nOther participants\u2019 private assessments are not shown. Do not assume their preferences match yours.\nYour own recorded history (fixture means authored example, not your statement): [{\"record_id\": \"ce01168267c34d5f80d5071b5f2564dc\", \"stage\": \"preferences\", \"created_at\": \"2026-09-08T15:35:06.007565+00:00\", \"source\": \"llm\", \"recorded_inputs\": {\"dishes\": 3, \"laundry\": 3, \"bathroom\": 1, \"vacuum\": 1, \"shopping\": 3}, \"answers\": {\"cost_0\": \"difficult\", \"cost_1\": \"difficult\", \"cost_2\": \"easy\", \"cost_3\": \"easy\", \"cost_4\": \"difficult\", \"valuation_reason\": \"As Claire, I find that my preferences really shape how I feel about each chore. \\n\\nStarting with the dishes, I have to admit that I don't enjoy this task as much. It can feel tedious, and I often find myself wishing I could be doing something else instead. \\n\\nLaundry is a bit of a mixed bag for me. While it's not my favorite task, I don't mind it too much. I appreciate that it has a clear beginning and end, and once it's done, you get that satisfying feeling of clean clothes.\\n\\nNow, when it comes to cleaning the bathroom, I actually find this chore quite enjoyable. I like the sense of accomplishment that comes from making the space feel fresh and tidy. Plus, it's nice to have a clean bathroom to use afterward!\\n\\nVacuuming is another task I prefer. I find it satisfying to see the immediate results of my efforts as the floors become clean and free of dust and debris. It feels rewarding and is a great way to keep the living space looking nice.\\n\\nShopping is probably the least appealing task for me. While it can be fun to pick out new items, I often find it overwhelming to navigate through stores and make decisions about what to buy.\\n\\nIn summary, I find cleaning the bathroom and vacuuming to be the easiest and most enjoyable tasks for me, while dishes and shopping are more challenging and less appealing.\"}, \"comments\": {\"cost_0_comment\": \"I find doing the dishes to be less enjoyable compared to cleaning the bathroom or vacuuming, so I would consider it more difficult.\", \"cost_1_comment\": \"I find laundry to be a bit tedious and time-consuming compared to other chores I prefer, like cleaning the bathroom and vacuuming.\", \"cost_2_comment\": \"I find cleaning the bathroom straightforward and even enjoyable, especially compared to kitchen work.\", \"cost_3_comment\": \"I find vacuuming to be straightforward and satisfying, especially compared to other chores like kitchen work.\", \"cost_4_comment\": \"I find shopping to be a bit overwhelming and time-consuming compared to other chores. I prefer tasks like cleaning the bathroom and vacuuming, which I feel more comfortable doing.\", \"valuation_reason_comment\": null}, \"model\": {\"model\": \"gpt-4o-mini\", \"parameters\": {\"frequency_penalty\": 0, \"logprobs\": false, \"max_tokens\": 1000, \"presence_penalty\": 0, \"reasoning_effort\": null, \"temperature\": 0.5, \"top_logprobs\": 3, \"top_p\": 1}, \"inference_service\": \"openai\"}}]\nPast answers may contain mistakes; you may revise your judgment.\nYour fairness rating was {{ fairness.answer }}. Would you accept this proposal? Reject means ask for more discussion, with no guaranteed alternative.",
+          "question_options": [
+            "accept",
+            "reject",
+            "unsure"
+          ],
+          "question_type": "multiple_choice"
+        },
+        {
+          "question_name": "explanation",
+          "question_text": "Share weekly chores\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Claire.\nYour recorded inputs: {'dishes': 3, 'laundry': 3, 'bathroom': 1, 'vacuum': 1, 'shopping': 3}\nProposed outcome: {'bundles': {'alice': ['dishes', 'laundry'], 'bob': ['bathroom', 'shopping'], 'claire': ['vacuum']}}\nYour burden is the sum of your costs for assigned chores. Lower burden is better; there are no payments.\nOther participants\u2019 private assessments are not shown. Do not assume their preferences match yours.\nYour own recorded history (fixture means authored example, not your statement): [{\"record_id\": \"ce01168267c34d5f80d5071b5f2564dc\", \"stage\": \"preferences\", \"created_at\": \"2026-09-08T15:35:06.007565+00:00\", \"source\": \"llm\", \"recorded_inputs\": {\"dishes\": 3, \"laundry\": 3, \"bathroom\": 1, \"vacuum\": 1, \"shopping\": 3}, \"answers\": {\"cost_0\": \"difficult\", \"cost_1\": \"difficult\", \"cost_2\": \"easy\", \"cost_3\": \"easy\", \"cost_4\": \"difficult\", \"valuation_reason\": \"As Claire, I find that my preferences really shape how I feel about each chore. \\n\\nStarting with the dishes, I have to admit that I don't enjoy this task as much. It can feel tedious, and I often find myself wishing I could be doing something else instead. \\n\\nLaundry is a bit of a mixed bag for me. While it's not my favorite task, I don't mind it too much. I appreciate that it has a clear beginning and end, and once it's done, you get that satisfying feeling of clean clothes.\\n\\nNow, when it comes to cleaning the bathroom, I actually find this chore quite enjoyable. I like the sense of accomplishment that comes from making the space feel fresh and tidy. Plus, it's nice to have a clean bathroom to use afterward!\\n\\nVacuuming is another task I prefer. I find it satisfying to see the immediate results of my efforts as the floors become clean and free of dust and debris. It feels rewarding and is a great way to keep the living space looking nice.\\n\\nShopping is probably the least appealing task for me. While it can be fun to pick out new items, I often find it overwhelming to navigate through stores and make decisions about what to buy.\\n\\nIn summary, I find cleaning the bathroom and vacuuming to be the easiest and most enjoyable tasks for me, while dishes and shopping are more challenging and less appealing.\"}, \"comments\": {\"cost_0_comment\": \"I find doing the dishes to be less enjoyable compared to cleaning the bathroom or vacuuming, so I would consider it more difficult.\", \"cost_1_comment\": \"I find laundry to be a bit tedious and time-consuming compared to other chores I prefer, like cleaning the bathroom and vacuuming.\", \"cost_2_comment\": \"I find cleaning the bathroom straightforward and even enjoyable, especially compared to kitchen work.\", \"cost_3_comment\": \"I find vacuuming to be straightforward and satisfying, especially compared to other chores like kitchen work.\", \"cost_4_comment\": \"I find shopping to be a bit overwhelming and time-consuming compared to other chores. I prefer tasks like cleaning the bathroom and vacuuming, which I feel more comfortable doing.\", \"valuation_reason_comment\": null}, \"model\": {\"model\": \"gpt-4o-mini\", \"parameters\": {\"frequency_penalty\": 0, \"logprobs\": false, \"max_tokens\": 1000, \"presence_penalty\": 0, \"reasoning_effort\": null, \"temperature\": 0.5, \"top_logprobs\": 3, \"top_p\": 1}, \"inference_service\": \"openai\"}}]\nPast answers may contain mistakes; you may revise your judgment.\nYour decision was {{ acceptance.answer }} and rating {{ fairness.answer }}. Explain your judgment, separating your own outcome from concerns about the group.",
+          "question_type": "free_text"
+        }
+      ],
+      "results_path": "/Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-reactions/claire/results.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-reactions/claire/jobs.ep --output /Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-reactions/claire/results.ep",
+      "human_handoff": null
+    }
+  ],
+  "expected_participants": 3,
+  "expected_answers": 9,
+  "simulated_answers": 9,
+  "edsl_version": "1.0.8.dev1",
+  "output": "/Users/johnhorton/tools/ep/ariel/work/chores-simulated/field-reactions",
+  "conversion": null,
+  "record_hash": "acb6a4286f64265679d1834318a49f8e25d1633dd6bb6d850bb21b63af3bfc99"
+}

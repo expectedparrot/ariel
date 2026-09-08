@@ -1,0 +1,16 @@
+[
+  {
+    "question_name": "input_confirmation",
+    "question_text": "Split a shared ride\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Alice.\nSupplied coalition fares in USD: {'': 0, 'alice': 5, 'bob': 9, 'claire': 12, 'alice|bob': 9, 'alice|claire': 12, 'bob|claire': 12, 'alice|bob|claire': 12}. Source: Authored line-route example: shared origin, destinations at 5, 9 and 12 cost units. A subset pays its farthest distance.. Each key names a group of passengers; the empty key is nobody.\nConfirm whether these stated inputs can be used for the example. Select needs_correction if they require correction; do not invent live travel estimates.",
+    "question_options": [
+      "confirmed",
+      "needs_correction"
+    ],
+    "question_type": "multiple_choice"
+  },
+  {
+    "question_name": "valuation_reason",
+    "question_text": "Split a shared ride\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Alice.\nSupplied coalition fares in USD: {'': 0, 'alice': 5, 'bob': 9, 'claire': 12, 'alice|bob': 9, 'alice|claire': 12, 'bob|claire': 12, 'alice|bob|claire': 12}. Source: Authored line-route example: shared origin, destinations at 5, 9 and 12 cost units. A subset pays its farthest distance.. Each key names a group of passengers; the empty key is nobody.\n\nYour answer was {{ input_confirmation.answer }}. Explain your own assessment briefly.",
+    "question_type": "free_text"
+  }
+]

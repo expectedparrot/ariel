@@ -1,0 +1,3 @@
+include AGENTS.md DESIGN.md LICENSE
+include assets/ariel.png
+recursive-include examples *.json *.md *.ep

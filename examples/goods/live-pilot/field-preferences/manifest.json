@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "id": "1b2f588b6ef948eab31a94ce9303d249",
+  "created_at": "2026-09-08T14:52:44.403938+00:00",
+  "study_hash": "43e64d6c7838ed3ccbe06d41b6bd3ff277d2cdeda13ae08023eceb4987c9a401",
+  "field_id": "c5068148c307492db839cfa590f95e8d",
+  "stage": "preferences",
+  "model": "gpt-4o-mini",
+  "service": "openai",
+  "instrument_version": "goods-preferences-v1",
+  "participant_histories": {},
+  "history_sources": [],
+  "run_id": null,
+  "packages": [
+    {
+      "participant_id": "alice",
+      "kind": "simulated",
+      "paths": {
+        "survey": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-preferences/alice/survey.ep",
+        "agent_list": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-preferences/alice/agent_list.ep",
+        "jobs": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-preferences/alice/jobs.ep"
+      },
+      "hashes": {
+        "survey": "0e396b721e6d8759ae1a72ad6211c02a43a644790969b9df2f6e5cdd72fe56bc",
+        "agent_list": "6087f744d78fac9e21a03957929027d5c0c7aa0e6602ebcdf48650b56b59a5f6",
+        "jobs": "8db2f16c3d8ebceb6dd40e1ab768e7d47fbebae4fd4ff8d28451f5bf80fe2076"
+      },
+      "survey": [
+        {
+          "question_name": "assessments",
+          "question_text": "Divide household goods\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Alice.\ndesk: Work desk\nbike: City bicycle\nlamp: Reading lamp\nrug: Living room rug\nchair: Armchair\nAllocate exactly 1000 integer value points across these indivisible goods. Values add across items; these are not prices. Zero values are permitted.",
+          "question_options": [
+            "desk",
+            "bike",
+            "lamp",
+            "rug",
+            "chair"
+          ],
+          "budget_sum": 1000,
+          "question_type": "budget"
+        },
+        {
+          "question_name": "valuation_reason",
+          "question_text": "Divide household goods\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Alice.\ndesk: Work desk\nbike: City bicycle\nlamp: Reading lamp\nrug: Living room rug\nchair: Armchair\nYour answer was {{ assessments.answer }}. Explain your own assessment briefly.",
+          "question_type": "free_text"
+        }
+      ],
+      "results_path": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-preferences/alice/results.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-preferences/alice/jobs.ep --output /Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-preferences/alice/results.ep",
+      "human_handoff": null
+    },
+    {
+      "participant_id": "bob",
+      "kind": "simulated",
+      "paths": {
+        "survey": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-preferences/bob/survey.ep",
+        "agent_list": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-preferences/bob/agent_list.ep",
+        "jobs": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-preferences/bob/jobs.ep"
+      },
+      "hashes": {
+        "survey": "4d6595d5ba0269393b38e47ee018c0f13591d90c2a2be8c8759e65547608042a",
+        "agent_list": "958f35f698a2b6c1649bfbedae5deb14e45dec15a72d46d0e40a20ff65ae7a20",
+        "jobs": "11d6a74e8b20576454eb14b02d39da489a1ca060fe49e89d6a4c8f70a64a69e7"
+      },
+      "survey": [
+        {
+          "question_name": "assessments",
+          "question_text": "Divide household goods\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Bob.\ndesk: Work desk\nbike: City bicycle\nlamp: Reading lamp\nrug: Living room rug\nchair: Armchair\nAllocate exactly 1000 integer value points across these indivisible goods. Values add across items; these are not prices. Zero values are permitted.",
+          "question_options": [
+            "desk",
+            "bike",
+            "lamp",
+            "rug",
+            "chair"
+          ],
+          "budget_sum": 1000,
+          "question_type": "budget"
+        },
+        {
+          "question_name": "valuation_reason",
+          "question_text": "Divide household goods\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Bob.\ndesk: Work desk\nbike: City bicycle\nlamp: Reading lamp\nrug: Living room rug\nchair: Armchair\nYour answer was {{ assessments.answer }}. Explain your own assessment briefly.",
+          "question_type": "free_text"
+        }
+      ],
+      "results_path": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-preferences/bob/results.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-preferences/bob/jobs.ep --output /Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-preferences/bob/results.ep",
+      "human_handoff": null
+    },
+    {
+      "participant_id": "claire",
+      "kind": "simulated",
+      "paths": {
+        "survey": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-preferences/claire/survey.ep",
+        "agent_list": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-preferences/claire/agent_list.ep",
+        "jobs": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-preferences/claire/jobs.ep"
+      },
+      "hashes": {
+        "survey": "1626bd67841040b86bac28215a6db5bd59b011e207a0c4169a27f7dd9deb849b",
+        "agent_list": "870bb3c89bcc918aa6640160e9d91af08bc52b6bfa8a305bd60b25b0efa2e8d3",
+        "jobs": "7c4149fb9e9e8b1ac08f3283906aea3eb740c5a11632b29613f2e1f1829bc03f"
+      },
+      "survey": [
+        {
+          "question_name": "assessments",
+          "question_text": "Divide household goods\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Claire.\ndesk: Work desk\nbike: City bicycle\nlamp: Reading lamp\nrug: Living room rug\nchair: Armchair\nAllocate exactly 1000 integer value points across these indivisible goods. Values add across items; these are not prices. Zero values are permitted.",
+          "question_options": [
+            "desk",
+            "bike",
+            "lamp",
+            "rug",
+            "chair"
+          ],
+          "budget_sum": 1000,
+          "question_type": "budget"
+        },
+        {
+          "question_name": "valuation_reason",
+          "question_text": "Divide household goods\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Claire.\ndesk: Work desk\nbike: City bicycle\nlamp: Reading lamp\nrug: Living room rug\nchair: Armchair\nYour answer was {{ assessments.answer }}. Explain your own assessment briefly.",
+          "question_type": "free_text"
+        }
+      ],
+      "results_path": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-preferences/claire/results.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-preferences/claire/jobs.ep --output /Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-preferences/claire/results.ep",
+      "human_handoff": null
+    }
+  ],
+  "expected_participants": 3,
+  "expected_answers": 6,
+  "simulated_answers": 6,
+  "edsl_version": "1.0.8.dev1",
+  "output": "/Users/johnhorton/tools/ep/ariel/work/goods-simulated/field-preferences",
+  "conversion": null,
+  "record_hash": "e644c7944833f7e106158c6ae96b6f90e47b379ba959e72bb893168fe99d59b8"
+}

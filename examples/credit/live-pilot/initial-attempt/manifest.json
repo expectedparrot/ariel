@@ -1,0 +1,163 @@
+{
+  "schema_version": 1,
+  "id": "b2b09105a8ef4baa882dbaaced7759db",
+  "created_at": "2026-09-08T14:52:45.916488+00:00",
+  "study_hash": "679443d3b1d63f9653e704e09aa29b50c40cab175109bcdce0b73cb93a2ce3cd",
+  "field_id": "03dba6f0ce1e48c9acd97b83c35cb2e8",
+  "stage": "preferences",
+  "model": "gpt-4o-mini",
+  "service": "openai",
+  "instrument_version": "credit-preferences-v1",
+  "participant_histories": {},
+  "history_sources": [],
+  "run_id": null,
+  "packages": [
+    {
+      "participant_id": "alice",
+      "kind": "simulated",
+      "paths": {
+        "survey": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated/field-preferences/alice/survey.ep",
+        "agent_list": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated/field-preferences/alice/agent_list.ep",
+        "jobs": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated/field-preferences/alice/jobs.ep"
+      },
+      "hashes": {
+        "survey": "b08a2d3bf98033613cba68e64e2416d24e7aae6578cb485cda11330230bc7046",
+        "agent_list": "7e3fda36f7cea4e08a3d111a04f0bbd8ebb2452061d75b4d445abe8cac10c46a",
+        "jobs": "9c9a3ebd0d597e92e4ec0da0981b9c0653ed11660738997586dd9b2bc543cc61"
+      },
+      "survey": [
+        {
+          "question_name": "assessments",
+          "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report. Peer weights in the fixture agree in the ratio 4:3:2:1.\nYou are Alice.\n\nAllocate exactly 1000 integer contribution points across the OTHER contributors. Every other contributor must receive at least one point. Do not assess yourself. Only relative weights matter.",
+          "question_options": [
+            "bob",
+            "claire",
+            "david"
+          ],
+          "budget_sum": 1000,
+          "question_type": "budget"
+        },
+        {
+          "question_name": "valuation_reason",
+          "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report. Peer weights in the fixture agree in the ratio 4:3:2:1.\nYou are Alice.\n\nYour answer was {{ assessments.answer }}. Explain your own assessment briefly.",
+          "question_type": "free_text"
+        }
+      ],
+      "results_path": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated/field-preferences/alice/results.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/credit-simulated/field-preferences/alice/jobs.ep --output /Users/johnhorton/tools/ep/ariel/work/credit-simulated/field-preferences/alice/results.ep",
+      "human_handoff": null
+    },
+    {
+      "participant_id": "bob",
+      "kind": "simulated",
+      "paths": {
+        "survey": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated/field-preferences/bob/survey.ep",
+        "agent_list": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated/field-preferences/bob/agent_list.ep",
+        "jobs": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated/field-preferences/bob/jobs.ep"
+      },
+      "hashes": {
+        "survey": "b413ce22a4ac9c9f36a17d75ba44880faf1dc02b8fa3507fdf1fc9be257980dd",
+        "agent_list": "e561137cc5c164b69df92259025842c5118dd7c5c9c433a32173aa73599591b5",
+        "jobs": "53aed9ab14878b78789168dee06abaa1930a7042bf3a3a500465ef7ae4ed436d"
+      },
+      "survey": [
+        {
+          "question_name": "assessments",
+          "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report. Peer weights in the fixture agree in the ratio 4:3:2:1.\nYou are Bob.\n\nAllocate exactly 1000 integer contribution points across the OTHER contributors. Every other contributor must receive at least one point. Do not assess yourself. Only relative weights matter.",
+          "question_options": [
+            "alice",
+            "claire",
+            "david"
+          ],
+          "budget_sum": 1000,
+          "question_type": "budget"
+        },
+        {
+          "question_name": "valuation_reason",
+          "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report. Peer weights in the fixture agree in the ratio 4:3:2:1.\nYou are Bob.\n\nYour answer was {{ assessments.answer }}. Explain your own assessment briefly.",
+          "question_type": "free_text"
+        }
+      ],
+      "results_path": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated/field-preferences/bob/results.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/credit-simulated/field-preferences/bob/jobs.ep --output /Users/johnhorton/tools/ep/ariel/work/credit-simulated/field-preferences/bob/results.ep",
+      "human_handoff": null
+    },
+    {
+      "participant_id": "claire",
+      "kind": "simulated",
+      "paths": {
+        "survey": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated/field-preferences/claire/survey.ep",
+        "agent_list": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated/field-preferences/claire/agent_list.ep",
+        "jobs": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated/field-preferences/claire/jobs.ep"
+      },
+      "hashes": {
+        "survey": "56fec426405ef9d2f4e7360f5ea796239b9fde52f71738cd59aae15c1a375875",
+        "agent_list": "700805ca48c2943a4586839857adcd1e38a48c8f06b44f570a9753b51c602d24",
+        "jobs": "887f39d8c0fa524b458532a8373e095cb889a2935998e14d35f9750d8392ee66"
+      },
+      "survey": [
+        {
+          "question_name": "assessments",
+          "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report. Peer weights in the fixture agree in the ratio 4:3:2:1.\nYou are Claire.\n\nAllocate exactly 1000 integer contribution points across the OTHER contributors. Every other contributor must receive at least one point. Do not assess yourself. Only relative weights matter.",
+          "question_options": [
+            "alice",
+            "bob",
+            "david"
+          ],
+          "budget_sum": 1000,
+          "question_type": "budget"
+        },
+        {
+          "question_name": "valuation_reason",
+          "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report. Peer weights in the fixture agree in the ratio 4:3:2:1.\nYou are Claire.\n\nYour answer was {{ assessments.answer }}. Explain your own assessment briefly.",
+          "question_type": "free_text"
+        }
+      ],
+      "results_path": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated/field-preferences/claire/results.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/credit-simulated/field-preferences/claire/jobs.ep --output /Users/johnhorton/tools/ep/ariel/work/credit-simulated/field-preferences/claire/results.ep",
+      "human_handoff": null
+    },
+    {
+      "participant_id": "david",
+      "kind": "simulated",
+      "paths": {
+        "survey": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated/field-preferences/david/survey.ep",
+        "agent_list": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated/field-preferences/david/agent_list.ep",
+        "jobs": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated/field-preferences/david/jobs.ep"
+      },
+      "hashes": {
+        "survey": "bfb0bde4b0414206657da90d763c8e3f6005f9e7d6e9b558f19a0f7cc4350a44",
+        "agent_list": "4dd3fb4a189da1cfd253a9106c90eb95706cd854cafd9d759e42121b4d9b9cb5",
+        "jobs": "fd174ccd41bf90a936341798eaf8f53207ae986389a8afdc156f7fa0ad54c0da"
+      },
+      "survey": [
+        {
+          "question_name": "assessments",
+          "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report. Peer weights in the fixture agree in the ratio 4:3:2:1.\nYou are David.\n\nAllocate exactly 1000 integer contribution points across the OTHER contributors. Every other contributor must receive at least one point. Do not assess yourself. Only relative weights matter.",
+          "question_options": [
+            "alice",
+            "bob",
+            "claire"
+          ],
+          "budget_sum": 1000,
+          "question_type": "budget"
+        },
+        {
+          "question_name": "valuation_reason",
+          "question_text": "Share project credit\nFour fictional collaborators divide project credit. Alice led analysis, Bob built software, Claire collected data, and David edited the report. Peer weights in the fixture agree in the ratio 4:3:2:1.\nYou are David.\n\nYour answer was {{ assessments.answer }}. Explain your own assessment briefly.",
+          "question_type": "free_text"
+        }
+      ],
+      "results_path": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated/field-preferences/david/results.ep",
+      "run_command": "ep run --jobs /Users/johnhorton/tools/ep/ariel/work/credit-simulated/field-preferences/david/jobs.ep --output /Users/johnhorton/tools/ep/ariel/work/credit-simulated/field-preferences/david/results.ep",
+      "human_handoff": null
+    }
+  ],
+  "expected_participants": 4,
+  "expected_answers": 8,
+  "simulated_answers": 8,
+  "edsl_version": "1.0.8.dev1",
+  "output": "/Users/johnhorton/tools/ep/ariel/work/credit-simulated/field-preferences",
+  "conversion": null,
+  "record_hash": "9b0ec0ce20039149fc92a27587f59371060f09a13090b709e30446aa25600253"
+}

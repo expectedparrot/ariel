@@ -1,0 +1,10 @@
+{
+  "questions": {
+    "assessments": {
+      "optional": false
+    },
+    "valuation_reason": {
+      "optional": false
+    }
+  }
+}

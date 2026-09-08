@@ -1,0 +1,22 @@
+{
+  "alice": {
+    "bob": 30,
+    "claire": 20,
+    "david": 10
+  },
+  "bob": {
+    "alice": 40,
+    "claire": 20,
+    "david": 10
+  },
+  "claire": {
+    "alice": 40,
+    "bob": 30,
+    "david": 10
+  },
+  "david": {
+    "alice": 40,
+    "bob": 30,
+    "claire": 20
+  }
+}

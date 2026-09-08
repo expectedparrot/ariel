@@ -1,0 +1,53 @@
+{
+  "type": "chores",
+  "title": "Share weekly chores",
+  "description": "A fictional worked example. Fixture answers are authored, not human or model evidence.",
+  "participants": [
+    {
+      "id": "alice",
+      "name": "Alice",
+      "kind": "simulated",
+      "persona": "You find kitchen tasks easy but dislike bathroom cleaning."
+    },
+    {
+      "id": "bob",
+      "name": "Bob",
+      "kind": "simulated",
+      "persona": "You find shopping and laundry easy."
+    },
+    {
+      "id": "claire",
+      "name": "Claire",
+      "kind": "simulated",
+      "persona": "You prefer cleaning the bathroom and vacuuming over kitchen work."
+    }
+  ],
+  "difficult_cost": 3,
+  "items": [
+    {
+      "id": "dishes",
+      "name": "Dishes",
+      "description": "One weekly dishes task."
+    },
+    {
+      "id": "laundry",
+      "name": "Laundry",
+      "description": "One weekly laundry task."
+    },
+    {
+      "id": "bathroom",
+      "name": "Bathroom",
+      "description": "One weekly bathroom task."
+    },
+    {
+      "id": "vacuum",
+      "name": "Vacuum",
+      "description": "One weekly vacuum task."
+    },
+    {
+      "id": "shopping",
+      "name": "Shopping",
+      "description": "One weekly shopping task."
+    }
+  ]
+}

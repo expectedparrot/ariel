@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "plan_hash": "b6345baf4d5e765d708bc3929296a94604e66da80770987bb9dc0863428e317f",
+  "recorded_at": "2026-09-08T13:52:38.863381+00:00",
+  "source": "Successful ep jobs cost responses for the two saved Jobs packages",
+  "models": [
+    {
+      "model": "gpt-4o-mini",
+      "usd": 0.0631,
+      "credits_hold": 6.31
+    },
+    {
+      "model": "gpt-4.1-mini",
+      "usd": 0.1681,
+      "credits_hold": 16.81
+    }
+  ],
+  "total_estimated_usd": 0.2312,
+  "is_exact": false,
+  "estimate_kind": "point_estimate",
+  "pricing_revision": null,
+  "paid_execution_started": false,
+  "note": "Spending-limit question is pending. Estimates are not billing caps."
+}

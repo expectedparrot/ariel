@@ -1,0 +1,20 @@
+[
+  {
+    "question_name": "assessments",
+    "question_text": "Divide household goods\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Alice.\ndesk: Work desk\nbike: City bicycle\nlamp: Reading lamp\nrug: Living room rug\nchair: Armchair\nAllocate exactly 1000 integer value points across these indivisible goods. Values add across items; these are not prices. Zero values are permitted.",
+    "question_options": [
+      "desk",
+      "bike",
+      "lamp",
+      "rug",
+      "chair"
+    ],
+    "budget_sum": 1000,
+    "question_type": "budget"
+  },
+  {
+    "question_name": "valuation_reason",
+    "question_text": "Divide household goods\nA fictional worked example. Fixture answers are authored, not human or model evidence.\nYou are Alice.\ndesk: Work desk\nbike: City bicycle\nlamp: Reading lamp\nrug: Living room rug\nchair: Armchair\nYour answer was {{ assessments.answer }}. Explain your own assessment briefly.",
+    "question_type": "free_text"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "status": "ok",
+  "data": {
+    "job_uuid": null,
+    "results_uuid": "e776490a-8c28-4024-b3d8-b4b294a5a77e",
+    "status": null,
+    "result_count": 1,
+    "saved": {
+      "path": "work/credit-simulated/field-preferences/david/failed-results.ep",
+      "format": "ep",
+      "object_type": "Results",
+      "commit": "065f3e70ab6398721a7ae44ec8e93ba550db4beb"
+    }
+  },
+  "warnings": []
+}
