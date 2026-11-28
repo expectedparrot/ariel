@@ -9,6 +9,8 @@ into an auditable result. It supports **rent, indivisible goods, bivalued chores
 project credit, and shared fares**, including EDSL instruments for human
 participants, LLM-simulated subjects, and mixed studies.
 
+Planning a study with Ariel? Read the [workflow guide](GUIDE.md) before drafting the plan. It is available before installation.
+
 ```text
 describe → formulate → elicit → validate → freeze → allocate → verify → explain
 ```
