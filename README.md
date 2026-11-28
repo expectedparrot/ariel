@@ -9,6 +9,8 @@ into an auditable result. It supports **rent, indivisible goods, bivalued chores
 project credit, and shared fares**, including EDSL instruments for human
 participants, LLM-simulated subjects, and mixed studies.
 
+Run `ariel guide` for the workflow and `ariel next` in the project directory for the next step.
+
 ```text
 describe → formulate → elicit → validate → freeze → allocate → verify → explain
 ```
